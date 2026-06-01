@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F3EFE5"/>
+  <rect x="0" y="0" width="8" height="450" fill="#7A2B33"/>
+  <text x="60" y="320" font-family="Georgia,serif" font-size="260" font-weight="700"
+        fill="#7A2B33" opacity="0.07">04</text>
+  <text x="60" y="80" font-family="'Helvetica Neue',Arial,sans-serif" font-size="13"
+        font-weight="700" fill="#1E4E49" letter-spacing="3" opacity="0.8">PRUEBA DIGITAL</text>
+  <line x1="60" y1="90" x2="260" y2="90" stroke="#E5DFD1" stroke-width="1.5"/>
+  <!-- Cadena / eslabones -->
+  <rect x="490" y="175" width="50" height="30" rx="15" stroke="#15263F" stroke-width="2" opacity="0.35" fill="none"/>
+  <rect x="548" y="175" width="50" height="30" rx="15" stroke="#15263F" stroke-width="2" opacity="0.3" fill="none"/>
+  <rect x="606" y="175" width="50" height="30" rx="15" stroke="#15263F" stroke-width="2" opacity="0.25" fill="none"/>
+  <rect x="664" y="175" width="50" height="30" rx="15" stroke="#7A2B33" stroke-width="2" opacity="0.4" fill="none"/>
+  <!-- Líneas de hash / integridad -->
+  <text x="490" y="250" font-family="'Courier New',monospace" font-size="11" fill="#15263F" opacity="0.25">a3f9c1d...</text>
+  <text x="490" y="265" font-family="'Courier New',monospace" font-size="11" fill="#15263F" opacity="0.2">7b2e8f4...</text>
+  <text x="490" y="280" font-family="'Courier New',monospace" font-size="11" fill="#7A2B33" opacity="0.3">✗ 9d1c3a0...</text>
+  <rect x="20" y="20" width="760" height="410" rx="2" stroke="#E5DFD1" stroke-width="1" fill="none"/>
+</svg>

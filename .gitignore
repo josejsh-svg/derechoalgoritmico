@@ -1,0 +1,6 @@
+# Carpeta de despliegue temporal (no necesaria en GitHub Pages)
+dist/
+node_modules/
+*.output
+.DS_Store
+Thumbs.db

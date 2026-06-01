@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F3EFE5"/>
+  <rect x="0" y="0" width="8" height="450" fill="#15263F"/>
+  <text x="60" y="320" font-family="Georgia,serif" font-size="260" font-weight="700"
+        fill="#15263F" opacity="0.07">08</text>
+  <text x="60" y="80" font-family="'Helvetica Neue',Arial,sans-serif" font-size="13"
+        font-weight="700" fill="#1E4E49" letter-spacing="3" opacity="0.8">COMPLIANCE ALGORÍTMICO</text>
+  <line x1="60" y1="90" x2="390" y2="90" stroke="#E5DFD1" stroke-width="1.5"/>
+  <!-- Escudo / compliance -->
+  <path d="M620 140 L680 160 L680 230 Q680 270 620 300 Q560 270 560 230 L560 160 Z"
+        stroke="#15263F" stroke-width="2" opacity="0.2" fill="#15263F" fill-opacity="0.04"/>
+  <!-- Check dentro del escudo -->
+  <polyline points="588,220 610,245 655,195" stroke="#1E4E49" stroke-width="3"
+            stroke-linecap="round" stroke-linejoin="round" opacity="0.3" fill="none"/>
+  <!-- Niveles de riesgo -->
+  <rect x="490" y="340" width="40" height="12" rx="2" fill="#7A2B33" opacity="0.5"/>
+  <rect x="540" y="340" width="40" height="12" rx="2" fill="#1E4E49" opacity="0.3"/>
+  <rect x="590" y="340" width="40" height="12" rx="2" fill="#1E4E49" opacity="0.2"/>
+  <text x="490" y="370" font-family="'Helvetica Neue',Arial,sans-serif" font-size="10"
+        fill="#15263F" opacity="0.3">Alto</text>
+  <text x="540" y="370" font-family="'Helvetica Neue',Arial,sans-serif" font-size="10"
+        fill="#15263F" opacity="0.25">Medio</text>
+  <text x="590" y="370" font-family="'Helvetica Neue',Arial,sans-serif" font-size="10"
+        fill="#15263F" opacity="0.2">Bajo</text>
+  <rect x="20" y="20" width="760" height="410" rx="2" stroke="#E5DFD1" stroke-width="1" fill="none"/>
+</svg>

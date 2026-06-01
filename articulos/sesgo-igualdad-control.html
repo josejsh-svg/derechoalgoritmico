@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sesgo algorítmico, igualdad y control jurídico — Derecho Algorítmico</title>
+  <meta name="description" content="El sesgo no es un fallo técnico aislado: es una cuestión de igualdad ante la ley. Análisis de la discriminación indirecta, la carga de la prueba y las auditorías algorítmicas.">
+  <meta property="og:title" content="Sesgo algorítmico, igualdad y control jurídico">
+  <meta property="og:description" content="El sesgo no es un fallo técnico aislado: es una cuestión de igualdad ante la ley.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.derechoalgoritmico.es/articulos/sesgo-igualdad-control.html">
+  <meta property="og:image" content="https://www.derechoalgoritmico.es/assets/img/art-3.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.derechoalgoritmico.es/articulos/sesgo-igualdad-control.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Sesgo algorítmico, igualdad y control jurídico",
+    "description": "El sesgo no es un fallo técnico aislado: es una cuestión de igualdad ante la ley.",
+    "datePublished": "2026-04-28",
+    "author": { "@type": "Organization", "name": "Redacción · Derecho Algorítmico" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Derecho Algorítmico",
+      "url": "https://www.derechoalgoritmico.es/"
+    },
+    "url": "https://www.derechoalgoritmico.es/articulos/sesgo-igualdad-control.html"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="header__inner">
+        <a href="../index.html" class="site-logo" aria-label="Derecho Algorítmico — Inicio">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="3" fill="var(--accent)"/><text x="4" y="18" font-family="Georgia,serif" font-size="16" font-weight="700" fill="var(--paper)">§</text></svg>
+          Derecho Algorítmico
+        </a>
+        <nav class="site-nav" aria-label="Navegación principal">
+          <ul class="nav-links" role="list">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../publicaciones.html">Publicaciones</a></li>
+            <li><a href="../categorias.html">Temas</a></li>
+            <li><a href="../recursos.html">Recursos</a></li>
+            <li><a href="../multimedia.html">Multimedia</a></li>
+            <li><a href="../sobre.html">Sobre</a></li>
+            <li><a href="../contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a href="../publicaciones.html#buscador" class="btn-icon" aria-label="Buscar publicaciones">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </a>
+          <button class="btn-icon" id="btnTema" aria-label="Cambiar a modo oscuro" type="button">
+            <svg class="icon-luna" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sol" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+          <button class="btn-icon btn-menu" id="btnMenu" aria-expanded="false" aria-label="Abrir menú" aria-controls="navMobile" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <nav class="nav-mobile" id="navMobile" aria-label="Menú móvil">
+      <a href="../index.html">Inicio</a>
+      <a href="../publicaciones.html">Publicaciones</a>
+      <a href="../categorias.html">Temas</a>
+      <a href="../recursos.html">Recursos</a>
+      <a href="../multimedia.html">Multimedia</a>
+      <a href="../sobre.html">Sobre</a>
+      <a href="../contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <!-- /HEADER -->
+
+  <main id="contenido-principal">
+    <div class="container--narrow">
+
+      <header class="article-header">
+        <a href="../categorias.html#sesgos" class="eyebrow">Sesgos y Discriminación Algorítmica</a>
+        <h1>Sesgo algorítmico, igualdad y control jurídico</h1>
+        <p class="article-dek">El sesgo no es un fallo técnico aislado: es una cuestión de igualdad ante la ley.</p>
+        <div class="article-meta">
+          <span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Redacción · Derecho Algorítmico
+          </span>
+          <span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <time datetime="2026-04-28">28 de abril de 2026</time>
+          </span>
+          <span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            10 min de lectura
+          </span>
+        </div>
+      </header>
+
+      <div class="article-featured-img">
+        <img src="../assets/img/art-3.svg" alt="Ilustración: barras de distribución desigual, representando el sesgo estadístico en sistemas algorítmicos" width="720" height="315" loading="eager">
+      </div>
+
+      <article class="article-body">
+
+        <h2>De dónde vienen los sesgos</h2>
+        <p>
+          Un modelo aprende de datos, y los datos reflejan el mundo —incluidas sus desigualdades.
+          Sin intervención, el sistema puede consolidar como «objetivo» lo que es histórico y discriminatorio.
+          El algoritmo no inventa el sesgo; lo hereda, lo amplifica y lo convierte en decisión sistemática.
+        </p>
+        <p>
+          La naturaleza estadística de los modelos agrava el problema: un sistema puede producir resultados
+          sesgados de forma consistente sin que ningún operador humano individual haya tomado una decisión
+          discriminatoria. Eso no lo hace menos discriminatorio desde el punto de vista jurídico; lo hace
+          más difícil de imputar y de corregir.
+        </p>
+
+        <h2>Discriminación directa e indirecta</h2>
+        <p>
+          Aunque el sistema no use una característica protegida —sexo, origen étnico, discapacidad,
+          orientación sexual—, puede llegar al mismo resultado mediante variables correlacionadas:
+          código postal, historial crediticio, nivel de estudios de los padres, entre otras.
+        </p>
+        <p>
+          El Derecho antidiscriminatorio ya conoce esta figura: la discriminación indirecta. Una medida
+          aparentemente neutra que produce un efecto desproporcionadamente desfavorable para un grupo
+          protegido es ilícita salvo que esté objetivamente justificada por una finalidad legítima y
+          los medios sean adecuados y necesarios. Este estándar se aplica con independencia de que el
+          agente sea humano o algorítmico.
+        </p>
+
+        <h2>La carga de la prueba</h2>
+        <p>
+          Cuando hay indicios de trato desigual, corresponde a quien emplea el sistema acreditar que
+          su funcionamiento es objetivo y proporcionado. La opacidad no puede beneficiar a quien la genera.
+        </p>
+        <p>
+          Esta inversión de la carga probatoria —recogida en las Directivas de igualdad europeas y en
+          la jurisprudencia del TJUE— tiene consecuencias prácticas importantes: quien usa un sistema
+          opaco que produce resultados dispares no puede escudarse en el desconocimiento técnico para
+          eludir su responsabilidad.
+        </p>
+
+        <blockquote class="pull-quote">
+          <p>«Que la decisión sea automática no la hace neutral; sólo la hace más difícil de impugnar.»</p>
+        </blockquote>
+
+        <h2>Auditar para controlar</h2>
+        <p>
+          Las auditorías algorítmicas y las evaluaciones de impacto se convierten en instrumentos
+          jurídicos, no sólo técnicos: permiten verificar si un sistema respeta la igualdad y constituyen
+          la evidencia que permite activar —o descartar— la responsabilidad del operador.
+        </p>
+        <p>
+          El Reglamento de IA exige evaluaciones de conformidad para los sistemas de alto riesgo, con
+          particular atención a los efectos discriminatorios. Pero incluso antes de que esta obligación
+          sea aplicable, el Derecho antidiscriminatorio vigente ya exige que quien usa un sistema
+          algorítmico pueda demostrar que no produce discriminación indirecta.
+        </p>
+        <p>
+          La auditoría no es el fin del análisis jurídico: es su punto de partida. Lo que revela una
+          auditoría es evidencia; lo que hace con esa evidencia el Derecho —y quién asume la consecuencia—
+          es una cuestión que la técnica no puede resolver.
+        </p>
+
+        <div class="article-resources">
+          <h3>Para saber más</h3>
+          <ul>
+            <li>Art. 14 de la Constitución Española: principio de igualdad y no discriminación</li>
+            <li>Directiva 2000/43/CE (igualdad de trato con independencia del origen racial o étnico) y Directiva 2006/54/CE (igualdad en el empleo)</li>
+            <li>Literatura sobre <em>fairness</em> y discriminación indirecta algorítmica (SSRN, repositorios de IA y Derecho)</li>
+          </ul>
+        </div>
+
+      </article>
+
+      <footer class="article-footer">
+        <div class="article-tags">
+          <a href="../categorias.html#sesgos" class="tag">Sesgos y Discriminación</a>
+          <a href="../categorias.html#datos" class="tag">Protección de Datos</a>
+          <a href="../categorias.html#compliance" class="tag">Compliance</a>
+        </div>
+        <div class="article-share">
+          <span>Compartir:</span>
+          <a href="https://twitter.com/intent/tweet?url=https://www.derechoalgoritmico.es/articulos/sesgo-igualdad-control.html" rel="noopener noreferrer" target="_blank">Twitter / X</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.derechoalgoritmico.es/articulos/sesgo-igualdad-control.html" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+        </div>
+        <div class="article-author">
+          <strong>Redacción · Derecho Algorítmico</strong>
+          <p>Proyecto editorial y académico sobre Derecho e inteligencia artificial.</p>
+        </div>
+        <h2 style="font-size:1.125rem;margin-bottom:var(--s3);">Artículos relacionados</h2>
+        <div class="related-grid">
+          <article class="card">
+            <div class="card__img"><img src="../assets/img/art-1.svg" alt="Ilustración: debido proceso" width="400" height="225" loading="lazy"></div>
+            <div class="card__body">
+              <div class="card__meta"><span class="tag">Justicia Digital</span><span class="card__date">12 may 2026</span></div>
+              <h3 class="card__title">Inteligencia artificial y debido proceso</h3>
+              <a href="ia-debido-proceso.html" class="card__link">Leer →</a>
+            </div>
+            <a href="ia-debido-proceso.html" class="card__full-link" tabindex="-1" aria-hidden="true"></a>
+          </article>
+          <article class="card">
+            <div class="card__img"><img src="../assets/img/art-2.svg" alt="Ilustración: transparencia algorítmica" width="400" height="225" loading="lazy"></div>
+            <div class="card__body">
+              <div class="card__meta"><span class="tag">Transparencia</span><span class="card__date">5 may 2026</span></div>
+              <h3 class="card__title">Transparencia algorítmica y motivación de los actos administrativos</h3>
+              <a href="transparencia-actos-administrativos.html" class="card__link">Leer →</a>
+            </div>
+            <a href="transparencia-actos-administrativos.html" class="card__full-link" tabindex="-1" aria-hidden="true"></a>
+          </article>
+        </div>
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a href="../index.html" class="site-logo" style="margin-bottom:var(--s2);display:inline-flex;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="3" fill="var(--accent)"/><text x="4" y="18" font-family="Georgia,serif" font-size="16" font-weight="700" fill="var(--paper)">§</text></svg>
+            Derecho Algorítmico
+          </a>
+          <p class="footer__brand-desc">Revista digital de Derecho e inteligencia artificial.</p>
+          <p class="footer__brand-note">Proyecto académico independiente.</p>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Navegar</p>
+          <nav aria-label="Navegación footer"><a href="../index.html">Inicio</a><a href="../publicaciones.html">Publicaciones</a><a href="../categorias.html">Temas</a><a href="../recursos.html">Recursos</a><a href="../multimedia.html">Multimedia</a></nav>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Proyecto</p>
+          <nav aria-label="Navegación proyecto"><a href="../sobre.html">Sobre</a><a href="../contacto.html">Contacto</a><a href="../contacto.html#newsletter">Newsletter</a><a href="../legal.html#aviso">Aviso legal</a></nav>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Contacto</p>
+          <address><p><a href="mailto:hola@derechoalgoritmico.es">hola@derechoalgoritmico.es</a></p><p style="margin-top:var(--s1);"><a href="#" rel="noopener">LinkedIn</a></p><p style="margin-top:var(--s1);"><a href="#" rel="noopener">RSS</a></p></address>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <span>© <span id="anioActual">2026</span> Derecho Algorítmico · www.derechoalgoritmico.es</span>
+        <ul class="footer__bar-links" role="list"><li><a href="../legal.html#aviso">Aviso legal</a></li><li><a href="../legal.html#privacidad">Privacidad</a></li><li><a href="../legal.html#cookies">Cookies</a></li></ul>
+        <span>Hecho con criterio editorial</span>
+      </div>
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
