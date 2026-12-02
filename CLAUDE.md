@@ -114,3 +114,6 @@ Se usa la **foto real** del autor (`assets/img/autor/retrato.webp`, 400×400, re
 Nueva página única montada: `index.html` + `assets/css/site.css` + `assets/js/site.js` (anclas, claro/oscuro, hero con red neuronal, banda, cuenta atrás al 9-dic, Autor, Publicaciones filtrables desde `contenido/publicaciones.json`, Líneas, Recursos con enlaces oficiales, Agenda, Archivo, Contacto). Posts desde `contenido/posts.json` (todos con `borrador: true` hasta que el autor los revise). Tipografías autoalojadas en `assets/fonts/` (sin Google Fonts). El índice antiguo está en `diseno/index-antiguo.html`. Sin verificar todavía en navegador. Pendiente: `articulo.html` (plantilla de post), `legal.html` y 404 con el nuevo estilo, Supabase, contador, CNAME/DNS.
 
 **Tono de la marca:** es un blog, no una revista: no usar "revista académica" en textos, metadatos ni redes.
+
+## Menú y secciones (decisión del autor, 2-dic-2026)
+Orden: Inicio, Actualidad, Líneas de investigación, Autor, Publicaciones, Archivo, Recursos, Contacto. **Sin Agenda y sin Multimedia** (retiradas; se pueden recuperar más adelante si el autor lo pide). La sección «Novedades» pasa a llamarse **Actualidad** (ancla `#actualidad`).
