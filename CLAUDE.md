@@ -117,3 +117,5 @@ Nueva página única montada: `index.html` + `assets/css/site.css` + `assets/js/
 
 ## Menú y secciones (decisión del autor, 2-dic-2026)
 Orden: Inicio, Actualidad, Líneas de investigación, Autor, Publicaciones, Archivo, Recursos, Contacto. **Sin Agenda y sin Multimedia** (retiradas; se pueden recuperar más adelante si el autor lo pide). La sección «Novedades» pasa a llamarse **Actualidad** (ancla `#actualidad`).
+
+Los trabajos **en prensa o en evaluación** no se muestran en la web (decisión del autor, 2-dic-2026): están guardados fuera de la web en `contenido/publicaciones-en-curso.json` para reincorporarlos cuando se publiquen.
