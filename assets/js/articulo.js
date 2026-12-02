@@ -1,0 +1,45 @@
+/* Página de un post: carga contenido/posts.json y el texto en Markdown de contenido/posts/<slug>.md.
+   Solo muestra posts publicados (borrador:false y fecha ya pasada). Con ?preview se pueden ver antes. */
+(function () {
+  var q = new URLSearchParams(location.search), slug = q.get('slug'), previa = q.has('preview');
+  var cab = document.getElementById('art-cab'), cuerpo = document.getElementById('art-cuerpo'), toc = document.getElementById('art-toc');
+  var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function inline(s) {
+    s = esc(s);
+    s = s.replace(/\[(\d+)\]/g, '<sup class="nota"><a href="#fuentes">[$1]</a></sup>');
+    s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
+    s = s.replace(/(https?:\/\/[^\s<)]+[^\s<).,;:])/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+    return s;
+  }
+  function md(t) {
+    var out = [], lista = null, tit = [];
+    t.split('\n').forEach(function (l) {
+      var m;
+      if (lista && !/^(- |\d+\. )/.test(l)) { out.push('</' + lista + '>'); lista = null; }
+      if (/^## /.test(l)) { var x = l.slice(3), id = x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); tit.push([id, x]); out.push('<h2 id="' + id + '">' + inline(x) + '</h2>'); }
+      else if ((m = l.match(/^- (.*)/))) { if (lista !== 'ul') { if (lista) out.push('</' + lista + '>'); out.push('<ul>'); lista = 'ul'; } out.push('<li>' + inline(m[1]) + '</li>'); }
+      else if ((m = l.match(/^\d+\. (.*)/))) { if (lista !== 'ol') { if (lista) out.push('</' + lista + '>'); out.push('<ol>'); lista = 'ol'; } out.push('<li>' + inline(m[1]) + '</li>'); }
+      else if (l.trim()) out.push('<p>' + inline(l) + '</p>');
+    });
+    if (lista) out.push('</' + lista + '>');
+    return { html: out.join('\n').replace('<h2 id="fuentes">', '<h2 id="fuentes">'), tit: tit };
+  }
+  function fallo(msg) { cuerpo.innerHTML = '<p>' + msg + ' <a href="index.html#actualidad">Volver a la actualidad</a>.</p>'; }
+  if (!slug) return fallo('No se ha indicado qué post abrir.');
+  fetch('contenido/posts.json').then(function (r) { return r.json(); }).then(function (d) {
+    var p = d.filter(function (x) { return x.slug === slug; })[0];
+    if (!p) return fallo('Este post no existe.');
+    var visible = !p.borrador && new Date(p.publicado_en).getTime() <= Date.now();
+    if (!visible && !previa) return fallo('Este post todavía no está publicado.');
+    var f = new Date(p.publicado_en);
+    document.title = p.titulo + ': Derecho Algorítmico';
+    var md_ = document.querySelector('meta[name=description]'); if (md_) md_.content = p.resumen;
+    cab.innerHTML = '<p class="fecha-art">' + f.getDate() + ' de ' + MESES[f.getMonth()] + ' de ' + f.getFullYear() + ' · unos 5 minutos de lectura' + (!visible ? ' · VISTA PREVIA' : '') + '</p><h1>' + esc(p.titulo) + '</h1><p class="resumen-art">' + esc(p.resumen) + '</p>' +
+      '<img class="portada-art" src="' + p.imagen + '" alt="Ilustración de portada del post «' + esc(p.titulo) + '»: una red de nodos conectados en tonos grises y granate" width="1600" height="900">';
+    return fetch('contenido/posts/' + slug + '.md').then(function (r) { return r.text(); }).then(function (t) {
+      var r = md(t); cuerpo.innerHTML = r.html;
+      toc.innerHTML = r.tit.map(function (x) { return '<li><a href="#' + x[0] + '">' + esc(x[1]) + '</a></li>'; }).join('');
+    });
+  }).catch(function () { fallo('No se ha podido cargar el post.'); });
+})();

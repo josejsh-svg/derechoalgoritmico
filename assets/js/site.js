@@ -83,7 +83,8 @@
   var posts = [];
   function pintarPosts() {
     var ahora = Date.now();
-    var vis = posts.filter(function (p) { return !p.borrador && new Date(p.publicado_en).getTime() <= ahora; })
+    var prev = location.search.indexOf('preview') > -1;
+    var vis = posts.filter(function (p) { return prev || (!p.borrador && new Date(p.publicado_en).getTime() <= ahora); })
                    .sort(function (a, b) { return new Date(b.publicado_en) - new Date(a.publicado_en); });
     var vac = '<div class="vacio">Los primeros cuatro posts se publican el <strong>miércoles 9 de diciembre de 2026</strong>.</div>';
     var nov = $('#lista-novedades'), arc = $('#lista-archivo'), dest = $('#ultimo-post');

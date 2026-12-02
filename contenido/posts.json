@@ -6,27 +6,27 @@
   "tipo": "novedad",
   "eje": 3,
   "publicado_en": "2026-12-09T09:00:00+01:00",
-  "borrador": true,
+  "borrador": false,
   "imagen": "assets/img/posts/post-01-portada.webp"
  },
  {
   "slug": "ehds-uso-secundario-entrenar-algoritmos",
   "titulo": "EHDS y entrenamiento de algoritmos: qué permite el uso secundario de datos de salud",
-  "resumen": "¿Puede utilizarse el Espacio Europeo de Datos de Salud para desarrollar y entrenar sistemas de IA, y con qué garantías?",
+  "resumen": "El Reglamento del Espacio Europeo de Datos de Salud permite entrenar y evaluar sistemas de IA con datos de salud, pero con permiso, entorno seguro y derecho de exclusión de cada persona.",
   "tipo": "novedad",
   "eje": 3,
   "publicado_en": "2026-12-09T09:05:00+01:00",
-  "borrador": true,
+  "borrador": false,
   "imagen": "assets/img/posts/post-02-portada.webp"
  },
  {
   "slug": "datos-de-salud-para-detectar-sesgos",
   "titulo": "Datos de salud para detectar sesgos: el Ómnibus de IA frente al EDPB",
-  "resumen": "¿Puede tratarse información sensible, como los datos de salud, para detectar y corregir sesgos en sistemas de IA?",
+  "resumen": "El Ómnibus digital de IA permite tratar datos sensibles, como los de salud, para detectar y corregir sesgos. Qué condiciones fija y qué advirtieron el CEPD y el SEPD.",
   "tipo": "novedad",
   "eje": 4,
   "publicado_en": "2026-12-09T09:10:00+01:00",
-  "borrador": true,
+  "borrador": false,
   "imagen": "assets/img/posts/post-03-portada.webp"
  },
  {
