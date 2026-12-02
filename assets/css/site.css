@@ -397,3 +397,37 @@ p{text-wrap:pretty}
 .rejilla{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
 .lineas{gap:1.5rem}
 .art .wrap,.art.wrap{max-width:1180px}
+
+/* ==========================================================================
+   Pasada de detalle (criterios de ui-ux-pro-max, impeccable, taste y emil-design-eng)
+   Estados reales, áreas de pulsación cómodas, transiciones concretas y cortas,
+   radios concéntricos, cifras tabulares y sin efectos hover en pantallas táctiles.
+   ========================================================================== */
+html{-webkit-tap-highlight-color:transparent}
+a,button,.btn,.mini{touch-action:manipulation}
+/* Transiciones solo de lo que cambia, nunca "all" */
+.btn,.mini,.menu a,.avatar-cab{transition-property:background-color,border-color,color,transform;transition-duration:.16s;transition-timing-function:cubic-bezier(.23,1,.32,1)}
+.btn:active,.mini:active,.avatar-cab:active{transform:scale(.97)}
+/* Áreas de pulsación de al menos 40 px */
+.mini{min-height:40px;display:inline-flex;align-items:center;justify-content:center}
+.menu a{min-height:40px}
+/* El efecto de elevación de las tarjetas solo donde hay ratón */
+@media (hover:none){.post:hover,.linea:hover{transform:none;border-color:var(--line)}.post:hover img{transform:none}}
+/* Radios concéntricos: la imagen respeta el radio de la tarjeta menos su borde */
+.post{border-radius:12px}
+.post .img{border-radius:11px 11px 0 0}
+@media (min-width:900px){#lista-novedades .post:first-child .img{border-radius:11px 0 0 11px}}
+/* Contorno fino interior en imágenes: las separa del fondo sin sombras */
+.post .img img,.portada-art,.img-dest img{outline:1px solid rgb(0 0 0 / .07);outline-offset:-1px}
+/* Cifras con ancho fijo para que no salten */
+.fecha b,.cuenta b,.anio,.linea-tiempo b,.fec-fr,.fecha-art{font-variant-numeric:tabular-nums}
+/* Entrada escalonada de las tarjetas (rápida, desde scale .96) */
+.rejilla .post:nth-child(2){transition-delay:.05s}.rejilla .post:nth-child(3){transition-delay:.1s}.rejilla .post:nth-child(4){transition-delay:.15s}
+/* Enfoque visible y coherente */
+:focus-visible{outline-offset:2px}
+.menu a:focus-visible,.btn:focus-visible,.mini:focus-visible{outline-offset:2px}
+/* Estado de carga y estado vacío con instrucción clara */
+.vacio{font-size:1rem;line-height:1.5}
+/* Párrafos largos con renglones equilibrados */
+.presenta p,.art-texto p,.resumen-art{text-wrap:pretty}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
