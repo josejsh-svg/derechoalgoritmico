@@ -15,7 +15,7 @@ Proyecto **académico**: revista/blog digital sobre Derecho e inteligencia artif
 - Coste cero: todo con planes gratuitos.
 
 ## Estado actual
-Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en Cloudflare Pages. Documentación: `README.md`, `BUILD-SPEC.md`, `GUIA-DESPLIEGUE-Y-MANTENIMIENTO.md`.
+Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en **GitHub Pages** (el autor tiene cuenta; los datos dinámicos van en Supabase, que el autor también tiene). Los archivos `_headers`, `_redirects` y la guía de despliegue son de Cloudflare y están desfasados: reescribir la guía para GitHub Pages (rama `main`, carpeta raíz, `.nojekyll` ya existe, dominio propio con CNAME y registros DNS). Documentación: `README.md`, `BUILD-SPEC.md`, `GUIA-DESPLIEGUE-Y-MANTENIMIENTO.md`.
 
 ## Identidad: nombre y logotipo (cerrado, no rediseñar)
 - Nombre: **Derecho Algorítmico**. Lema sugerido: *Derecho, algoritmos e inteligencia artificial*.
@@ -58,6 +58,14 @@ Base dinámica ya preparada en el repo (aún sin conectar):
 
 Fase 1 (mínima): crear proyecto Supabase, ejecutar schema.sql, rellenar config.js, página `admin.html` para crear posts, y que la home y `articulo.html` los lean. Fase 2: rediseño con anclas, grises y granates. Fase 3: extras (glosario, línea del tiempo, citas, newsletter).
 
+## Lanzamiento y portadas
+- **Lanzamiento: miércoles 9 de diciembre de 2026, con cuatro posts ya publicados**; después, un post semanal. Borradores en `borradores/post-01…04`; plan en `borradores/PLAN-9-DICIEMBRE.md`; resumen de todo en `PROYECTO-RESUMEN.md`.
+- **Cada post lleva una imagen de portada creada por Claude.** No se generan fotografías: se crean **ilustraciones vectoriales** en el estilo de la marca (nodos, líneas finas, granate sobre gris), en SVG y PNG, formato 1600 × 900, con versión clara y oscura, en `assets/img/posts/post-NN-portada*.svg|png`, con texto alternativo descriptivo. Además, una tarjeta para redes de 1200 × 630 en `redes/`. Si el autor quiere fotografía real, debe aportarla o usar imágenes con licencia libre indicando la fuente; no se descargan fotos de personas.
+- Posts de lanzamiento: 1) ¿Quién ha mirado mi historia clínica? (completo en borrador), 2) EHDS y uso secundario para entrenar algoritmos, 3) Datos de salud para detectar sesgos (Ómnibus de IA vs EDPB), 4) 2 de diciembre en el Reglamento de IA. Los posts 2-4 están en esquema y hay que desarrollarlos y verificarlos.
+
+## Datos pendientes del autor (pedírselos al empezar)
+Nombre y filiación, bio breve, foto o avatar, enlaces (ORCID, LinkedIn, Scholar, Dialnet, X, correo); lista de publicaciones con DOI/enlace/PDF; confirmar líneas de investigación; ámbito (España y UE o también comparado); extensión de los posts; licencia del contenido; dominio y registrador; redes para difundir; texto de presentación; URL y clave `anon` de Supabase; confirmar que GitHub Pages está activado. Lista completa en `PROYECTO-RESUMEN.md`.
+
 ## Ritmo de publicación
 - Se publica **un post por semana**: actualidad jurídica sobre IA o trabajos/cuestiones del ámbito académico del autor.
 - El autor irá aportando el material (textos, notas, imágenes) y Claude lo convierte en posts.
@@ -69,7 +77,7 @@ Fase 1 (mínima): crear proyecto Supabase, ejecutar schema.sql, rellenar config.
 - Al empezar, abrirla en el navegador para ver tipografía, espaciados y animaciones reales (la extracción en texto no los da). Adaptarlo con colores neutros y a formato blog/revista, no a evento.
 
 ## Lo que falta (próximos pasos, en este orden)
-1. **Contador de visitas**: activar Cloudflare Web Analytics (sin cookies) e insertar su script en todas las páginas.
+1. **Contador de visitas** sin cookies e insertado en todas las páginas. Decidir con el autor: GoatCounter o Cloudflare Web Analytics (ambos gratuitos y compatibles con GitHub Pages), o un contador propio en Supabase.
 2. **Panel de administración** para subir posts sin editar HTML a mano: Supabase (plan gratuito) como base de datos + login, y una página `admin.html` con formulario (título, categoría, resumen, cuerpo, fecha, publicado sí/no).
 3. **Publicaciones dinámicas**: que `publicaciones.html` y la home lean los posts desde Supabase, y una plantilla única `articulo.html?slug=...` en lugar de un HTML por artículo. Mantener el buscador y filtros por categoría.
 4. **Rediseño visual** según la dirección de diseño: nueva paleta neutra, imágenes dinámicas y herramientas visuales (gráficos, líneas de tiempo, diagramas) integrables dentro de los posts, sin romper rendimiento ni accesibilidad.
