@@ -89,3 +89,9 @@ Nombre y filiación, bio breve, foto o avatar, enlaces (ORCID, LinkedIn, Scholar
 - Accesibilidad AA y responsive mobile-first.
 - Las claves públicas de Supabase (anon key) pueden ir en el front; **nunca** subir la `service_role` key.
 - Explicar al usuario, paso a paso, cualquier acción que tenga que hacer él (cuentas, claves, DNS).
+
+## Dominio, herramientas y animación (acordado el 2 de diciembre)
+- **Dominio**: `derechoalgoritmico.es` aparece disponible en Piensa Solutions (el autor lo estaba valorando). Solo se compra el dominio: **no** contratar hosting ni WordPress, la web va en GitHub Pages. Antes de pagar: precio de renovación y acceso a la zona DNS. DNS: cuatro registros A (185.199.108.153, .109.153, .110.153, .111.153) y CNAME `www` hacia `pepesanchez1993.github.io`; archivo `CNAME` en el repo; activar "Enforce HTTPS". Hacerlo pronto por la propagación. Plan B: `pepesanchez1993.github.io/derechoalgoritmico`. Alternativas si no se compra: `.com`, `.eu`, `.org` o `derecho-algoritmico.es`.
+- **Skill Taste** (`Leonxlnx/taste-skill`, `design-taste-frontend`): skill de diseño anti-plantilla para Claude Code. Usar la v1 estable (`npx -y skills add leonxlnx/taste-skill --skill design-taste-frontend-v1 --agent claude-code`); la v2 es experimental. Manda siempre la paleta gris + granate, el logo y el estilo fodertics.
+- **MCP opcionales**: Figma (conector de claude.ai, plan gratuito) y Playwright (`claude mcp add playwright -- npx @playwright/mcp@latest`, requiere Node.js) para revisar capturas, modo oscuro y móvil.
+- **Animación** (principios de Emil Kowalski): `ease-out` en entradas y salidas; menos de 300 ms; salida algo más rápida; los elementos que aparecen parten de scale(0.95), no de 0; respetar siempre `prefers-reduced-motion`.

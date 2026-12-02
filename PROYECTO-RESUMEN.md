@@ -85,3 +85,9 @@ Revista/blog **académico** sobre Derecho e inteligencia artificial: novedades n
 - Tarea semanal automática de revisión de novedades: pendiente de decidir (requiere confirmar día, alcance y dónde se entregan los borradores).
 - El análisis del post 1 sobre el **calendario del EHDS** (art. 105: aplicación escalonada hasta 2029/2031) es una lectura propia que debe validar el autor.
 - Las fuentes marcadas como secundarias (STS 789/2026, resolución PD-00068-2026, sentencia de la Audiencia Nacional de 2024) hay que leerlas en origen antes de publicar.
+
+## Acordado el 2 de diciembre (noche)
+- Dominio `derechoalgoritmico.es`: solo comprar el dominio en Piensa Solutions, sin hosting; DNS hacia GitHub Pages (ver CLAUDE.md).
+- Instalar la skill Taste v1 y, opcionalmente, los MCP de Figma y Playwright.
+- Aplicar los principios de animación de Emil Kowalski (ver CLAUDE.md).
+- Mañana: arrancar con PROMPT-INICIO.md; Claude pedirá primero los datos del autor.
