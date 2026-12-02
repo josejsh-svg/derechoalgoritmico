@@ -192,7 +192,7 @@ section:first-of-type{border-top:0}
 @media (max-width:620px){.lineas{grid-template-columns:1fr}}
 .linea{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;counter-increment:l;position:relative;transition:transform .22s var(--ease),border-color .22s var(--ease)}
 .linea:hover{transform:translateY(-3px);border-color:var(--accent)}
-.linea::before{content:"0" counter(l);font:500 2.8rem/1 var(--serif);color:var(--accent-text);display:block;margin-bottom:.8rem}
+.linea{border-top:3px solid var(--accent)}
 .linea h3{font-size:1.2rem;line-height:1.3;margin-bottom:.6rem}
 .linea p{color:var(--muted);font-size:.93rem;margin:0}
 
@@ -383,3 +383,7 @@ p{text-wrap:pretty}
 
 /* Subtítulo en forma de pregunta */
 .subtit{font:italic 400 clamp(1.25rem,2.4vw,1.6rem)/1.35 var(--serif);color:var(--accent-text);margin:0 0 1.4rem;max-width:34ch}
+
+/* Ajustes tras revisión en navegador */
+.menu a{white-space:nowrap;padding-inline:.55rem}
+.hero .acciones{margin-top:1.4rem}

@@ -27,7 +27,7 @@
   }
   function fallo(msg) { cuerpo.innerHTML = '<p>' + msg + ' <a href="index.html#actualidad">Volver a la actualidad</a>.</p>'; }
   if (!slug) return fallo('No se ha indicado qué post abrir.');
-  fetch('contenido/posts.json').then(function (r) { return r.json(); }).then(function (d) {
+  fetch('contenido/posts.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     var p = d.filter(function (x) { return x.slug === slug; })[0];
     if (!p) return fallo('Este post no existe.');
     var visible = !p.borrador && new Date(p.publicado_en).getTime() <= Date.now();
