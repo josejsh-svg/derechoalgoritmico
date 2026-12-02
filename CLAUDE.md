@@ -17,6 +17,15 @@ Proyecto **académico**: revista/blog digital sobre Derecho e inteligencia artif
 ## Estado actual
 Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en Cloudflare Pages. Documentación: `README.md`, `BUILD-SPEC.md`, `GUIA-DESPLIEGUE-Y-MANTENIMIENTO.md`.
 
+## Ritmo de publicación
+- Se publica **un post por semana**: actualidad jurídica sobre IA o trabajos/cuestiones del ámbito académico del autor.
+- El autor irá aportando el material (textos, notas, imágenes) y Claude lo convierte en posts.
+- Los posts deben poder **programarse**: campo `publicado_en` (fecha); la web solo muestra los posts con fecha ya pasada. Así se pueden subir varios de golpe y salen solos cada semana.
+- La home destaca el último post y una sección "Esta semana"; el resto va a un archivo cronológico con filtros.
+
+## Referencia de estilo
+- El autor quiere un estilo como el de **fodertics.com** (no se ha podido leer desde la sesión móvil). Al empezar, abrirla en el navegador y extraer: layout, tipografía, uso de imágenes y animaciones. Adaptarlo con colores neutros.
+
 ## Lo que falta (próximos pasos, en este orden)
 1. **Contador de visitas**: activar Cloudflare Web Analytics (sin cookies) e insertar su script en todas las páginas.
 2. **Panel de administración** para subir posts sin editar HTML a mano: Supabase (plan gratuito) como base de datos + login, y una página `admin.html` con formulario (título, categoría, resumen, cuerpo, fecha, publicado sí/no).
