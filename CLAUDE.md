@@ -25,13 +25,20 @@ Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en Cloud
 - **Iconos de sección** (mismo lenguaje que el logo: nodos, líneas finas, un camino o nodo activo en granate): `assets/img/icons/icono-{inicio,novedades,autor,publicaciones,lineas,recursos,multimedia,agenda,archivo,contacto}.svg`, viewBox 64x64, fondo transparente. Colores por variables CSS con valor por defecto: `--icon-ink` (#2B2D31), `--icon-accent` (#7B1E2B), `--icon-muted` (#9A9DA3). **Usarlos en línea (inline SVG) o con `<svg><use>`** para que respondan al modo oscuro (definir las tres variables en `[data-theme="dark"]`: #F5F4F2, #C0566A, #8A8D93); como `<img>` solo se ven con los colores claros. Un icono por sección ancla del menú y de los títulos. Para nuevas secciones o avatares, crear iconos con esta misma estructura (no usar librerías de iconos genéricas).
 - **Pendiente de integrar**: el sitio aún usa el favicon y la cabecera antiguos. Sustituir `assets/img/favicon.svg` por `assets/img/logo/favicon.svg`, poner el logo en la cabecera (versión clara u oscura según el tema) y en `og-default`.
 
+## Contenido editorial (lo que se publicará)
+- **Actualidad normativa y jurisprudencial** sobre derecho tecnológico, y en concreto sobre el **derecho de la inteligencia artificial**: nuevas normas (UE y España) y sentencias (TJUE, Tribunal Constitucional, Tribunal Supremo y otros tribunales) a medida que aparecen.
+- **Publicaciones propias del autor** sobre estos temas, y cuestiones de **derecho constitucional** (derechos fundamentales, garantías) y **derecho procesal** (proceso, prueba, tutela judicial) relacionadas con la IA y lo digital.
+- Tono: académico pero accesible. Cada post de actualidad: qué ha pasado, por qué importa, y breve análisis del autor.
+- Líneas de investigación propuestas (a confirmar con el autor): 1) Regulación de la IA, 2) Jurisprudencia y sentencias, 3) Derechos fundamentales y derecho constitucional, 4) Derecho procesal y justicia digital, 5) Publicaciones y trabajos propios.
+- **Rigor**: antes de publicar cualquier norma o sentencia, verificarla en fuente oficial (BOE, EUR-Lex, CENDOJ, Tribunal Constitucional, TJUE), indicar fecha y referencia exacta, y enlazar la fuente. No dar por válida una norma o sentencia solo por una noticia. Los textos legales y las sentencias se citan con enlace y no se copian enteros.
+
 ## Estructura: página única con anclas internas
 Una sola página larga con menú fijo y anclas (estilo fodertics.usal.es), más una página de detalle por post (`articulo.html?slug=...`). Secciones, en orden:
 1. **Inicio**: titular con cursiva en palabras clave, breve presentación, último post destacado.
 2. **Novedades** (actualidad): el post semanal sobre actualidad jurídica de la IA (normativa, sentencias, noticias). Tarjetas con fecha grande.
 3. **Autor**: quién soy, formación, trayectoria, retrato, enlaces (ORCID, LinkedIn, Google Scholar).
 4. **Publicaciones del autor**: trabajos académicos propios (artículos, capítulos, ponencias, TFG/TFM, comunicaciones) con año en grande, filtros por tipo y año, botón "cómo citar" y enlace al PDF o DOI.
-5. **Líneas de investigación**: 3-5 ejes temáticos en tarjetas (p. ej. IA y administración pública, sesgos y no discriminación, protección de datos, responsabilidad, justicia predictiva), cada uno filtra los posts.
+5. **Líneas de investigación**: 3-5 ejes temáticos en tarjetas (ver "Contenido editorial": regulación de la IA, jurisprudencia, derechos fundamentales y derecho constitucional, derecho procesal y justicia digital, publicaciones propias), cada uno filtra los posts.
 6. **Recursos**: normativa (Reglamento europeo de IA, RGPD, leyes españolas), jurisprudencia, bibliografía, glosario con tooltips y línea del tiempo de normativa.
 7. **Multimedia**: vídeos, ponencias, podcasts (YouTube click-to-load).
 8. **Agenda**: congresos, seminarios y fechas de interés, con calendario en secuencia.
