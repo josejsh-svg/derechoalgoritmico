@@ -17,7 +17,7 @@ Doctor en Derecho por la Universidad de Salamanca (tesis sobre derechos fundamen
 ## Puntos que hay que decidir con el autor
 - **Perfil público:** solo académico, sin mención al Consejo Consultivo (decisión del autor, 2-dic-2026). El aviso legal incluirá una cláusula genérica: las opiniones son personales y académicas y no representan a ninguna institución. El correo `@usal.es` no implica representación de la USAL.
 - **Qué publicar del CV:** propongo mostrar titulación, cargo, líneas, publicaciones y ponencias seleccionadas, y no certificados, notas medias ni datos de registro.
-- Enlaces recibidos: LinkedIn (https://www.linkedin.com/in/josesanchezhernandez/) y X (https://x.com/JoseSanchezTIC). Correo de contacto: jose_jsh@usal.es. Faltan el enlace de Google Scholar y la foto o avatar.
+- Enlaces recibidos: LinkedIn (https://www.linkedin.com/in/josesanchezhernandez/) y X (https://x.com/JoseSanchezTIC). Correo de contacto: jose_jsh@usal.es. Foto recibida (retrato oscuro, 400×400) en `assets/img/autor/retrato.*`; la resolución es baja, conviene una versión mayor si se usa a gran tamaño. Falta el enlace de Google Scholar.
 - FODERTICS (el foro de la web de referencia de estilo) es un foro en el que el autor participa desde 2015: se puede enlazar y citar en la sección Autor.
 - Los trabajos en prensa o en evaluación se muestran con su estado, sin anunciar aceptación si no la hay.
 - Posts con gancho propio: STS 1119/2025 (transparencia algorítmica), IA agéntica, k-anonimidad y enfermedades raras, genoma y EHDS.
