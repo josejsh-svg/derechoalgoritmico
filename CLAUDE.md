@@ -4,7 +4,14 @@ Proyecto **académico**: revista/blog digital sobre Derecho e inteligencia artif
 
 ## Objetivo
 - Publicar posts de blog e información jurídica sobre IA (artículos, recursos, multimedia).
-- Diseño propio, visual y dinámico. **Nada de plantillas tipo WordPress**: mantener la identidad editorial existente (ver `BUILD-SPEC.md`: Fraunces + Inter, paleta papel/burdeos/petróleo, modo claro/oscuro).
+- Diseño propio, visual y dinámico. **Nada de plantillas tipo WordPress.**
+
+## Dirección de diseño (decidida por el autor, prevalece sobre `BUILD-SPEC.md`)
+- **Formato y colores neutros**: base blanco/negro/grises, un único acento sobrio como mucho. Abandonar la paleta burdeos/petróleo del spec original.
+- **Muy potente a nivel visual**: uso dinámico de imágenes (hero a gran formato, imágenes que reaccionan al scroll, galerías, transiciones suaves) y herramientas visuales (gráficos interactivos, líneas de tiempo, diagramas, mapas conceptuales, comparativas de normativa).
+- **Atractiva de leer**: tipografía cuidada, buen ancho de línea, mucho espacio en blanco, barra de progreso de lectura, índice lateral, citas y datos destacados.
+- Sigue siendo ligera y rápida: imágenes optimizadas (WebP/AVIF, lazy-load) y librerías visuales ligeras cargadas solo donde se usan.
+- Mantener modo claro/oscuro.
 - Coste cero: todo con planes gratuitos.
 
 ## Estado actual
@@ -14,7 +21,7 @@ Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en Cloud
 1. **Contador de visitas**: activar Cloudflare Web Analytics (sin cookies) e insertar su script en todas las páginas.
 2. **Panel de administración** para subir posts sin editar HTML a mano: Supabase (plan gratuito) como base de datos + login, y una página `admin.html` con formulario (título, categoría, resumen, cuerpo, fecha, publicado sí/no).
 3. **Publicaciones dinámicas**: que `publicaciones.html` y la home lean los posts desde Supabase, y una plantilla única `articulo.html?slug=...` en lugar de un HTML por artículo. Mantener el buscador y filtros por categoría.
-4. Mejoras visuales/dinámicas (animaciones suaves, lectura con progreso, etc.) sin romper rendimiento ni accesibilidad.
+4. **Rediseño visual** según la dirección de diseño: nueva paleta neutra, imágenes dinámicas y herramientas visuales (gráficos, líneas de tiempo, diagramas) integrables dentro de los posts, sin romper rendimiento ni accesibilidad.
 
 ## Reglas de trabajo
 - Sin frameworks ni build step salvo que se decida explícitamente.
