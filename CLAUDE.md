@@ -101,3 +101,6 @@ Antes del 9 de diciembre, recorrer `borradores/CHECKLIST-PRE-LANZAMIENTO.md` (20
 
 ## Autor (CV recibido el 2-dic-2026)
 Autor: **José Sánchez Hernández**, doctor en Derecho (USAL), docente e investigador, cofundador de la spin-off Nivolap. **Perfil exclusivamente académico: no mencionar el Consejo Consultivo ni su cargo allí** (decisión del autor). Destacar la spin-off de la USAL. Correo: jose_jsh@usal.es. Datos en `contenido/autor.json`, `contenido/publicaciones.json` y `contenido/autor.md`. El aviso legal lleva una cláusula genérica de opiniones personales y académicas.
+
+## Retrato del autor
+Avatar ilustrado (`assets/img/autor/avatar.svg`, fondo blanco con red neuronal en granate y gris) que al pasar el puntero muestra la foto real (`retrato.webp`). Componente listo en `componentes/retrato-autor.html` y `assets/css/componentes/retrato-autor.css` (accesible por teclado, táctil y con `prefers-reduced-motion`). Usar en la sección Autor.

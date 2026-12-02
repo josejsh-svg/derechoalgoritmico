@@ -1,0 +1,17 @@
+<!-- Retrato del autor con cambio avatar -> foto real al pasar el puntero.
+     Uso: pegar este bloque en la sección Autor e incluir el CSS y el script. -->
+<link rel="stylesheet" href="assets/css/componentes/retrato-autor.css">
+
+<button class="retrato-autor" type="button" aria-label="José Sánchez Hernández. Pulsa o pasa el puntero para ver su foto">
+  <img class="avatar" src="assets/img/autor/avatar.svg" width="800" height="800" loading="lazy"
+       alt="Avatar ilustrado de José Sánchez Hernández con gafas, barba corta y traje azul marino, sobre una red neuronal">
+  <img class="foto" src="assets/img/autor/retrato.webp" width="400" height="400" loading="lazy"
+       alt="Fotografía de José Sánchez Hernández, con traje oscuro y gafas, sobre fondo negro">
+</button>
+
+<script>
+/* En pantallas táctiles no hay "hover": al tocar, alterna entre avatar y foto. */
+document.querySelectorAll('.retrato-autor').forEach(function (b) {
+  b.addEventListener('click', function () { b.classList.toggle('activo'); });
+});
+</script>
