@@ -121,3 +121,5 @@ Orden: Inicio, Actualidad, Líneas de investigación, Autor, Publicaciones, Arch
 Los trabajos **en prensa o en evaluación** no se muestran en la web (decisión del autor, 2-dic-2026): están guardados fuera de la web en `contenido/publicaciones-en-curso.json` para reincorporarlos cuando se publiquen.
 
 Sin newsletter por ahora (decisión del autor, 2-dic-2026): la sección Contacto solo lleva correo y enlaces a redes.
+
+Privacidad (decisión del autor, 2-dic-2026): el sitio **no trata datos personales** (sin formularios, newsletter ni cookies). `legal.html` está reescrita en el diseño nuevo y lo dice así. **Si se añade un contador de visitas, volver a revisar `legal.html`** (debe ser sin cookies y sin datos personales) y, si se usa Supabase para algo que guarde datos de visitantes, actualizarla.

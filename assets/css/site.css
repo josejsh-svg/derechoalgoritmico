@@ -245,3 +245,14 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--s
   .entra,.rev{opacity:1;transform:none}
   .hero-red{transform:translateY(-50%)!important}
 }
+
+/* ---------- Página legal ---------- */
+.legal{padding-top:clamp(3rem,7vw,5rem)}
+.legal .wrap{max-width:820px}
+.legal-sec{margin-top:2.4rem}
+.legal-sec h2{font-size:1.8rem;margin-bottom:1rem}
+.legal-sec h3{font:600 1.05rem var(--sans);margin:1.6rem 0 .4rem;letter-spacing:0}
+.legal-sec ul{padding-left:1.2rem}
+.legal-sec li{margin-bottom:.5rem}
+.legal-sec code{background:var(--surface-2);padding:.1rem .35rem;border-radius:5px;font-size:.9em}
+hr.sep{border:0;border-top:1px solid var(--line);margin:2.6rem 0 0}
