@@ -269,3 +269,11 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:2.6rem 0 0}
 /* Frase de firma con taza */
 .hecho{display:flex;align-items:center;gap:.6rem;margin:1rem 0 0;color:var(--muted);font-size:1rem}
 .hecho .taza{flex:none;color:var(--accent-text)}
+
+/* Logotipo horizontal en la portada */
+.logo-hero{margin-bottom:1.2rem}
+.logo-hero img{height:72px;width:auto;display:block}
+.logo-hero .logo-oscuro{display:none}
+[data-theme="dark"] .logo-hero .logo-claro{display:none}
+[data-theme="dark"] .logo-hero .logo-oscuro{display:block}
+@media (max-width:620px){.logo-hero img{height:56px}}
