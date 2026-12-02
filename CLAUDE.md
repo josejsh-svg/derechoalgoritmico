@@ -7,7 +7,7 @@ Proyecto **académico**: revista/blog digital sobre Derecho e inteligencia artif
 - Diseño propio, visual y dinámico. **Nada de plantillas tipo WordPress.**
 
 ## Dirección de diseño (decidida por el autor, prevalece sobre `BUILD-SPEC.md`)
-- **Formato y colores neutros**: base blanco/negro/grises, un único acento sobrio como mucho. Abandonar la paleta burdeos/petróleo del spec original.
+- **Paleta decidida por el autor: grises + tonos granates.** Base en grises (blanco roto, grises claros y carbón) y granate como color de acento y de énfasis (enlaces, botones, destacados, gráficos), con variantes más claras y más oscuras del granate. Sustituye la paleta burdeos/petróleo del spec original (se descarta el verde petróleo). Formato limpio y sobrio. Definirla con variables CSS en modo claro y oscuro, con contraste AA.
 - **Muy potente a nivel visual**: uso dinámico de imágenes (hero a gran formato, imágenes que reaccionan al scroll, galerías, transiciones suaves) y herramientas visuales (gráficos interactivos, líneas de tiempo, diagramas, mapas conceptuales, comparativas de normativa).
 - **Atractiva de leer**: tipografía cuidada, buen ancho de línea, mucho espacio en blanco, barra de progreso de lectura, índice lateral, citas y datos destacados.
 - Sigue siendo ligera y rápida: imágenes optimizadas (WebP/AVIF, lazy-load) y librerías visuales ligeras cargadas solo donde se usan.
@@ -24,7 +24,8 @@ Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en Cloud
 - La home destaca el último post y una sección "Esta semana"; el resto va a un archivo cronológico con filtros.
 
 ## Referencia de estilo
-- El autor quiere un estilo como el de **fodertics.com** (no se ha podido leer desde la sesión móvil). Al empezar, abrirla en el navegador y extraer: layout, tipografía, uso de imágenes y animaciones. Adaptarlo con colores neutros.
+- El autor quiere un estilo como el de **https://fodertics.usal.es/** (web de un fórum académico de la USAL; la URL correcta no es fodertics.com). Resumen extraído en texto: una sola página con anclas y menú, bloques con titular breve + subtítulo + contenido, énfasis en cursiva en palabras clave de los titulares, tarjetas temáticas, pasos numerados, calendario en secuencia, carteles en cuadrícula con el año en grande, fotos, mapa SVG con marcadores, contador regresivo con botón de pausa, banda de palabras clave en movimiento, base oscura azul-verdosa (#03161A), sin cookies ni seguimiento.
+- Al empezar, abrirla en el navegador para ver tipografía, espaciados y animaciones reales (la extracción en texto no los da). Adaptarlo con colores neutros y a formato blog/revista, no a evento.
 
 ## Lo que falta (próximos pasos, en este orden)
 1. **Contador de visitas**: activar Cloudflare Web Analytics (sin cookies) e insertar su script en todas las páginas.
