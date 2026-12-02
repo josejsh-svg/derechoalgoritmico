@@ -55,7 +55,7 @@ Edita las variables CSS en `assets/css/styles.css`, sección `:root` (modo claro
 En `multimedia.html` (y en `index.html` para los de la home), localiza cada `<div class="yt-facade" data-yt="VIDEO_ID">` y sustituye `VIDEO_ID` por el identificador del vídeo (los caracteres tras `watch?v=` en la URL de YouTube).
 
 ### Cambiar el correo de contacto
-Busca `hola@derechoalgoritmico.es` en todos los archivos HTML y sustitúyelo por tu dirección real.
+Busca `jose_jsh@usal.es` en todos los archivos HTML y sustitúyelo por tu dirección real.
 
 ---
 
