@@ -51,12 +51,19 @@ p{margin:0 0 1em}
 .cab{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .cab .wrap{display:flex;align-items:center;gap:1.5rem;min-height:84px}
 .marca{display:flex;align-items:center;flex-shrink:0}
-/* Logo: se muestra la versión clara o la oscura según el tema (solo una a la vez) */
-.marca img{height:60px;width:auto;display:block}
+/* Marca: «A» de red neuronal + nombre en texto (derecho 300, algorítmico 700, granate) */
+.marca{gap:.85rem}
+.marca img{height:56px;width:auto;display:block}
+.marca-txt{display:flex;flex-direction:column;line-height:1}
+.marca .nombre{font:300 1.75rem/1 var(--sans);letter-spacing:-.025em;color:var(--accent-text);white-space:nowrap}
+.marca .n2{font-weight:700}
+.marca .lema-mini{font:500 .66rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.5rem;white-space:nowrap}
 .marca .logo-oscuro,.pie .logo-oscuro{display:none}
-[data-theme="dark"] .marca .logo-claro,[data-theme="dark"] .pie .logo-claro{display:none}
-[data-theme="dark"] .marca .logo-oscuro,[data-theme="dark"] .pie .logo-oscuro{display:block}
-@media (max-width:620px){.marca img{height:48px}}
+[data-theme="dark"] .marca .logo-claro{display:none}
+[data-theme="dark"] .marca .logo-oscuro{display:block}
+.pie .marca img{height:48px}
+.pie .marca .nombre{font-size:1.5rem}
+@media (max-width:620px){.marca img{height:44px}.marca .nombre{font-size:1.3rem}.marca .lema-mini{display:none}}
 .menu{display:flex;gap:.15rem;margin-left:auto;list-style:none;padding:0;margin-block:0;align-items:center}
 .menu a{display:flex;align-items:center;gap:.4rem;padding:.5rem .65rem;border-radius:999px;color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:500;transition:background .18s var(--ease),color .18s var(--ease)}
 .menu a:hover,.menu a.activo{background:var(--accent-soft);color:var(--accent-text)}
@@ -222,7 +229,7 @@ section:first-of-type{border-top:0}
 /* ---------- Pie ---------- */
 footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--surface)}
 .pie{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:start}
-.pie img{height:56px;width:auto}
+
 .pie small{display:block;color:var(--muted);font-size:.85rem;line-height:1.55;margin-top:.8rem;max-width:62ch}
 .pie ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;justify-content:flex-end}
 @media (max-width:760px){.pie{grid-template-columns:1fr}.pie ul{justify-content:flex-start}}

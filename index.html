@@ -17,8 +17,8 @@
   <link rel="apple-touch-icon" href="assets/img/logo/favicon-180.png">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css">
-  <link rel="stylesheet" href="assets/css/componentes/retrato-autor.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=4">
+  <link rel="stylesheet" href="assets/css/componentes/retrato-autor.css?v=4">
   <!-- Aplica el tema guardado ANTES de pintar, para evitar el parpadeo -->
   <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})();</script>
 </head>
@@ -30,8 +30,9 @@
 <header class="cab">
   <div class="wrap">
     <a class="marca" href="#inicio" aria-label="Derecho Algorítmico, inicio">
-      <img class="logo-claro" src="assets/img/logo/logo.svg" alt="Derecho Algorítmico" width="210" height="60">
-      <img class="logo-oscuro" src="assets/img/logo/logo-dark.svg" alt="" width="210" height="60">
+      <img class="logo-claro" src="assets/img/logo/logo-icon.svg" alt="" width="56" height="56">
+      <img class="logo-oscuro" src="assets/img/logo/logo-icon-dark.svg" alt="" width="56" height="56">
+      <span class="marca-txt"><span class="nombre"><span class="n1">derecho</span> <span class="n2">algorítmico</span></span><span class="lema-mini">Derecho · algoritmos · inteligencia artificial</span></span>
     </a>
     <button class="btn-menu" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -256,14 +257,17 @@
 <footer>
   <div class="wrap pie">
     <div>
-      <img class="logo-claro" src="assets/img/logo/logo.svg" alt="Derecho Algorítmico" width="196" height="56">
-      <img class="logo-oscuro" src="assets/img/logo/logo-dark.svg" alt="" width="196" height="56">
+      <a class="marca" href="#inicio" aria-label="Derecho Algorítmico, inicio">
+        <img class="logo-claro" src="assets/img/logo/logo-icon.svg" alt="" width="48" height="48">
+        <img class="logo-oscuro" src="assets/img/logo/logo-icon-dark.svg" alt="" width="48" height="48">
+        <span class="marca-txt"><span class="nombre"><span class="n1">derecho</span> <span class="n2">algorítmico</span></span></span>
+      </a>
       <small>© 2026 José Sánchez Hernández. Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="noopener license">Creative Commons BY-NC-ND 4.0</a>: puedes compartirlo citando al autor, sin uso comercial ni obras derivadas. Las opiniones expresadas son personales y de carácter académico, y no representan a ninguna institución. Los contenidos son divulgación académica y no constituyen asesoramiento jurídico.</small>
     </div>
     <ul><li><a href="legal.html">Aviso legal y privacidad</a></li><li><a href="#contacto">Contacto</a></li><li><a href="#inicio">Volver arriba</a></li></ul>
   </div>
 </footer>
 
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=4" defer></script>
 </body>
 </html>
