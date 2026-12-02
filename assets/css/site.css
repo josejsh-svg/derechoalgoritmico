@@ -308,3 +308,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:2.6rem 0 0}
 /* Portadas más contenidas */
 .portada-art{max-width:34rem;aspect-ratio:16/9;object-fit:cover;margin:1.5rem 0 2rem}
 .post .img{aspect-ratio:2/1}
+
+/* Imagen del último post en la portada */
+.img-dest{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:6px;margin-bottom:1rem;background:var(--surface-2)}
+.img-dest img{width:100%;height:100%;object-fit:cover;display:block}

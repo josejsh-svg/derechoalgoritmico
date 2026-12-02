@@ -91,7 +91,7 @@
     var q = ($('#buscar-archivo') || {}).value || '', t = q.toLowerCase();
     if (nov) nov.innerHTML = vis.length ? vis.filter(function (p) { return p.tipo === 'novedad'; }).slice(0, 6).map(tarjeta).join('') || vac : vac;
     if (arc) { var l = vis.filter(function (p) { return !t || (p.titulo + ' ' + p.resumen).toLowerCase().indexOf(t) > -1; }); arc.innerHTML = l.length ? l.map(tarjeta).join('') : vac; }
-    if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<span class="etq">Último post</span><h3>' + p.titulo + '</h3><p>' + p.resumen + '</p><a class="btn" href="articulo.html?slug=' + p.slug + '">Leer</a>'; var c = $('#bloque-cuenta'); if (c) c.hidden = true; }
+    if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="articulo.html?slug=' + p.slug + '" tabindex="-1" aria-hidden="true"><img src="' + p.imagen + '" alt="" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + p.titulo + '</h3><p>' + p.resumen + '</p><a class="btn" href="articulo.html?slug=' + p.slug + '">Leer</a>'; var c = $('#bloque-cuenta'); if (c) c.hidden = true; }
   }
   fetch('contenido/posts.json').then(function (r) { return r.json(); }).then(function (d) { posts = d; pintarPosts(); }).catch(pintarPosts);
   var ba = $('#buscar-archivo'); if (ba) ba.addEventListener('input', pintarPosts);
