@@ -8,7 +8,7 @@ Imagen sugerida: `assets/img/og-default.png` (1200 × 630) o la tarjeta del post
 
 ## LinkedIn (versión principal)
 
-Hoy lanzo **Derecho Algorítmico**, un espacio académico sobre derecho, algoritmos e inteligencia artificial.
+Hoy lanzo **Derecho Algorítmico**, un blog sobre derecho, algoritmos e inteligencia artificial.
 
 Acabo de defender mi tesis doctoral sobre derechos fundamentales e inteligencia artificial, y quería llevar esa investigación a un formato abierto: un post semanal, de unos cinco minutos de lectura, con una norma nueva, una sentencia o una cuestión de investigación, siempre contrastada con fuente oficial.
 
@@ -33,7 +33,7 @@ Si te interesa el cruce entre derecho e IA, me encantará leer tus comentarios.
 ## X (hilo de 5 posts)
 
 **1/5**
-Lanzo Derecho Algorítmico: un espacio académico sobre derecho, algoritmos e inteligencia artificial.
+Lanzo Derecho Algorítmico: un blog sobre derecho, algoritmos e inteligencia artificial.
 
 Un post semanal de unos 5 minutos, con fuente oficial y análisis propio.
 

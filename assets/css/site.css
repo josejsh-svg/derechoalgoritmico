@@ -174,7 +174,9 @@ section:first-of-type{border-top:0}
 .nota-estado{font-size:.82rem;color:var(--muted)}
 
 /* ---------- Líneas de investigación ---------- */
-.lineas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;counter-reset:l}
+.lineas{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:l}
+@media (max-width:980px){.lineas{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.lineas{grid-template-columns:1fr}}
 .linea{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;counter-increment:l;position:relative;transition:transform .22s var(--ease),border-color .22s var(--ease)}
 .linea:hover{transform:translateY(-3px);border-color:var(--accent)}
 .linea::before{content:"0" counter(l);font:500 2.8rem/1 var(--serif);color:var(--accent-text);display:block;margin-bottom:.8rem}
