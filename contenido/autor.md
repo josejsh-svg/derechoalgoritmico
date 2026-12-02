@@ -15,7 +15,7 @@ Doctor en Derecho por la Universidad de Salamanca (tesis sobre derechos fundamen
 ## Puntos que hay que decidir con el autor
 - **Aviso de independencia (importante):** al ser funcionario y asesor del Consejo Consultivo, el aviso legal debe decir que las opiniones son personales y no representan a ninguna institución. Conviene validar compatibilidad y criterio de la institución antes del lanzamiento.
 - **Qué publicar del CV:** propongo mostrar titulación, cargo, líneas, publicaciones y ponencias seleccionadas, y no certificados, notas medias ni datos de registro.
-- Falta el enlace de Google Scholar, el correo de contacto, LinkedIn/X y la foto o avatar.
+- Enlaces recibidos: LinkedIn (https://www.linkedin.com/in/josesanchezhernandez/) y X (https://x.com/JoseSanchezTIC). Faltan el enlace de Google Scholar, el correo de contacto y la foto o avatar.
 - FODERTICS (el foro de la web de referencia de estilo) es un foro en el que el autor participa desde 2015: se puede enlazar y citar en la sección Autor.
 - Los trabajos en prensa o en evaluación se muestran con su estado, sin anunciar aceptación si no la hay.
 - Posts con gancho propio: STS 1119/2025 (transparencia algorítmica), IA agéntica, k-anonimidad y enfermedades raras, genoma y EHDS.
