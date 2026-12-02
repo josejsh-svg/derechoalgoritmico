@@ -1,0 +1,42 @@
+[
+ {
+  "slug": "quien-ha-mirado-mi-historia-clinica",
+  "titulo": "¿Quién ha mirado mi historia clínica?",
+  "resumen": "Una resolución de la AEPD de 2026 propone que el paciente pueda saber, como regla general, quién ha accedido a su historia clínica. El TJUE y el Tribunal Supremo mantenían una posición más restrictiva, y el Espacio Europeo de Datos de Salud marca el rumbo.",
+  "tipo": "novedad",
+  "eje": 3,
+  "publicado_en": "2026-12-09T09:00:00+01:00",
+  "borrador": true,
+  "imagen": "assets/img/posts/post-01-portada.webp"
+ },
+ {
+  "slug": "ehds-uso-secundario-entrenar-algoritmos",
+  "titulo": "EHDS y entrenamiento de algoritmos: qué permite el uso secundario de datos de salud",
+  "resumen": "¿Puede utilizarse el Espacio Europeo de Datos de Salud para desarrollar y entrenar sistemas de IA, y con qué garantías?",
+  "tipo": "novedad",
+  "eje": 3,
+  "publicado_en": "2026-12-09T09:05:00+01:00",
+  "borrador": true,
+  "imagen": "assets/img/posts/post-02-portada.webp"
+ },
+ {
+  "slug": "datos-de-salud-para-detectar-sesgos",
+  "titulo": "Datos de salud para detectar sesgos: el Ómnibus de IA frente al EDPB",
+  "resumen": "¿Puede tratarse información sensible, como los datos de salud, para detectar y corregir sesgos en sistemas de IA?",
+  "tipo": "novedad",
+  "eje": 4,
+  "publicado_en": "2026-12-09T09:10:00+01:00",
+  "borrador": true,
+  "imagen": "assets/img/posts/post-03-portada.webp"
+ },
+ {
+  "slug": "dos-de-diciembre-reglamento-ia",
+  "titulo": "2 de diciembre de 2026: qué se aplica ya del Reglamento de IA",
+  "resumen": "Pieza breve de actualidad: qué cambia desde el 2 de diciembre en la aplicación del Reglamento europeo de IA.",
+  "tipo": "novedad",
+  "eje": 1,
+  "publicado_en": "2026-12-09T09:15:00+01:00",
+  "borrador": true,
+  "imagen": "assets/img/posts/post-04-portada.webp"
+ }
+]
