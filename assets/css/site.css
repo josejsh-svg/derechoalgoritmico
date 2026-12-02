@@ -380,3 +380,6 @@ p{text-wrap:pretty}
 .novedad-franja .fec-fr{color:var(--muted);font-size:.95rem}
 .novedad-franja a{font:500 1.15rem/1.35 var(--serif);color:var(--ink);text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .3s var(--ease)}
 .novedad-franja a:hover{background-size:100% 1.5px}
+
+/* Subtítulo en forma de pregunta */
+.subtit{font:italic 400 clamp(1.25rem,2.4vw,1.6rem)/1.35 var(--serif);color:var(--accent-text);margin:0 0 1.4rem;max-width:34ch}
