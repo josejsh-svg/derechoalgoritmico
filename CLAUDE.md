@@ -32,6 +32,16 @@ Una sola página larga con menú fijo y anclas (estilo fodertics.usal.es), más 
 
 Datos en Supabase: tabla `posts` con campo `tipo` (`novedad` | `publicacion` | `recurso`), `eje`, `publicado_en`, `imagen`, `cuerpo`, `borrador`. Tablas aparte para `agenda` y `multimedia` si hace falta.
 
+## Alcance: simple primero
+El autor pidió **no complicarse**. Hacer primero lo mínimo que funcione y crecer cada semana. Trabajo en sesiones semanales: cada semana (1) se publica el post nuevo y (2) se añade como mucho una mejora.
+
+Base dinámica ya preparada en el repo (aún sin conectar):
+- `supabase/schema.sql`: tabla `posts` (+ seguridad RLS y bucket de imágenes). Se pega en Supabase > SQL Editor.
+- `assets/js/config.js`: URL y clave anon de Supabase (vacías, las rellena el autor).
+- En Supabase: **desactivar registros públicos** (Authentication > Providers > Email > desactivar "Allow new users to sign up") y crear un único usuario, el del autor.
+
+Fase 1 (mínima): crear proyecto Supabase, ejecutar schema.sql, rellenar config.js, página `admin.html` para crear posts, y que la home y `articulo.html` los lean. Fase 2: rediseño con anclas, grises y granates. Fase 3: extras (glosario, línea del tiempo, citas, newsletter).
+
 ## Ritmo de publicación
 - Se publica **un post por semana**: actualidad jurídica sobre IA o trabajos/cuestiones del ámbito académico del autor.
 - El autor irá aportando el material (textos, notas, imágenes) y Claude lo convierte en posts.
