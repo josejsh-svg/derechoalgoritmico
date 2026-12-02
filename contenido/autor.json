@@ -1,0 +1,31 @@
+{
+ "nombre": "José Sánchez Hernández",
+ "titulo": "Doctor en Derecho (sobresaliente cum laude), Universidad de Salamanca, 25-nov-2026",
+ "cargo": "Funcionario A1 y asesor de la Presidencia del Consejo Consultivo de Castilla y León (desde 10-mar-2022)",
+ "identificadores": {
+  "orcid": "0009-0001-6755-4329",
+  "wos": "RLK-0156-2026",
+  "dialnet": "4093181",
+  "openalex": "A5075717392",
+  "semantic_scholar": "2490594006",
+  "usal": "1229554",
+  "portal_ciencia_cyl": "2599290",
+  "google_scholar": "(falta enlace)"
+ },
+ "lineas": [
+  "Derechos fundamentales e inteligencia artificial; constitucionalización del algoritmo",
+  "Transparencia algorítmica y decisiones automatizadas en las Administraciones públicas y en la justicia",
+  "Protección de datos personales, datos de salud y genoma humano; Espacio Europeo de Datos de Salud",
+  "Neuroderechos y no discriminación algorítmica, con perspectiva de género",
+  "Integridad electoral y democracia ante la IA; territorio rural, reto demográfico y servicios públicos digitales"
+ ],
+ "cifras": {
+  "articulos": 17,
+  "capitulos": 14,
+  "obra_coordinada": 1,
+  "en_prensa": 9,
+  "ponencias": 20,
+  "ediciones_curso_IA_y_Derecho": 23,
+  "tfm_dirigidos": 5
+ }
+}

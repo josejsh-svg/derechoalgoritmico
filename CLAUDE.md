@@ -30,7 +30,7 @@ Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en **Git
 - **Publicaciones propias del autor** sobre estos temas, y cuestiones de **derecho constitucional** (derechos fundamentales, garantías) y **derecho procesal** (proceso, prueba, tutela judicial) relacionadas con la IA y lo digital.
 - Tono: académico pero accesible. Cada post de actualidad: qué ha pasado, por qué importa, y breve análisis del autor.
 - **Línea de investigación principal del autor**: derecho de la IA y **protección de datos en salud**, incluido el **Espacio Europeo de Datos de Salud (Reglamento (UE) 2025/327)**. Priorizar esta línea al proponer posts; hay un `borradores/radar-AAAA-MM-DD.md` por semana con novedades y fuentes por verificar.
-- Líneas de investigación propuestas (a confirmar con el autor): 1) Regulación de la IA, 2) Jurisprudencia y sentencias, 3) Derechos fundamentales y derecho constitucional, 4) Derecho procesal y justicia digital, 5) Publicaciones y trabajos propios.
+- **Líneas de investigación del autor (según su CV, `contenido/autor.md`):** 1) Derechos fundamentales e IA; constitucionalización del algoritmo, 2) Transparencia algorítmica y decisiones automatizadas en Administraciones y justicia, 3) Protección de datos, salud y genoma; EHDS, 4) Neuroderechos y no discriminación algorítmica con perspectiva de género, 5) Integridad electoral y democracia ante la IA; territorio rural y servicios públicos digitales. Sustituyen a las propuestas anteriores.
 - **Rigor**: antes de publicar cualquier norma o sentencia, verificarla en fuente oficial (BOE, EUR-Lex, CENDOJ, Tribunal Constitucional, TJUE), indicar fecha y referencia exacta, y enlazar la fuente. No dar por válida una norma o sentencia solo por una noticia. Los textos legales y las sentencias se citan con enlace y no se copian enteros.
 
 ## Estructura: página única con anclas internas
@@ -98,3 +98,6 @@ Nombre y filiación, bio breve, foto o avatar, enlaces (ORCID, LinkedIn, Scholar
 
 ## Checklist antes de publicar
 Antes del 9 de diciembre, recorrer `borradores/CHECKLIST-PRE-LANZAMIENTO.md` (20 puntos: privacidad, aviso legal, secretos, HTTPS, cookies, metadatos, favicon, sitemap, alt, imágenes, velocidad, contraste, móvil, 404, enlaces, formularios, antispam, analítica, llamadas a la acción).
+
+## Autor (CV recibido el 2-dic-2026)
+Autor: **José Sánchez Hernández**, doctor en Derecho (USAL), asesor de la Presidencia del Consejo Consultivo de Castilla y León. Datos en `contenido/autor.json`, `contenido/publicaciones.json` y `contenido/autor.md`. El aviso legal debe incluir una cláusula de independencia (opiniones personales, no institucionales).
