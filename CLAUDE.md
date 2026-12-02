@@ -17,6 +17,21 @@ Proyecto **académico**: revista/blog digital sobre Derecho e inteligencia artif
 ## Estado actual
 Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en Cloudflare Pages. Documentación: `README.md`, `BUILD-SPEC.md`, `GUIA-DESPLIEGUE-Y-MANTENIMIENTO.md`.
 
+## Estructura: página única con anclas internas
+Una sola página larga con menú fijo y anclas (estilo fodertics.usal.es), más una página de detalle por post (`articulo.html?slug=...`). Secciones, en orden:
+1. **Inicio**: titular con cursiva en palabras clave, breve presentación, último post destacado.
+2. **Novedades** (actualidad): el post semanal sobre actualidad jurídica de la IA (normativa, sentencias, noticias). Tarjetas con fecha grande.
+3. **Autor**: quién soy, formación, trayectoria, retrato, enlaces (ORCID, LinkedIn, Google Scholar).
+4. **Publicaciones del autor**: trabajos académicos propios (artículos, capítulos, ponencias, TFG/TFM, comunicaciones) con año en grande, filtros por tipo y año, botón "cómo citar" y enlace al PDF o DOI.
+5. **Líneas de investigación**: 3-5 ejes temáticos en tarjetas (p. ej. IA y administración pública, sesgos y no discriminación, protección de datos, responsabilidad, justicia predictiva), cada uno filtra los posts.
+6. **Recursos**: normativa (Reglamento europeo de IA, RGPD, leyes españolas), jurisprudencia, bibliografía, glosario con tooltips y línea del tiempo de normativa.
+7. **Multimedia**: vídeos, ponencias, podcasts (YouTube click-to-load).
+8. **Agenda**: congresos, seminarios y fechas de interés, con calendario en secuencia.
+9. **Archivo**: todos los posts por fecha, con buscador y filtros.
+10. **Contacto y newsletter**.
+
+Datos en Supabase: tabla `posts` con campo `tipo` (`novedad` | `publicacion` | `recurso`), `eje`, `publicado_en`, `imagen`, `cuerpo`, `borrador`. Tablas aparte para `agenda` y `multimedia` si hace falta.
+
 ## Ritmo de publicación
 - Se publica **un post por semana**: actualidad jurídica sobre IA o trabajos/cuestiones del ámbito académico del autor.
 - El autor irá aportando el material (textos, notas, imágenes) y Claude lo convierte en posts.
