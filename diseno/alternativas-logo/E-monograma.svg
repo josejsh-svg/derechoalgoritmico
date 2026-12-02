@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 100" width="620" height="200"><g transform="translate(6 8)" fill="none" stroke-width="7" stroke-linecap="butt">
+<circle cx="26" cy="50" r="15" stroke="#2B2D31"/><path d="M41 12V65" stroke="#2B2D31"/>
+<circle cx="66" cy="50" r="15" stroke="#7B1E2B"/><path d="M81 35V65" stroke="#7B1E2B"/></g>
+<g font-family="Inter, system-ui, sans-serif"><text x="106" y="52" font-size="26" font-weight="300" fill="#2B2D31">derecho</text>
+<text x="106" y="80" font-size="26" font-weight="700" fill="#7B1E2B" letter-spacing="-.3">algorítmico</text></g></svg>
