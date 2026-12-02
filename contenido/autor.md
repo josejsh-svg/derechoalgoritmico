@@ -2,8 +2,8 @@
 
 **Fuente:** `CV_José_Sánchez_Hernández_completo.pdf`, aportado por el autor el 2-dic-2026. Datos estructurados en `autor.json` y `publicaciones.json`.
 
-## Borrador de bio (perfil académico, a validar por el autor)
-Doctor en Derecho por la Universidad de Salamanca (tesis sobre derechos fundamentales e inteligencia artificial, 25 de noviembre de 2026, sobresaliente cum laude). Investiga el constitucionalismo digital: qué garantías deben acompañar a la IA cuando decide, o ayuda a decidir, sobre derechos fundamentales. Fue abogado y socio fundador de Nivolap, spin-off de la Universidad de Salamanca dedicada al derecho de las nuevas tecnologías, y desde 2019 enseña protección de datos, ciberseguridad e inteligencia artificial en másteres y cursos de la USAL y su Fundación General.
+## Bio (versión web, perfil académico)
+Doctor en Derecho y especialista en Derecho y Nuevas Tecnologías. Profesor colaborador de la Universidad de Salamanca, donde enseña protección de datos, ciberseguridad e inteligencia artificial desde 2019. Investiga el constitucionalismo digital. Tesis doctoral con sobresaliente cum laude (2026). Docencia destacada: USAL y su Fundación General, Máster en Legaltech y Gestión Digital de la Abogacía, Curso Superior «IA y Derecho» y Curso Superior «Economía Digital y Criptoactivos».
 
 **Bloque destacado «Del laboratorio a la empresa»:** Nivolap, spin-off de la USAL incubada en el Parque Científico (2017-2023), con transferencia universidad-empresa en protección de datos, ciberseguridad, criptoactivos y prueba electrónica.
 
