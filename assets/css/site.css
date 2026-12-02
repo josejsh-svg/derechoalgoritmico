@@ -12,8 +12,8 @@
 
 /* ---------- Variables de color ---------- */
 :root{
-  --bg:#F5F4F2; --surface:#FFFFFF; --surface-2:#ECEAE6;
-  --ink:#2B2D31; --muted:#5B5E64; --line:#DAD7D2;
+  --bg:#FFFFFF; --surface:#F6F6F7; --surface-2:#ECEDEF;
+  --ink:#2B2D31; --muted:#5B5E64; --line:#E1E2E5;
   --accent:#7B1E2B; --accent-text:#7B1E2B; --accent-hover:#5C1520; --accent-soft:#F0E2E4; --on-accent:#FFFFFF;
   --icon-ink:#2B2D31; --icon-accent:#7B1E2B; --icon-muted:#9A9DA3;
   --serif:"Fraunces",Georgia,"Times New Roman",serif;
