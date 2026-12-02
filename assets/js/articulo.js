@@ -39,6 +39,24 @@
       '<img class="portada-art" src="' + p.imagen + '" alt="Ilustración de portada del post «' + esc(p.titulo) + '»: una red de nodos conectados en tonos grises y granate" width="1600" height="900">';
     return fetch('contenido/posts/' + slug + '.md').then(function (r) { return r.text(); }).then(function (t) {
       var r = md(t); cuerpo.innerHTML = r.html;
+      /* Bloque para citar y compartir (sin cookies ni rastreo: son enlaces normales) */
+      var url = location.origin + location.pathname + '?slug=' + slug;
+      var fe = f.getDate() + ' de ' + MESES[f.getMonth()] + ' de ' + f.getFullYear();
+      var citaFull = 'Sánchez Hernández, J. (' + fe + '). ' + p.titulo + '. Derecho Algorítmico. ' + url;
+      var enc = encodeURIComponent, tx = enc(p.titulo + ' · Derecho Algorítmico');
+      var caja = document.createElement('section'); caja.className = 'compartir'; caja.setAttribute('aria-label', 'Citar y compartir');
+      caja.innerHTML = '<h2>Cita y comparte este post</h2><p class="cita-txt" id="cita-txt">' + esc(citaFull) + '</p>' +
+        '<div class="acc-comp"><button type="button" class="mini" data-copia="cita">Copiar cita</button><button type="button" class="mini" data-copia="enlace">Copiar enlace</button>' +
+        '<a class="mini" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=' + enc(url) + '">LinkedIn</a>' +
+        '<a class="mini" target="_blank" rel="noopener" href="https://x.com/intent/post?text=' + tx + '&url=' + enc(url) + '">X</a>' +
+        '<a class="mini" href="mailto:?subject=' + tx + '&body=' + enc(url) + '">Correo</a></div>';
+      cuerpo.appendChild(caja);
+      caja.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-copia]'); if (!b) return;
+        var txt = b.dataset.copia === 'cita' ? citaFull : url, ant = b.textContent;
+        (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () { b.textContent = 'Copiado'; }).catch(function () { window.prompt('Copia el texto:', txt); });
+        setTimeout(function () { b.textContent = ant; }, 2000);
+      });
       toc.innerHTML = r.tit.map(function (x) { return '<li><a href="#' + x[0] + '">' + esc(x[1]) + '</a></li>'; }).join('');
     });
   }).catch(function () { fallo('No se ha podido cargar el post.'); });
