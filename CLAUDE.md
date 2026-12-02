@@ -95,3 +95,6 @@ Nombre y filiación, bio breve, foto o avatar, enlaces (ORCID, LinkedIn, Scholar
 - **Skill Taste** (`Leonxlnx/taste-skill`, `design-taste-frontend`): skill de diseño anti-plantilla para Claude Code. Usar la v1 estable (`npx -y skills add leonxlnx/taste-skill --skill design-taste-frontend-v1 --agent claude-code`); la v2 es experimental. Manda siempre la paleta gris + granate, el logo y el estilo fodertics.
 - **MCP opcionales**: Figma (conector de claude.ai, plan gratuito) y Playwright (`claude mcp add playwright -- npx @playwright/mcp@latest`, requiere Node.js) para revisar capturas, modo oscuro y móvil.
 - **Animación** (principios de Emil Kowalski): `ease-out` en entradas y salidas; menos de 300 ms; salida algo más rápida; los elementos que aparecen parten de scale(0.95), no de 0; respetar siempre `prefers-reduced-motion`.
+
+## Checklist antes de publicar
+Antes del 9 de diciembre, recorrer `borradores/CHECKLIST-PRE-LANZAMIENTO.md` (20 puntos: privacidad, aviso legal, secretos, HTTPS, cookies, metadatos, favicon, sitemap, alt, imágenes, velocidad, contraste, móvil, 404, enlaces, formularios, antispam, analítica, llamadas a la acción).
