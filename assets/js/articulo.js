@@ -40,7 +40,7 @@
     return fetch('contenido/posts/' + slug + '.md').then(function (r) { return r.text(); }).then(function (t) {
       var r = md(t); cuerpo.innerHTML = r.html;
       /* Bloque para citar y compartir (sin cookies ni rastreo: son enlaces normales) */
-      var url = location.origin + location.pathname + '?slug=' + slug;
+      var url = location.origin + location.pathname.replace(/articulo\.html$/, '') + 'p/' + slug + '.html';
       var fe = f.getDate() + ' de ' + MESES[f.getMonth()] + ' de ' + f.getFullYear();
       var citaFull = 'Sánchez Hernández, J. (' + fe + '). ' + p.titulo + '. Derecho Algorítmico. ' + url;
       var enc = encodeURIComponent, tx = enc(p.titulo + ' · Derecho Algorítmico');
