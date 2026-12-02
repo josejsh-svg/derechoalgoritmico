@@ -17,6 +17,13 @@ Proyecto **académico**: revista/blog digital sobre Derecho e inteligencia artif
 ## Estado actual
 Sitio estático puro (HTML + CSS + JS vanilla, sin build). Se despliega en Cloudflare Pages. Documentación: `README.md`, `BUILD-SPEC.md`, `GUIA-DESPLIEGUE-Y-MANTENIMIENTO.md`.
 
+## Identidad: nombre y logotipo (cerrado, no rediseñar)
+- Nombre: **Derecho Algorítmico**. Lema sugerido: *Derecho, algoritmos e inteligencia artificial*.
+- Logotipo elegido por el autor: una "A" hecha con una red neuronal por capas (tres nodos en la base, tres en el centro y uno arriba). Un camino activo en granate sólido va de la base al vértice; el resto de la red queda tenue. Rótulo en minúsculas sans (Inter): "derecho" en peso 300 y "algorítmico" en peso 700, en granate.
+- Archivos en `assets/img/logo/`: `logo.svg` (horizontal, fondo claro), `logo-dark.svg` (fondo oscuro), `logo-icon.svg` y `logo-icon-dark.svg` (solo la "A"), `favicon.svg` y `favicon-180.png` / `favicon-512.png` (icono reforzado para tamaños pequeños).
+- Colores del logo: granate `#7B1E2B` (oscuro: `#C0566A`), carbón `#2B2D31` (oscuro: `#F5F4F2`), gris `#9A9DA3`. Usarlos como base de la paleta del sitio.
+- **Pendiente de integrar**: el sitio aún usa el favicon y la cabecera antiguos. Sustituir `assets/img/favicon.svg` por `assets/img/logo/favicon.svg`, poner el logo en la cabecera (versión clara u oscura según el tema) y en `og-default`.
+
 ## Estructura: página única con anclas internas
 Una sola página larga con menú fijo y anclas (estilo fodertics.usal.es), más una página de detalle por post (`articulo.html?slug=...`). Secciones, en orden:
 1. **Inicio**: titular con cursiva en palabras clave, breve presentación, último post destacado.

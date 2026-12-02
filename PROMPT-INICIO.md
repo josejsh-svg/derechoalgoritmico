@@ -23,6 +23,10 @@ Publicaciones del autor, Líneas de investigación, Recursos (normativa,
 glosario, línea del tiempo), Multimedia, Agenda, Archivo y Contacto/newsletter.
 Cada post tiene también su página de detalle.
 
+Identidad: el nombre y el logotipo ya están cerrados (ver CLAUDE.md y
+assets/img/logo/). No los rediseñes; intégralos en la cabecera, el favicon
+y la imagen para redes, y toma de ahí los colores de la paleta.
+
 Fase 1 (empieza aquí):
 a) Guíame paso a paso para crear el proyecto en Supabase, ejecutar
    supabase/schema.sql, desactivar registros públicos y crear mi usuario.
