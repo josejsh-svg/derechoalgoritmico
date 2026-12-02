@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Avatar ilustrado de José Sánchez Hernández: busto con gafas, traje oscuro y corbata granate">
+<defs><clipPath id="c"><circle cx="400" cy="400" r="400"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="800" height="800" fill="#1B1D21"/>
+<g stroke="#C0566A" stroke-width="3" opacity=".25" fill="none"><path d="M90 640L190 520L130 390"/><path d="M710 640L620 500L690 380"/><path d="M130 390L190 520M690 380L620 500"/></g>
+<g fill="#C0566A" opacity=".5"><circle cx="90" cy="640" r="12"/><circle cx="190" cy="520" r="12"/><circle cx="130" cy="390" r="12"/><circle cx="710" cy="640" r="12"/><circle cx="620" cy="500" r="12"/><circle cx="690" cy="380" r="12"/></g>
+<g transform="translate(400 800) scale(1.3) translate(-400 -800)"><path d="M120 800C130 660 230 600 330 585H470C570 600 670 660 680 800Z" fill="#3A3D43"/>
+<path d="M330 585L400 760L470 585Z" fill="#F5F4F2"/>
+<path d="M330 585L400 760L300 800H250Z" fill="#3A3D43" opacity=".85"/><path d="M470 585L400 760L500 800H550Z" fill="#3A3D43" opacity=".85"/>
+<path d="M386 612H414L424 800H376Z" fill="#C0566A"/><path d="M382 604H418L410 636H390Z" fill="#C0566A"/>
+<path d="M352 520H448V595L400 640L352 595Z" fill="#C4BEB6"/>
+<ellipse cx="400" cy="395" rx="132" ry="158" fill="#D8D3CC"/>
+<ellipse cx="268" cy="410" rx="18" ry="30" fill="#D8D3CC"/><ellipse cx="532" cy="410" rx="18" ry="30" fill="#D8D3CC"/>
+<path d="M268 360C262 250 330 215 400 215C470 215 540 250 532 360C520 310 480 280 400 280C320 280 280 310 268 360Z" fill="#9A8C80"/>
+<path d="M300 470C320 545 365 566 400 566C435 566 480 545 500 470C470 505 440 515 400 515C360 515 330 505 300 470Z" fill="#8A8D93" opacity=".35"/>
+<g fill="none" stroke="#F5F4F2" stroke-width="9" stroke-linejoin="round"><rect x="312" y="372" width="76" height="52" rx="16"/><rect x="412" y="372" width="76" height="52" rx="16"/><path d="M388 392H412"/><path d="M312 388L276 380M488 388L524 380"/></g>
+<circle cx="350" cy="398" r="7" fill="#8A8D93"/><circle cx="450" cy="398" r="7" fill="#8A8D93"/>
+<path d="M366 352Q350 340 332 348M434 352Q450 340 468 348" fill="none" stroke="#8A8D93" stroke-width="8" stroke-linecap="round"/>
+<path d="M400 410V455" stroke="#C4BEB6" stroke-width="8" stroke-linecap="round"/>
+<path d="M366 500Q400 522 434 500" fill="none" stroke="#C0566A" stroke-width="8" stroke-linecap="round"/>
+</g></g></svg>

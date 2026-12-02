@@ -37,5 +37,6 @@
   "nombre": "Nivolap Abogacía Digital, Empresas y Startups, S.L.P.",
   "descripcion": "Spin-off (empresa de base tecnológica) de la Universidad de Salamanca, reconocida por el Consejo de Gobierno el 30-jun-2021 e incubada desde octubre de 2017 en el Parque Científico de la USAL. Abogado y socio-fundador (2017-2023), responsable del área de Derecho y Nuevas Tecnologías: protección de datos, ciberseguridad, criptoactivos, metaverso y NFTs, prueba electrónica."
  },
- "foto": "assets/img/autor/retrato.webp"
+ "foto": "assets/img/autor/retrato.webp",
+ "avatar": "assets/img/autor/avatar.svg"
 }
