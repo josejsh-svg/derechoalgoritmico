@@ -387,3 +387,13 @@ p{text-wrap:pretty}
 /* Ajustes tras revisión en navegador */
 .menu a{white-space:nowrap;padding-inline:.55rem}
 .hero .acciones{margin-top:1.4rem}
+
+/* Aprovechar todo el ancho de pantalla: contenido más ancho y márgenes proporcionales */
+:root{--max:1640px}
+.wrap{width:min(100% - clamp(2rem,6vw,7rem),var(--max))}
+.hero h1{max-width:16ch}
+.hero .lema{max-width:46ch}
+.presenta{grid-template-columns:1.2fr .8fr}
+.rejilla{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.lineas{gap:1.5rem}
+.art .wrap,.art.wrap{max-width:1180px}
