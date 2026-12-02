@@ -104,3 +104,8 @@ Autor: **José Sánchez Hernández**, doctor en Derecho (USAL), docente e invest
 
 ## Retrato del autor
 Se usa la **foto real** del autor (`assets/img/autor/retrato.webp`, 400×400, recorte circular). Decisión del autor: se descarta el avatar ilustrado (queda archivado en `diseno/avatar-descartado/`). Componente en `componentes/retrato-autor.html` y `assets/css/componentes/retrato-autor.css`. La foto tiene poca resolución: si se usa a tamaño grande, pedir una versión mayor.
+
+## Decisiones editoriales (2-dic-2026)
+- **Ámbito: España.** El derecho de la UE se trata en cuanto es aplicable en España (Reglamentos de IA, RGPD, EHDS, jurisprudencia del TJUE que vincula a los tribunales españoles). Derecho comparado, solo si el autor lo pide en un post concreto.
+- **Extensión de los posts: unos 5 minutos de lectura (alrededor de 1.100-1.300 palabras)**, con las fuentes aparte. Si un tema da para más, se divide en dos posts.
+- **Licencia del contenido: Creative Commons BY-NC-ND 4.0** (se puede compartir citando al autor, sin uso comercial ni obras derivadas), orientada a uso académico. Mostrar el sello y el enlace a la licencia en el pie de página y en cada post. El código de la web puede llevar otra licencia (decidir al publicarlo).

@@ -91,3 +91,6 @@ Revista/blog **académico** sobre Derecho e inteligencia artificial: novedades n
 - Instalar la skill Taste v1 y, opcionalmente, los MCP de Figma y Playwright.
 - Aplicar los principios de animación de Emil Kowalski (ver CLAUDE.md).
 - Mañana: arrancar con PROMPT-INICIO.md; Claude pedirá primero los datos del autor.
+
+## Decisiones del autor (2-dic-2026)
+Ámbito España (con la UE en cuanto aplicable); posts de unos 5 minutos; licencia CC BY-NC-ND 4.0 de uso académico. Perfil público solo académico, correo jose_jsh@usal.es, LinkedIn y X recibidos, foto real (sin avatar).
