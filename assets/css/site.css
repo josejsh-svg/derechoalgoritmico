@@ -372,3 +372,11 @@ p{text-wrap:pretty}
 .art h1{font-size:clamp(2.4rem,5.6vw,4.2rem);max-width:20ch;letter-spacing:-.025em}
 .art-texto{font-size:1.1875rem;line-height:1.8}
 .art-texto h2{font-size:1.8rem;margin-top:3rem}
+
+/* Franja de última novedad (sustituye a la banda en movimiento) */
+.novedad-franja{border-block:1px solid var(--line);background:var(--surface)}
+.novedad-franja .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.1rem;padding-block:1rem}
+.novedad-franja .etq-fr{font:600 .9rem var(--sans);color:var(--accent-text)}
+.novedad-franja .fec-fr{color:var(--muted);font-size:.95rem}
+.novedad-franja a{font:500 1.15rem/1.35 var(--serif);color:var(--ink);text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .3s var(--ease)}
+.novedad-franja a:hover{background-size:100% 1.5px}

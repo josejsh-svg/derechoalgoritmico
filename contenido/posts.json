@@ -7,7 +7,8 @@
   "eje": 3,
   "publicado_en": "2026-12-02T23:00:00+01:00",
   "borrador": false,
-  "imagen": "assets/img/posts/post-01-portada.webp"
+  "imagen": "assets/img/posts/post-01-portada.webp",
+  "novedad": "La AEPD propone que el paciente pueda saber quién ha accedido a su historia clínica"
  },
  {
   "slug": "ehds-uso-secundario-entrenar-algoritmos",
@@ -17,7 +18,8 @@
   "eje": 3,
   "publicado_en": "2026-12-02T23:05:00+01:00",
   "borrador": false,
-  "imagen": "assets/img/posts/post-02-portada.webp"
+  "imagen": "assets/img/posts/post-02-portada.webp",
+  "novedad": "El EHDS permite entrenar algoritmos de IA con datos de salud, con permiso y entorno seguro"
  },
  {
   "slug": "datos-de-salud-para-detectar-sesgos",
@@ -27,7 +29,8 @@
   "eje": 4,
   "publicado_en": "2026-12-02T23:10:00+01:00",
   "borrador": false,
-  "imagen": "assets/img/posts/post-03-portada.webp"
+  "imagen": "assets/img/posts/post-03-portada.webp",
+  "novedad": "El Ómnibus de IA permite tratar datos de salud para detectar sesgos (nuevo art. 4a)"
  },
  {
   "slug": "dos-de-diciembre-reglamento-ia",
