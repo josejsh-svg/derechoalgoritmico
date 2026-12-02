@@ -12,9 +12,17 @@
   var btnTema = $('#btn-tema');
   if (btnTema) btnTema.addEventListener('click', function () {
     var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = t;
-    try { localStorage.setItem('theme', t); } catch (e) {}
+    function poner() { document.documentElement.dataset.theme = t; try { localStorage.setItem('theme', t); } catch (e) {} }
+    /* Cambio de tema con fundido suave, si el navegador lo permite y el usuario no ha desactivado el movimiento */
+    if (document.startViewTransition && !reduce) document.startViewTransition(poner); else poner();
   });
+
+  /* Cabecera compacta al bajar: gana espacio de lectura */
+  var cabEl = $('.cab');
+  if (cabEl) {
+    var comp = function () { cabEl.classList.toggle('comp', window.scrollY > 60); };
+    window.addEventListener('scroll', comp, { passive: true }); comp();
+  }
 
   /* ---------- 2. Menú móvil ---------- */
   var btnMenu = $('#btn-menu'), menu = $('#menu');
