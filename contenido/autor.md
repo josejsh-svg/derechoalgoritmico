@@ -2,8 +2,10 @@
 
 **Fuente:** `CV_José_Sánchez_Hernández_completo.pdf`, aportado por el autor el 2-dic-2026. Datos estructurados en `autor.json` y `publicaciones.json`.
 
-## Borrador de bio (3 líneas, a validar por el autor)
-Doctor en Derecho por la Universidad de Salamanca (tesis sobre derechos fundamentales e inteligencia artificial, 25 de noviembre de 2026, sobresaliente cum laude). Investiga el constitucionalismo digital: qué garantías deben acompañar a la IA cuando decide, o ayuda a decidir, sobre derechos fundamentales. Es asesor de la Presidencia del Consejo Consultivo de Castilla y León y docente de IA y Derecho en la Universidad de Salamanca.
+## Borrador de bio (perfil académico, a validar por el autor)
+Doctor en Derecho por la Universidad de Salamanca (tesis sobre derechos fundamentales e inteligencia artificial, 25 de noviembre de 2026, sobresaliente cum laude). Investiga el constitucionalismo digital: qué garantías deben acompañar a la IA cuando decide, o ayuda a decidir, sobre derechos fundamentales. Fue abogado y socio fundador de Nivolap, spin-off de la Universidad de Salamanca dedicada al derecho de las nuevas tecnologías, y desde 2019 enseña protección de datos, ciberseguridad e inteligencia artificial en másteres y cursos de la USAL y su Fundación General.
+
+**Bloque destacado «Del laboratorio a la empresa»:** Nivolap, spin-off de la USAL incubada en el Parque Científico (2017-2023), con transferencia universidad-empresa en protección de datos, ciberseguridad, criptoactivos y prueba electrónica.
 
 ## Líneas de investigación (las del CV, sustituyen a las propuestas)
 1. Derechos fundamentales e IA; constitucionalización del algoritmo.
@@ -13,9 +15,9 @@ Doctor en Derecho por la Universidad de Salamanca (tesis sobre derechos fundamen
 5. Integridad electoral y democracia ante la IA; territorio rural y servicios públicos digitales.
 
 ## Puntos que hay que decidir con el autor
-- **Aviso de independencia (importante):** al ser funcionario y asesor del Consejo Consultivo, el aviso legal debe decir que las opiniones son personales y no representan a ninguna institución. Conviene validar compatibilidad y criterio de la institución antes del lanzamiento.
+- **Perfil público:** solo académico, sin mención al Consejo Consultivo (decisión del autor, 2-dic-2026). El aviso legal incluirá una cláusula genérica: las opiniones son personales y académicas y no representan a ninguna institución. El correo `@usal.es` no implica representación de la USAL.
 - **Qué publicar del CV:** propongo mostrar titulación, cargo, líneas, publicaciones y ponencias seleccionadas, y no certificados, notas medias ni datos de registro.
-- Enlaces recibidos: LinkedIn (https://www.linkedin.com/in/josesanchezhernandez/) y X (https://x.com/JoseSanchezTIC). Faltan el enlace de Google Scholar, el correo de contacto y la foto o avatar.
+- Enlaces recibidos: LinkedIn (https://www.linkedin.com/in/josesanchezhernandez/) y X (https://x.com/JoseSanchezTIC). Correo de contacto: jose_jsh@usal.es. Faltan el enlace de Google Scholar y la foto o avatar.
 - FODERTICS (el foro de la web de referencia de estilo) es un foro en el que el autor participa desde 2015: se puede enlazar y citar en la sección Autor.
 - Los trabajos en prensa o en evaluación se muestran con su estado, sin anunciar aceptación si no la hay.
 - Posts con gancho propio: STS 1119/2025 (transparencia algorítmica), IA agéntica, k-anonimidad y enfermedades raras, genoma y EHDS.

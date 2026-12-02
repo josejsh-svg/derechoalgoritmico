@@ -1,7 +1,7 @@
 {
  "nombre": "José Sánchez Hernández",
  "titulo": "Doctor en Derecho (sobresaliente cum laude), Universidad de Salamanca, 25-nov-2026",
- "cargo": "Funcionario A1 y asesor de la Presidencia del Consejo Consultivo de Castilla y León (desde 10-mar-2022)",
+ "cargo": "Doctor en Derecho por la Universidad de Salamanca; docente e investigador en IA y Derecho; cofundador de Nivolap, spin-off de la USAL",
  "identificadores": {
   "orcid": "0009-0001-6755-4329",
   "wos": "RLK-0156-2026",
@@ -31,5 +31,10 @@
  "enlaces": {
   "linkedin": "https://www.linkedin.com/in/josesanchezhernandez/",
   "x": "https://x.com/JoseSanchezTIC"
+ },
+ "email": "jose_jsh@usal.es",
+ "spin_off": {
+  "nombre": "Nivolap Abogacía Digital, Empresas y Startups, S.L.P.",
+  "descripcion": "Spin-off (empresa de base tecnológica) de la Universidad de Salamanca, reconocida por el Consejo de Gobierno el 30-jun-2021 e incubada desde octubre de 2017 en el Parque Científico de la USAL. Abogado y socio-fundador (2017-2023), responsable del área de Derecho y Nuevas Tecnologías: protección de datos, ciberseguridad, criptoactivos, metaverso y NFTs, prueba electrónica."
  }
 }
