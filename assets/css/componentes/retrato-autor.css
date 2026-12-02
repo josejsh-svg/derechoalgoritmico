@@ -1,12 +1,4 @@
-/* Retrato del autor: muestra el avatar ilustrado y, al pasar el puntero
-   (o al enfocar con teclado, o al tocar en móvil), aparece la foto real.
-   Animación: ease-out, menos de 300 ms, y sin movimiento si el usuario lo desactiva. */
-.retrato-autor{position:relative;display:block;width:min(100%,320px);aspect-ratio:1/1;border-radius:50%;overflow:hidden;
-  background:#fff;border:0;padding:0;cursor:pointer;box-shadow:0 0 0 1px var(--linea,#E6E4E0)}
-.retrato-autor img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
-  transition:opacity .22s ease-out,transform .22s ease-out}
-.retrato-autor .foto{opacity:0;transform:scale(1.04)}
-.retrato-autor:hover .foto,.retrato-autor:focus-visible .foto,.retrato-autor.activo .foto{opacity:1;transform:scale(1)}
-.retrato-autor:hover .avatar,.retrato-autor:focus-visible .avatar,.retrato-autor.activo .avatar{opacity:0}
-.retrato-autor:focus-visible{outline:3px solid var(--granate,#7B1E2B);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.retrato-autor img{transition:none}.retrato-autor .foto{transform:none}}
+/* Retrato del autor: foto real, recortada en círculo. */
+.retrato-autor{display:block;width:min(100%,320px);aspect-ratio:1/1;border-radius:50%;overflow:hidden;
+  box-shadow:0 0 0 1px var(--linea,#E6E4E0);background:#000}
+.retrato-autor img{display:block;width:100%;height:100%;object-fit:cover}
