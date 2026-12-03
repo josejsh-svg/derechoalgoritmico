@@ -506,7 +506,6 @@
       <li><a href="#lineas"><span class="ico" data-icono="lineas"></span>Líneas de investigación</a></li>
       <li><a href="#autor"><span class="ico" data-icono="autor"></span>Autor</a></li>
       <li><a href="#publicaciones"><span class="ico" data-icono="publicaciones"></span>Publicaciones</a></li>
-      <li id="menu-actividad" hidden><a href="#actividad"><span class="ico" data-icono="agenda"></span>Actividad</a></li>
       <li><a href="#archivo"><span class="ico" data-icono="archivo"></span>Archivo</a></li>
       <li><a href="#recursos"><span class="ico" data-icono="recursos"></span>Recursos</a></li>
       <li><a href="estudio.html"><span class="ico" data-icono="estudio"></span>Estudio</a></li>
@@ -656,25 +655,6 @@
   </div>
 </section>
 
-<!-- ============ 8b. DOCENCIA, TRANSFERENCIA Y EVENTOS ============ -->
-<section id="actividad" aria-labelledby="t-act" hidden>
-  <div class="wrap">
-    <div class="sec-cab rev"><span class="ico" data-icono="agenda"></span><div><h2 id="t-act">Docencia, transferencia y eventos</h2><p>Materiales docentes, notas técnicas y casos aplicados, y jornadas o seminarios divulgativos.</p></div></div>
-    <div class="filtros rev" role="group" aria-label="Filtrar actividad">
-      <button class="chip" data-act="todos" aria-pressed="true" type="button">Todo</button>
-      <button class="chip" data-act="docencia" aria-pressed="false" type="button">Docencia</button>
-      <button class="chip" data-act="transferencia" aria-pressed="false" type="button">Transferencia</button>
-      <button class="chip" data-act="evento" aria-pressed="false" type="button">Eventos</button>
-      <label class="sr-only" for="buscar-actividad">Buscar en la actividad</label>
-      <input id="buscar-actividad" type="search" placeholder="Buscar por título o entidad">
-      <label class="sr-only" for="anio-actividad">Año</label>
-      <select id="anio-actividad"><option value="">Todos los años</option></select>
-      <span class="nota-estado" id="cuenta-actividad" aria-live="polite"></span>
-    </div>
-    <ul class="pubs" id="lista-actividad"></ul>
-  </div>
-</section>
-
 <!-- ============ 9. ARCHIVO ============ -->
 <section id="archivo" aria-labelledby="t-arc">
   <div class="wrap">
@@ -793,7 +773,6 @@
 <script src="assets/js/supabase.js?v=1"></script>
 <script src="assets/js/site.js?v=35" defer></script>
 <script src="assets/js/hero-fx.js?v=2" defer></script>
-<script src="assets/js/actividad.js?v=1" defer></script>
 <script src="assets/js/contador.js?v=2" defer></script>
 </body>
 </html>
