@@ -480,3 +480,9 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
   .destacado{padding:1.2rem}
   img,svg,video{max-width:100%}
 }
+
+/* Móvil: presentación y bloques de dos columnas pasan a una sola, con ancho contenido */
+@media (max-width:860px){
+  .presenta,.autor,.recursos,.contacto{grid-template-columns:minmax(0,1fr)}
+  .presenta>*,.destacado{min-width:0;max-width:100%}
+}
