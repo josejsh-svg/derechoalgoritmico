@@ -27,7 +27,7 @@ PLANTILLA = """<!doctype html>
 <script>location.replace("../articulo.html?slug={s}"+location.search.replace("?","&"))</script></head>
 <body><p><a href="../articulo.html?slug={s}">{t}</a></p></body></html>
 """
-urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/estudio.html", "monthly", "0.7"), (BASE + "/test-constitucion.html", "monthly", "0.6"), (BASE + "/tutor/", "monthly", "0.7"), (BASE + "/legal.html", "yearly", "0.2")]
+urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/estudio.html", "monthly", "0.7"), (BASE + "/test-constitucion.html", "monthly", "0.6"), (BASE + "/test-derechos.html", "monthly", "0.6"), (BASE + "/test-territorial.html", "monthly", "0.6"), (BASE + "/test-poderes.html", "monthly", "0.6"), (BASE + "/casos-practicos.html", "monthly", "0.6"), (BASE + "/glosario-constitucional.html", "monthly", "0.6"), (BASE + "/jurisprudencia-tc.html", "monthly", "0.6"), (BASE + "/tutor/", "monthly", "0.7"), (BASE + "/legal.html", "yearly", "0.2")]
 for p in posts:
     if p.get("borrador"): continue
     img = p["imagen"].replace(".webp", ".png")
@@ -38,4 +38,4 @@ hoy = datetime.date.today().isoformat()
 open("sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>\n" % (u, hoy, c, pr) for u, c, pr in urls) + "</urlset>\n")
 open("robots.txt", "w", encoding="utf-8").write("User-agent: *\nAllow: /\nDisallow: /admin.html\nSitemap: %s/sitemap.xml\n" % BASE)
-print("Generadas %d páginas de posts, sitemap.xml y robots.txt" % (len(urls) - 2))
+print("Generadas %d páginas de posts, sitemap.xml y robots.txt" % (len(urls) - 8))

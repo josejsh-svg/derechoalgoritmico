@@ -535,7 +535,7 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
 .rejilla-estudio{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.4rem;margin-top:1.2rem}
 .recurso{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:1.4rem}
 .recurso[hidden]{display:none}
-.recurso h2{font:500 1.25rem/1.25 var(--serif);letter-spacing:-.01em;margin:0}
+.recurso h2,.recurso h3{font:500 1.25rem/1.25 var(--serif);letter-spacing:-.01em;margin:0}
 .recurso p{text-align:left;margin:0;color:var(--muted);font-size:.95rem}
 .recurso .mini{margin-top:auto}
 .recurso-ancho{grid-column:1/-1}
@@ -543,6 +543,29 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
 .recurso-img img{display:block;width:100%;height:auto}
 .recurso-img:hover{border-color:var(--accent)}
 .nota-uso{margin-top:2.4rem;max-width:70ch}
+
+/* Bloques temáticos de Estudio, casos, glosario y fichas */
+.tag{display:inline-block;font:600 .7rem var(--sans);border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem;color:var(--muted)}
+.saltos{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem}
+.saltos a{font:600 .85rem var(--sans);border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;color:var(--ink);text-decoration:none;background:var(--surface)}
+.saltos a:hover{border-color:var(--accent);color:var(--accent-text)}
+.bloque-estudio{margin-top:2.8rem;scroll-margin-top:90px}
+.bloque-estudio[hidden]{display:none}
+.bloque-titulo{font:500 1.7rem/1.2 var(--serif);letter-spacing:-.01em;margin:0;padding-top:1.2rem;border-top:2px solid var(--accent)}
+.bloque-desc{text-align:left;color:var(--muted);margin:.4rem 0 0;max-width:62ch}
+.casos,.fichas{display:grid;gap:1.2rem;margin-top:1.5rem}
+.caso,.ficha{border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:1.3rem}
+.caso h2,.ficha h2{font:500 1.25rem/1.25 var(--serif);margin:.6rem 0 .5rem}
+.caso p,.ficha p{text-align:left;margin:.4rem 0}
+.pregunta-caso{font-weight:600;color:var(--ink)}
+.ficha-art{color:var(--accent-text);font-weight:600;font-size:.9rem}
+.caso details{margin-top:.8rem;border-top:1px solid var(--line);padding-top:.7rem}
+.caso summary{cursor:pointer;font-weight:600;color:var(--accent-text)}
+.glosario{margin:1.5rem 0 0;display:grid;gap:.8rem}
+.glos{border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:1rem 1.2rem}
+.glos[hidden]{display:none}
+.glos dt{font:500 1.1rem var(--serif);margin:0 0 .3rem}
+.glos dd{margin:0;color:var(--muted);text-align:left}
 /* Teaser en la portada */
 .estudio-home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2rem;align-items:center}
 .estudio-home p{color:var(--muted);max-width:56ch}

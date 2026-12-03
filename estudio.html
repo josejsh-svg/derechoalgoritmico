@@ -17,7 +17,7 @@
   <link rel="apple-touch-icon" href="assets/img/logo/favicon-180.png">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=46">
+  <link rel="stylesheet" href="assets/css/site.css?v=47">
     <!-- Aplica el tema guardado ANTES de pintar, para evitar el parpadeo -->
   <script>document.documentElement.dataset.theme="light";document.documentElement.classList.add("js")</script>
 </head>
@@ -69,42 +69,15 @@
     </div>
     <p class="nota-estado" id="cuenta-recursos" aria-live="polite"></p>
 
-    <div class="rejilla-estudio">
+    <nav class="saltos" aria-label="Ir a un bloque"><a href="#bases">Constitución: bases y derechos</a><a href="#poderes">Poderes del Estado</a><a href="#territorio">Territorio y Tribunal Constitucional</a><a href="#digital">Derechos digitales y datos</a><a href="#practica">Autoevaluación y práctica</a><a href="#consulta">Consulta e IA</a></nav>
 
-      <!-- Para añadir un recurso: copia una de estas tarjetas y cambia data-tipo (docencia, infografia, consulta, lectura), el título, el texto y el enlace -->
-
-      <article class="recurso" data-tipo="docencia">
-        <span class="tag">Docencia</span>
-        <h2>Agente IA profesor universitario</h2>
-        <p>Tutor de Derecho Constitucional con lecciones, tests y casos prácticos, y enlaces a fuentes oficiales (BOE, Tribunal Constitucional, CENDOJ, EUR-Lex, TEDH, Dialnet y Brumario).</p>
-        <a class="mini" href="tutor/">Abrir el tutor →</a>
-      </article>
-
-      <article class="recurso" data-tipo="consulta">
-        <span class="tag">Consulta</span>
-        <h2>Normativa, jurisprudencia y buscadores oficiales</h2>
-        <p>Selección de normas (Reglamento de IA, RGPD, EHDS, LOPDGDD) y de las páginas oficiales donde buscar sentencias y criterios: EUR-Lex, BOE, CENDOJ, AEPD, AESIA y Tribunal Constitucional.</p>
-        <a class="mini" href="index.html#recursos">Ver recursos de consulta →</a>
-      </article>
-
-      <article class="recurso" data-tipo="consulta">
-        <span class="tag">Consulta</span>
-        <h2>Línea del tiempo normativa</h2>
-        <p>Fechas de aplicación del Reglamento de IA, del Ómnibus digital y del Espacio Europeo de Datos de Salud, con las sentencias y criterios que las acompañan.</p>
-        <a class="mini" href="index.html#recursos">Ver la línea del tiempo →</a>
-      </article>
-
-      <article class="recurso" data-tipo="lectura">
-        <span class="tag">Lectura</span>
-        <h2>Publicaciones del autor</h2>
-        <p>Artículos, capítulos y comunicaciones sobre algoritmos, datos de salud y derechos fundamentales, para profundizar en cada línea de investigación.</p>
-        <a class="mini" href="index.html#publicaciones">Ver publicaciones →</a>
-      </article>
-
-
+    <section class="bloque-estudio" id="bases" aria-labelledby="h-bases">
+      <h2 class="bloque-titulo" id="h-bases">Constitución: bases y derechos</h2>
+      <p class="bloque-desc">Estructura, historia, derechos fundamentales, garantías, reforma y sistema de fuentes.</p>
+      <div class="rejilla-estudio">
       <article class="recurso" data-tipo="infografia">
         <span class="tag">Infografía · Constitución</span>
-        <h2>Estructura de la Constitución Española</h2>
+        <h3>Estructura de la Constitución Española</h3>
         <a class="recurso-img" href="assets/img/estudio/ce-estructura.svg">
           <img src="assets/img/estudio/ce-estructura.svg" width="1200" height="936" loading="lazy" alt="Barras por título de la Constitución de 1978: Título preliminar, 9 artículos; Título I de derechos y deberes fundamentales, 46; Título II de la Corona, 10; Título III de las Cortes Generales, 31; Título IV del Gobierno y de la Administración, 11; Título V relaciones entre Gobierno y Cortes, 9; Título VI del Poder Judicial, 11; Título VII Economía y Hacienda, 9; Título VIII organización territorial, 22; Título IX del Tribunal Constitucional, 7; Título X de la reforma constitucional, 4.">
         </a>
@@ -114,7 +87,17 @@
 
       <article class="recurso" data-tipo="infografia">
         <span class="tag">Infografía · Constitución</span>
-        <h2>Derechos fundamentales y libertades públicas</h2>
+        <h3>La Constitución de 1978 en el calendario</h3>
+        <a class="recurso-img" href="assets/img/estudio/ce-historia.svg">
+          <img src="assets/img/estudio/ce-historia.svg" width="1200" height="770" loading="lazy" alt="Línea del tiempo. Constitución de 1978: aprobada por Congreso y Senado el 31 de octubre; referéndum el 6 de diciembre; sanción del Rey el 27 de diciembre; publicación en el BOE y entrada en vigor el 29 de diciembre. Reformas: agosto de 1992, artículo 13.2; septiembre de 2011, artículo 135; febrero de 2024, artículo 49.">
+        </a>
+        <p>De la aprobación en 1978 a las tres reformas: 1992, 2011 y 2024.</p>
+        <a class="mini" href="assets/img/estudio/ce-historia.svg" download>Descargar (SVG)</a>
+      </article>
+
+      <article class="recurso" data-tipo="infografia">
+        <span class="tag">Infografía · Constitución</span>
+        <h3>Derechos fundamentales y libertades públicas</h3>
         <a class="recurso-img" href="assets/img/estudio/ce-derechos-fundamentales.svg">
           <img src="assets/img/estudio/ce-derechos-fundamentales.svg" width="1200" height="1048" loading="lazy" alt="Dieciséis tarjetas, una por artículo del 14 al 29: igualdad, vida e integridad, libertad ideológica y religiosa, libertad y seguridad, honor, intimidad, domicilio, comunicaciones y datos personales, residencia y circulación, expresión e información, reunión, asociación, participación política, tutela judicial efectiva, legalidad penal, tribunales de honor, educación, sindicación y huelga, y petición. Se destacan los artículos 18 y 24.">
         </a>
@@ -124,7 +107,7 @@
 
       <article class="recurso" data-tipo="infografia">
         <span class="tag">Infografía · Constitución</span>
-        <h2>Garantías de los derechos: no todos pesan igual</h2>
+        <h3>Garantías de los derechos: no todos pesan igual</h3>
         <a class="recurso-img" href="assets/img/estudio/ce-garantias.svg">
           <img src="assets/img/estudio/ce-garantias.svg" width="1200" height="976" loading="lazy" alt="Matriz de garantías por grupo de derechos. Art. 14 y arts. 15 a 29, con la objeción de conciencia del art. 30.2: vinculan a todos los poderes públicos, reserva de ley con respeto al contenido esencial, desarrollo por ley orgánica solo los arts. 15 a 29, tutela preferente y sumaria, recurso de amparo y reforma agravada solo los arts. 15 a 29. Arts. 30 a 38: vinculan a los poderes públicos y reserva de ley, sin las demás garantías. Arts. 39 a 52, principios rectores: ninguna de ellas, solo informan la legislación y se alegan según las leyes que los desarrollen.">
         </a>
@@ -134,7 +117,7 @@
 
       <article class="recurso" data-tipo="infografia">
         <span class="tag">Infografía · Constitución</span>
-        <h2>Cómo se reforma la Constitución</h2>
+        <h3>Cómo se reforma la Constitución</h3>
         <a class="recurso-img" href="assets/img/estudio/ce-reforma.svg">
           <img src="assets/img/estudio/ce-reforma.svg" width="1200" height="938" loading="lazy" alt="Dos columnas de cuatro pasos. Procedimiento ordinario del artículo 167: iniciativa según el artículo 166; aprobación por tres quintos de cada Cámara; si no hay acuerdo, comisión paritaria y, en su defecto, mayoría absoluta del Senado y dos tercios del Congreso; referéndum solo si lo pide una décima parte de los miembros de cualquiera de las Cámaras en quince días. Procedimiento agravado del artículo 168: principio aprobado por dos tercios de cada Cámara; disolución de las Cortes; ratificación y nuevo texto aprobado por dos tercios de las nuevas Cámaras; referéndum obligatorio.">
         </a>
@@ -144,7 +127,79 @@
 
       <article class="recurso" data-tipo="infografia">
         <span class="tag">Infografía · Constitución</span>
-        <h2>El Tribunal Constitucional</h2>
+        <h3>Sistema de fuentes del Derecho</h3>
+        <a class="recurso-img" href="assets/img/estudio/ce-fuentes.svg">
+          <img src="assets/img/estudio/ce-fuentes.svg" width="1200" height="820" loading="lazy" alt="Escalera de cinco niveles: Constitución, tratados internacionales, leyes orgánicas y ordinarias, decretos-leyes y decretos legislativos, y reglamentos; debajo, los principios del art. 9.3.">
+        </a>
+        <p>De la Constitución al reglamento: jerarquía y principios del art. 9.3.</p>
+        <a class="mini" href="assets/img/estudio/ce-fuentes.svg" download>Descargar (SVG)</a>
+      </article>
+      </div>
+    </section>
+
+    <section class="bloque-estudio" id="poderes" aria-labelledby="h-poderes">
+      <h2 class="bloque-titulo" id="h-poderes">Poderes del Estado</h2>
+      <p class="bloque-desc">Gobierno, Cortes, Corona, Poder Judicial y estados excepcionales.</p>
+      <div class="rejilla-estudio">
+      <article class="recurso" data-tipo="infografia">
+        <span class="tag">Infografía · Constitución</span>
+        <h3>Gobierno y Cortes: investidura, censura y disolución</h3>
+        <a class="recurso-img" href="assets/img/estudio/ce-gobierno-cortes.svg">
+          <img src="assets/img/estudio/ce-gobierno-cortes.svg" width="1200" height="860" loading="lazy" alt="Cuatro tarjetas: investidura (art. 99), moción de censura (art. 113), cuestión de confianza (art. 112) y disolución (art. 115), con sus mayorías y plazos.">
+        </a>
+        <p>Los cuatro mecanismos que relacionan al Ejecutivo con el Congreso.</p>
+        <a class="mini" href="assets/img/estudio/ce-gobierno-cortes.svg" download>Descargar (SVG)</a>
+      </article>
+
+      <article class="recurso" data-tipo="infografia">
+        <span class="tag">Infografía · Constitución</span>
+        <h3>La Corona</h3>
+        <a class="recurso-img" href="assets/img/estudio/ce-corona.svg">
+          <img src="assets/img/estudio/ce-corona.svg" width="1200" height="781" loading="lazy" alt="Funciones del Rey de los arts. 62 y 63, y a la derecha refrendo, inviolabilidad, sucesión y regencia.">
+        </a>
+        <p>Funciones del Rey, refrendo, inviolabilidad, sucesión y regencia.</p>
+        <a class="mini" href="assets/img/estudio/ce-corona.svg" download>Descargar (SVG)</a>
+      </article>
+
+      <article class="recurso" data-tipo="infografia">
+        <span class="tag">Infografía · Constitución</span>
+        <h3>El Poder Judicial</h3>
+        <a class="recurso-img" href="assets/img/estudio/ce-poder-judicial.svg">
+          <img src="assets/img/estudio/ce-poder-judicial.svg" width="1200" height="860" loading="lazy" alt="Ocho principios de la función jurisdiccional, composición del Consejo General del Poder Judicial con sus veinte vocales, Tribunal Supremo y Ministerio Fiscal.">
+        </a>
+        <p>Principios, CGPJ, Tribunal Supremo y Ministerio Fiscal.</p>
+        <a class="mini" href="assets/img/estudio/ce-poder-judicial.svg" download>Descargar (SVG)</a>
+      </article>
+
+      <article class="recurso" data-tipo="infografia">
+        <span class="tag">Infografía · Constitución</span>
+        <h3>Estados de alarma, excepción y sitio</h3>
+        <a class="recurso-img" href="assets/img/estudio/ce-estados-excepcionales.svg">
+          <img src="assets/img/estudio/ce-estados-excepcionales.svg" width="1200" height="769" loading="lazy" alt="Tabla comparativa de los tres estados: supuestos, quién los declara, duración y efectos sobre los derechos.">
+        </a>
+        <p>Quién los declara, cuánto duran y qué ocurre con los derechos (art. 116).</p>
+        <a class="mini" href="assets/img/estudio/ce-estados-excepcionales.svg" download>Descargar (SVG)</a>
+      </article>
+      </div>
+    </section>
+
+    <section class="bloque-estudio" id="territorio" aria-labelledby="h-territorio">
+      <h2 class="bloque-titulo" id="h-territorio">Territorio y Tribunal Constitucional</h2>
+      <p class="bloque-desc">Reparto de competencias, procesos constitucionales y jurisprudencia.</p>
+      <div class="rejilla-estudio">
+      <article class="recurso" data-tipo="infografia">
+        <span class="tag">Infografía · Constitución</span>
+        <h3>Competencias del Estado y de las Comunidades Autónomas</h3>
+        <a class="recurso-img" href="assets/img/estudio/ce-competencias.svg">
+          <img src="assets/img/estudio/ce-competencias.svg" width="1200" height="989" loading="lazy" alt="Dos columnas con materias de competencia estatal (art. 149.1) y materias que pueden asumir las Comunidades Autónomas (art. 148.1), y tres tarjetas sobre supletoriedad, leyes del art. 150 y art. 155.">
+        </a>
+        <p>Reparto de materias entre los arts. 148 y 149, y cláusulas de los arts. 149.3, 150 y 155.</p>
+        <a class="mini" href="assets/img/estudio/ce-competencias.svg" download>Descargar (SVG)</a>
+      </article>
+
+      <article class="recurso" data-tipo="infografia">
+        <span class="tag">Infografía · Constitución</span>
+        <h3>El Tribunal Constitucional</h3>
         <a class="recurso-img" href="assets/img/estudio/ce-tribunal-constitucional.svg">
           <img src="assets/img/estudio/ce-tribunal-constitucional.svg" width="1200" height="830" loading="lazy" alt="A la izquierda, composición: doce magistrados nombrados por el Rey, cuatro a propuesta del Congreso por mayoría de tres quintos, cuatro del Senado con la misma mayoría, dos del Gobierno y dos del Consejo General del Poder Judicial; mandato de nueve años con renovación por terceras partes cada tres. A la derecha, competencias: recurso de inconstitucionalidad, cuestión de inconstitucionalidad, recurso de amparo y conflictos de competencia.">
         </a>
@@ -152,26 +207,32 @@
         <a class="mini" href="assets/img/estudio/ce-tribunal-constitucional.svg" download>Descargar (SVG)</a>
       </article>
 
+      <article class="recurso" data-tipo="consulta">
+        <span class="tag">Consulta · Jurisprudencia</span>
+        <h3>Sentencias clave del Tribunal Constitucional</h3>
+        <p>Nueve fichas de sentencias que conviene conocer, con enlace a la base oficial para verificarlas.</p>
+        <a class="mini" href="jurisprudencia-tc.html">Ver las fichas</a>
+      </article>
+      </div>
+    </section>
+
+    <section class="bloque-estudio" id="digital" aria-labelledby="h-digital">
+      <h2 class="bloque-titulo" id="h-digital">Derechos digitales y datos</h2>
+      <p class="bloque-desc">De la protección de datos del art. 18.4 al Reglamento de IA y al Espacio Europeo de Datos de Salud.</p>
+      <div class="rejilla-estudio">
       <article class="recurso" data-tipo="infografia">
-        <span class="tag">Infografía · Constitución</span>
-        <h2>La Constitución de 1978 en el calendario</h2>
-        <a class="recurso-img" href="assets/img/estudio/ce-historia.svg">
-          <img src="assets/img/estudio/ce-historia.svg" width="1200" height="770" loading="lazy" alt="Línea del tiempo. Constitución de 1978: aprobada por Congreso y Senado el 31 de octubre; referéndum el 6 de diciembre; sanción del Rey el 27 de diciembre; publicación en el BOE y entrada en vigor el 29 de diciembre. Reformas: agosto de 1992, artículo 13.2; septiembre de 2011, artículo 135; febrero de 2024, artículo 49.">
+        <span class="tag">Infografía · Derecho digital</span>
+        <h3>Del art. 18.4 a la protección de datos y a la IA</h3>
+        <a class="recurso-img" href="assets/img/estudio/ce-datos-personales.svg">
+          <img src="assets/img/estudio/ce-datos-personales.svg" width="1200" height="790" loading="lazy" alt="Línea del tiempo de siete hitos (1978 a 2024) y cuatro tarjetas: qué protege el art. 18.4, RGPD, derechos digitales y datos de salud e IA.">
         </a>
-        <p>De la aprobación en 1978 a las tres reformas: 1992, 2011 y 2024.</p>
-        <a class="mini" href="assets/img/estudio/ce-historia.svg" download>Descargar (SVG)</a>
+        <p>Siete hitos, de 1978 a 2024, y cuatro ideas clave.</p>
+        <a class="mini" href="assets/img/estudio/ce-datos-personales.svg" download>Descargar (SVG)</a>
       </article>
 
-      <article class="recurso" data-tipo="docencia">
-        <span class="tag">Docencia · Constitución</span>
-        <h2>Test sobre la Constitución Española</h2>
-        <p>Catorce preguntas de autoevaluación con la explicación y el artículo de cada respuesta.</p>
-        <a class="mini" href="test-constitucion.html">Hacer el test</a>
-      </article>
-
-      <article class="recurso recurso-ancho" data-tipo="infografia">
+      <article class="recurso" data-tipo="infografia">
         <span class="tag">Infografía</span>
-        <h2>Calendario de aplicación: Reglamento de IA y Espacio Europeo de Datos de Salud</h2>
+        <h3>Calendario de aplicación: Reglamento de IA y Espacio Europeo de Datos de Salud</h3>
         <a class="recurso-img" href="assets/img/estudio/calendario-ia-ehds.svg">
           <img src="assets/img/estudio/calendario-ia-ehds.svg" width="1200" height="800" loading="lazy"
                alt="Dos líneas del tiempo. Reglamento de IA: entrada en vigor el 1 de agosto de 2024, prácticas prohibidas el 2 de febrero de 2025, modelos de uso general el 2 de agosto de 2025, nuevas prohibiciones y marcado de contenido sintético el 2 de diciembre de 2026, alto riesgo del Anexo III el 2 de diciembre de 2027 y del Anexo I el 2 de agosto de 2028. Espacio Europeo de Datos de Salud: aplicación general el 26 de marzo de 2027, uso secundario el 26 de marzo de 2029 y resto de categorías y sistemas de historia clínica electrónica el 26 de marzo de 2031.">
@@ -180,7 +241,89 @@
         <a class="mini" href="assets/img/estudio/calendario-ia-ehds.svg" download>Descargar (SVG)</a>
       </article>
 
-    </div>
+      <article class="recurso" data-tipo="consulta">
+        <span class="tag">Consulta</span>
+        <h3>Línea del tiempo normativa</h3>
+        <p>Fechas de aplicación del Reglamento de IA, del Ómnibus digital y del Espacio Europeo de Datos de Salud, con las sentencias y criterios que las acompañan.</p>
+        <a class="mini" href="index.html#recursos">Ver la línea del tiempo →</a>
+      </article>
+      </div>
+    </section>
+
+    <section class="bloque-estudio" id="practica" aria-labelledby="h-practica">
+      <h2 class="bloque-titulo" id="h-practica">Autoevaluación y práctica</h2>
+      <p class="bloque-desc">Cuatro tests, seis casos prácticos y un glosario.</p>
+      <div class="rejilla-estudio">
+      <article class="recurso" data-tipo="docencia">
+        <span class="tag">Docencia · Test</span>
+        <h3>Test general sobre la Constitución</h3>
+        <p>Catorce preguntas de autoevaluación sobre lo básico, con el artículo de cada respuesta.</p>
+        <a class="mini" href="test-constitucion.html">Hacer el test</a>
+      </article>
+
+      <article class="recurso" data-tipo="docencia">
+        <span class="tag">Docencia · Test</span>
+        <h3>Test sobre derechos y libertades</h3>
+        <p>Trece preguntas del Título I: igualdad, vida, libertad, domicilio, reunión, asociación, huelga y garantías.</p>
+        <a class="mini" href="test-derechos.html">Hacer el test</a>
+      </article>
+
+      <article class="recurso" data-tipo="docencia">
+        <span class="tag">Docencia · Test</span>
+        <h3>Test sobre organización territorial y TC</h3>
+        <p>Doce preguntas sobre autonomía, competencias, art. 155 y procesos constitucionales.</p>
+        <a class="mini" href="test-territorial.html">Hacer el test</a>
+      </article>
+
+      <article class="recurso" data-tipo="docencia">
+        <span class="tag">Docencia · Test</span>
+        <h3>Test sobre poderes del Estado y fuentes</h3>
+        <p>Trece preguntas sobre leyes orgánicas, decretos-leyes, Cortes, Gobierno y Poder Judicial.</p>
+        <a class="mini" href="test-poderes.html">Hacer el test</a>
+      </article>
+
+      <article class="recurso" data-tipo="docencia">
+        <span class="tag">Docencia · Casos</span>
+        <h3>Casos prácticos</h3>
+        <p>Seis supuestos con solución orientativa: registro de domicilio, manifestación, decreto-ley, ley autonómica, moción de censura y algoritmo.</p>
+        <a class="mini" href="casos-practicos.html">Resolver los casos</a>
+      </article>
+
+      <article class="recurso" data-tipo="docencia">
+        <span class="tag">Docencia · Glosario</span>
+        <h3>Glosario de Derecho Constitucional</h3>
+        <p>Veintiocho términos con el artículo que los respalda y un buscador.</p>
+        <a class="mini" href="glosario-constitucional.html">Abrir el glosario</a>
+      </article>
+      </div>
+    </section>
+
+    <section class="bloque-estudio" id="consulta" aria-labelledby="h-consulta">
+      <h2 class="bloque-titulo" id="h-consulta">Consulta e IA</h2>
+      <p class="bloque-desc">Tutor, buscadores oficiales y publicaciones.</p>
+      <div class="rejilla-estudio">
+      <article class="recurso" data-tipo="docencia">
+        <span class="tag">Docencia</span>
+        <h3>Agente IA profesor universitario</h3>
+        <p>Tutor de Derecho Constitucional con lecciones, tests y casos prácticos, y enlaces a fuentes oficiales (BOE, Tribunal Constitucional, CENDOJ, EUR-Lex, TEDH, Dialnet y Brumario).</p>
+        <a class="mini" href="tutor/">Abrir el tutor →</a>
+      </article>
+
+      <article class="recurso" data-tipo="consulta">
+        <span class="tag">Consulta</span>
+        <h3>Normativa, jurisprudencia y buscadores oficiales</h3>
+        <p>Selección de normas (Reglamento de IA, RGPD, EHDS, LOPDGDD) y de las páginas oficiales donde buscar sentencias y criterios: EUR-Lex, BOE, CENDOJ, AEPD, AESIA y Tribunal Constitucional.</p>
+        <a class="mini" href="index.html#recursos">Ver recursos de consulta →</a>
+      </article>
+
+      <article class="recurso" data-tipo="lectura">
+        <span class="tag">Lectura</span>
+        <h3>Publicaciones del autor</h3>
+        <p>Artículos, capítulos y comunicaciones sobre algoritmos, datos de salud y derechos fundamentales, para profundizar en cada línea de investigación.</p>
+        <a class="mini" href="index.html#publicaciones">Ver publicaciones →</a>
+      </article>
+      </div>
+    </section>
 
     <p id="vacio-recursos" class="nota-estado" hidden>No hay recursos que coincidan con la búsqueda.</p>
 
@@ -204,6 +347,6 @@
 
 <script src="assets/js/site.js?v=31" defer></script>
 <script src="assets/js/contador.js?v=2" defer></script>
-<script src="assets/js/estudio.js?v=1" defer></script>
+<script src="assets/js/estudio.js?v=2" defer></script>
 </body>
 </html>

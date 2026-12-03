@@ -21,6 +21,9 @@
       t.hidden = !ok;
       if (ok) n++;
     });
+    Array.prototype.forEach.call(document.querySelectorAll('.bloque-estudio'), function (b) {
+      b.hidden = !b.querySelector('.recurso:not([hidden])');
+    });
     if (cuenta) cuenta.textContent = n + (n === 1 ? ' recurso' : ' recursos');
     if (vacio) vacio.hidden = n !== 0;
   }
