@@ -438,3 +438,8 @@ a,button,.btn,.mini{touch-action:manipulation}
 
 /* Texto justificado con guiones automáticos para evitar huecos grandes */
 .just{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+
+/* Justificado en los textos largos (no en tarjetas, listas ni titulares) */
+.autor .bio p,.autor>div>p,.spin p,.art-texto p,.art-texto li,.legal p,.legal li,.sec-cab p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+.autor .titulo,.sec-cab p{text-align:left}
+@media (max-width:620px){.art-texto p,.art-texto li,.just{text-align:left;hyphens:manual}}
