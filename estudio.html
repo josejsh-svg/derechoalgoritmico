@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recursos para estudio: Derecho Algorítmico</title>
+  <meta property="og:title" content="Recursos para estudio: Derecho Algorítmico">
+  <meta property="og:image" content="https://www.derechoalgoritmico.es/assets/img/tarjeta-derecho-algoritmico.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:image" content="https://www.derechoalgoritmico.es/assets/img/tarjeta-derecho-algoritmico.png">
+  <meta name="description" content="Material docente, recursos de consulta, infografías y lecturas sobre Derecho, algoritmos e inteligencia artificial. Elaboración propia y fuentes oficiales.">
+  <meta name="theme-color" content="#7B1E2B">
+  <link rel="canonical" href="https://www.derechoalgoritmico.es/estudio.html">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/logo/favicon-180.png">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css?v=46">
+    <!-- Aplica el tema guardado ANTES de pintar, para evitar el parpadeo -->
+  <script>document.documentElement.dataset.theme="light";document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div id="progreso" aria-hidden="true"><i></i></div>
+
+<!-- ============ CABECERA (idéntica en todas las páginas) ============ -->
+<header class="cab">
+  <div class="wrap">
+    <a class="marca" href="index.html#inicio" aria-label="Derecho Algorítmico, inicio">
+      <img class="logo-claro" src="assets/img/logo/logo-icon.svg" alt="" width="56" height="56">
+      <img class="logo-oscuro" src="assets/img/logo/logo-icon-dark.svg" alt="" width="56" height="56">
+      <span class="marca-txt"><span class="nombre"><span class="n1">derecho</span> <span class="n2">algorítmico</span></span><span class="lema-mini">Derecho, algoritmos e inteligencia artificial</span></span>
+    </a>
+    <button class="btn-menu" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html#inicio"><span class="ico" data-icono="inicio"></span>Inicio</a></li>
+      <li><a href="index.html#actualidad"><span class="ico" data-icono="novedades"></span>Actualidad</a></li>
+      <li><a href="index.html#lineas"><span class="ico" data-icono="lineas"></span>Líneas de investigación</a></li>
+      <li><a href="index.html#autor"><span class="ico" data-icono="autor"></span>Autor</a></li>
+      <li><a href="index.html#publicaciones"><span class="ico" data-icono="publicaciones"></span>Publicaciones</a></li>
+      <li><a href="index.html#archivo"><span class="ico" data-icono="archivo"></span>Archivo</a></li>
+      <li><a href="index.html#recursos"><span class="ico" data-icono="recursos"></span>Recursos</a></li>
+      <li><a href="estudio.html" aria-current="page"><span class="ico" data-icono="estudio"></span>Estudio</a></li>
+      <li><a href="index.html#contacto"><span class="ico" data-icono="contacto"></span>Contacto</a></li>
+    </ul>
+    <a class="avatar-cab" href="index.html#autor" aria-label="José Sánchez Hernández, autor"><img src="assets/img/autor/retrato.webp" alt="" width="36" height="36"></a>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="estudio" aria-labelledby="t-estudio">
+  <div class="wrap">
+    <span class="kicker">Recursos para estudio</span>
+    <h1 id="t-estudio" style="font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:1rem">Material para <em>estudiar y consultar</em></h1>
+    <p class="intro-estudio">Material docente, guías de consulta, infografías y lecturas sobre Derecho, algoritmos e inteligencia artificial. Todo es de elaboración propia o enlaza con fuentes oficiales. Esta página crece con el tiempo.</p>
+
+    <div class="filtros" role="group" aria-label="Filtrar recursos por tipo">
+      <button class="chip" type="button" data-tipo="todo" aria-pressed="true">Todo</button>
+      <button class="chip" type="button" data-tipo="docencia" aria-pressed="false">Docencia</button>
+      <button class="chip" type="button" data-tipo="infografia" aria-pressed="false">Infografías</button>
+      <button class="chip" type="button" data-tipo="consulta" aria-pressed="false">Consulta</button>
+      <button class="chip" type="button" data-tipo="lectura" aria-pressed="false">Lecturas</button>
+      <label class="sr-only" for="buscar-recurso">Buscar en los recursos</label>
+      <input id="buscar-recurso" type="search" placeholder="Buscar…" autocomplete="off">
+    </div>
+    <p class="nota-estado" id="cuenta-recursos" aria-live="polite"></p>
+
+    <div class="rejilla-estudio">
+
+      <!-- Para añadir un recurso: copia una de estas tarjetas y cambia data-tipo (docencia, infografia, consulta, lectura), el título, el texto y el enlace -->
+
+      <article class="recurso" data-tipo="docencia">
+        <span class="tag">Docencia</span>
+        <h2>Agente IA profesor universitario</h2>
+        <p>Tutor de Derecho Constitucional con lecciones, tests y casos prácticos, y enlaces a fuentes oficiales (BOE, Tribunal Constitucional, CENDOJ, EUR-Lex, TEDH, Dialnet y Brumario).</p>
+        <a class="mini" href="tutor/">Abrir el tutor →</a>
+      </article>
+
+      <article class="recurso" data-tipo="consulta">
+        <span class="tag">Consulta</span>
+        <h2>Normativa, jurisprudencia y buscadores oficiales</h2>
+        <p>Selección de normas (Reglamento de IA, RGPD, EHDS, LOPDGDD) y de las páginas oficiales donde buscar sentencias y criterios: EUR-Lex, BOE, CENDOJ, AEPD, AESIA y Tribunal Constitucional.</p>
+        <a class="mini" href="index.html#recursos">Ver recursos de consulta →</a>
+      </article>
+
+      <article class="recurso" data-tipo="consulta">
+        <span class="tag">Consulta</span>
+        <h2>Línea del tiempo normativa</h2>
+        <p>Fechas de aplicación del Reglamento de IA, del Ómnibus digital y del Espacio Europeo de Datos de Salud, con las sentencias y criterios que las acompañan.</p>
+        <a class="mini" href="index.html#recursos">Ver la línea del tiempo →</a>
+      </article>
+
+      <article class="recurso" data-tipo="lectura">
+        <span class="tag">Lectura</span>
+        <h2>Publicaciones del autor</h2>
+        <p>Artículos, capítulos y comunicaciones sobre algoritmos, datos de salud y derechos fundamentales, para profundizar en cada línea de investigación.</p>
+        <a class="mini" href="index.html#publicaciones">Ver publicaciones →</a>
+      </article>
+
+
+      <article class="recurso recurso-ancho" data-tipo="infografia">
+        <span class="tag">Infografía</span>
+        <h2>Calendario de aplicación: Reglamento de IA y Espacio Europeo de Datos de Salud</h2>
+        <a class="recurso-img" href="assets/img/estudio/calendario-ia-ehds.svg">
+          <img src="assets/img/estudio/calendario-ia-ehds.svg" width="1200" height="800" loading="lazy"
+               alt="Dos líneas del tiempo. Reglamento de IA: entrada en vigor el 1 de agosto de 2024, prácticas prohibidas el 2 de febrero de 2025, modelos de uso general el 2 de agosto de 2025, nuevas prohibiciones y marcado de contenido sintético el 2 de diciembre de 2026, alto riesgo del Anexo III el 2 de diciembre de 2027 y del Anexo I el 2 de agosto de 2028. Espacio Europeo de Datos de Salud: aplicación general el 26 de marzo de 2027, uso secundario el 26 de marzo de 2029 y resto de categorías y sistemas de historia clínica electrónica el 26 de marzo de 2031.">
+        </a>
+        <p>Los hitos de los dos reglamentos en una sola vista. Los calendarios cambian: contrasta siempre la fecha en EUR-Lex.</p>
+        <a class="mini" href="assets/img/estudio/calendario-ia-ehds.svg" download>Descargar (SVG)</a>
+      </article>
+
+    </div>
+
+    <p id="vacio-recursos" class="nota-estado" hidden>No hay recursos que coincidan con la búsqueda.</p>
+
+    <p class="nota-estado nota-uso">Material de elaboración propia bajo licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="noopener license">CC BY-NC-ND 4.0</a>: puedes compartirlo citando la fuente (José Sánchez Hernández, derechoalgoritmico.es), sin uso comercial ni obra derivada. <a href="index.html#recursos">Volver a la web</a>.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap pie">
+    <div>
+      <a class="marca" href="index.html#inicio" aria-label="Derecho Algorítmico, inicio">
+        <img class="logo-claro" src="assets/img/logo/logo-icon.svg" alt="" width="48" height="48">
+        <img class="logo-oscuro" src="assets/img/logo/logo-icon-dark.svg" alt="" width="48" height="48">
+        <span class="marca-txt"><span class="nombre"><span class="n1">derecho</span> <span class="n2">algorítmico</span></span></span>
+      </a>
+      <small>© 2026 José Sánchez Hernández. Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="noopener license">Creative Commons BY-NC-ND 4.0</a>: puedes compartirlo citando al autor, sin uso comercial ni obras derivadas. Las opiniones expresadas son personales y de carácter académico, y no representan a ninguna institución. Los contenidos son divulgación académica y no constituyen asesoramiento jurídico.</small>
+    </div>
+    <ul><li><a href="legal.html">Aviso legal, política de privacidad y de cookies</a></li><li><a href="index.html#contacto">Contacto</a></li><li><a href="index.html#inicio">Volver arriba</a></li></ul>
+  </div>
+</footer>
+
+<script src="assets/js/site.js?v=31" defer></script>
+<script src="assets/js/contador.js?v=2" defer></script>
+<script src="assets/js/estudio.js?v=1" defer></script>
+</body>
+</html>

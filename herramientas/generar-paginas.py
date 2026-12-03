@@ -27,7 +27,7 @@ PLANTILLA = """<!doctype html>
 <script>location.replace("../articulo.html?slug={s}"+location.search.replace("?","&"))</script></head>
 <body><p><a href="../articulo.html?slug={s}">{t}</a></p></body></html>
 """
-urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/legal.html", "yearly", "0.2")]
+urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/estudio.html", "monthly", "0.7"), (BASE + "/tutor/", "monthly", "0.7"), (BASE + "/legal.html", "yearly", "0.2")]
 for p in posts:
     if p.get("borrador"): continue
     img = p["imagen"].replace(".webp", ".png")
