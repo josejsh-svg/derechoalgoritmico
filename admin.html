@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel del autor: Derecho Algorítmico</title>
+<link rel="icon" href="assets/img/logo/favicon.svg" type="image/svg+xml">
+<style>
+  /* Panel privado. Estilo sencillo y propio: grises y granate */
+  :root{--ink:#2B2D31;--accent:#7B1E2B;--gris:#9A9DA3;--borde:#D9DADD;--fondo:#F5F4F2}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--fondo)}
+  main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+  h1{font-size:1.5rem;margin:0 0 4px} h2{font-size:1.15rem;margin:28px 0 10px}
+  p.s{color:#5b5e65;margin:0 0 18px}
+  .caja{background:#fff;border:1px solid var(--borde);border-radius:12px;padding:20px}
+  label{display:block;font-weight:600;margin:14px 0 4px}
+  input,textarea,select{width:100%;font:inherit;padding:10px 12px;border:1px solid #b9bbc0;border-radius:8px;background:#fff;color:var(--ink)}
+  textarea{min-height:360px;font-family:ui-monospace,Consolas,monospace;font-size:.92rem;line-height:1.5}
+  textarea.res{min-height:80px}
+  input:focus,textarea:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .fila{display:grid;grid-template-columns:1fr 1fr;gap:14px} @media(max-width:620px){.fila{grid-template-columns:1fr}}
+  .chk{display:flex;gap:10px;align-items:center;margin-top:16px;font-weight:600} .chk input{width:auto}
+  button,.btn{font:inherit;font-weight:600;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+  button.sec,.btn.sec{background:#fff;color:var(--accent)} button.peli{background:#fff;color:#8a1c1c;border-color:#c9a0a0}
+  .acc{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .lista{list-style:none;padding:0;margin:0} .lista li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--borde)}
+  .lista small{color:#5b5e65;display:block} .est{font-size:.8rem;padding:2px 8px;border-radius:99px;border:1px solid var(--borde);white-space:nowrap}
+  .est.pub{color:#1f6b3a;border-color:#a9d3b8} .est.bor{color:#7a5a00;border-color:#e0cf9a}
+  #msg{margin:14px 0 0;padding:10px 14px;border-radius:8px;display:none} #msg.ok{display:block;background:#e8f3ec;color:#1f6b3a} #msg.err{display:block;background:#f6e6e6;color:#8a1c1c}
+  .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+  .ayuda{font-size:.88rem;color:#5b5e65;margin-top:6px}
+  [hidden]{display:none!important}
+</style>
+<script src="assets/js/config.js"></script>
+</head>
+<body>
+<main>
+  <div class="top"><div><h1>Panel del autor</h1><p class="s" style="margin:0">Derecho Algorítmico. Solo para uso del autor.</p></div>
+  <div><a class="btn sec" href="index.html">Ver la web</a> <button id="salir" class="sec" hidden type="button">Cerrar sesión</button></div></div>
+  <div id="msg" role="status" aria-live="polite"></div>
+
+  <!-- 1) Acceso -->
+  <section id="login" class="caja">
+    <h2 style="margin-top:0">Entrar</h2>
+    <form id="f-login">
+      <label for="email">Correo</label><input id="email" type="email" autocomplete="username" required>
+      <label for="pass">Contraseña</label><input id="pass" type="password" autocomplete="current-password" required>
+      <div class="acc"><button type="submit">Entrar</button></div>
+    </form>
+  </section>
+
+  <!-- 2) Lista de posts -->
+  <section id="lista" hidden>
+    <div class="top"><h2 style="margin:0">Posts en Supabase</h2><button id="nuevo" type="button">Nuevo post</button></div>
+    <div class="caja"><ul id="ul" class="lista"></ul><p id="vacio" class="ayuda" hidden>Todavía no hay posts. Los cuatro primeros viven en el archivo del sitio; los nuevos se crean aquí.</p></div>
+  </section>
+
+  <!-- 3) Formulario de post -->
+  <section id="editor" hidden>
+    <h2 id="tit-ed">Nuevo post</h2>
+    <form id="f-post" class="caja">
+      <label for="titulo">Título</label><input id="titulo" required>
+      <label for="slug">Dirección (slug)</label><input id="slug" required pattern="[a-z0-9-]+">
+      <div class="ayuda">Solo minúsculas, números y guiones. Se rellena sola desde el título. La URL será articulo.html?slug=…</div>
+      <label for="resumen">Resumen (1 o 2 frases)</label><textarea id="resumen" class="res"></textarea>
+      <div class="fila">
+        <div><label for="tipo">Tipo</label><select id="tipo"><option value="novedad">Actualidad</option><option value="publicacion">Publicación</option><option value="recurso">Recurso</option></select></div>
+        <div><label for="eje">Línea de investigación (1 a 9)</label><input id="eje" placeholder="p. ej. 3"></div>
+      </div>
+      <div class="fila">
+        <div><label for="fecha">Fecha de salida</label><input id="fecha" type="datetime-local" required></div>
+        <div><label for="imagen">Imagen de portada (ruta o URL)</label><input id="imagen" placeholder="vacío = imagen genérica"></div>
+      </div>
+      <div class="ayuda">Si pones una fecha futura y desmarcas «borrador», el post saldrá solo ese día.</div>
+      <label for="subir">Subir una imagen (opcional)</label><input id="subir" type="file" accept="image/webp,image/png,image/jpeg">
+      <label for="cuerpo">Texto (Markdown sencillo)</label><textarea id="cuerpo"></textarea>
+      <div class="ayuda">Títulos: «## Título». Listas: «- elemento» o «1. elemento». Negrita: **texto**. Notas: [1] enlaza con la sección «## Fuentes». Los enlaces completos (https://…) se convierten solos.</div>
+      <label class="chk"><input id="borrador" type="checkbox" checked> Borrador (no se muestra en la web)</label>
+      <div class="acc"><button type="submit">Guardar</button><button id="cancelar" class="sec" type="button">Volver a la lista</button><button id="borrar" class="peli" type="button" hidden>Borrar post</button></div>
+    </form>
+  </section>
+</main>
+
+<script>
+(function(){
+  var C=window.DA_CONFIG||{}, API=C.SUPABASE_URL, KEY=C.SUPABASE_ANON_KEY, T=null, editId=null;
+  var $=function(i){return document.getElementById(i)};
+  function msg(t,tipo){var m=$('msg');m.textContent=t;m.className=t?(tipo||'ok'):'';}
+  function cab(){return {apikey:KEY,Authorization:'Bearer '+(T||KEY),'Content-Type':'application/json'};}
+  /* La sesión dura mientras la pestaña esté abierta (sessionStorage; sin cookies) */
+  try{T=sessionStorage.getItem('da_tok');}catch(e){}
+  function vista(logueado){$('login').hidden=logueado;$('salir').hidden=!logueado;$('lista').hidden=!logueado;if(!logueado)$('editor').hidden=true;}
+  function slugDe(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+  function aLocal(iso){var d=new Date(iso);d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,16);}
+
+  $('f-login').addEventListener('submit',function(e){
+    e.preventDefault();msg('');
+    fetch(API+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({email:$('email').value,password:$('pass').value})})
+    .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+    .then(function(x){
+      if(!x.ok||!x.j.access_token){msg('Correo o contraseña incorrectos.','err');return;}
+      T=x.j.access_token;try{sessionStorage.setItem('da_tok',T);}catch(e){}
+      $('pass').value='';vista(true);cargar();
+    }).catch(function(){msg('No se ha podido conectar con Supabase.','err');});
+  });
+  $('salir').addEventListener('click',function(){T=null;try{sessionStorage.removeItem('da_tok');}catch(e){}vista(false);msg('Sesión cerrada.');});
+
+  function cargar(){
+    fetch(API+'/rest/v1/posts?select=id,slug,titulo,borrador,publicado_en&order=publicado_en.desc',{headers:cab()})
+    .then(function(r){if(r.status===401){throw 401;}return r.json();})
+    .then(function(l){
+      $('vacio').hidden=l.length>0;
+      $('ul').innerHTML=l.map(function(p){var f=new Date(p.publicado_en).toLocaleString('es-ES',{dateStyle:'medium',timeStyle:'short'});
+        return '<li><div><strong>'+p.titulo.replace(/</g,'&lt;')+'</strong><small>'+f+' · '+p.slug+'</small></div><div style="display:flex;gap:8px;align-items:center"><span class="est '+(p.borrador?'bor':'pub')+'">'+(p.borrador?'Borrador':'Publicado')+'</span><button type="button" class="sec" data-id="'+p.id+'">Editar</button></div></li>';}).join('');
+    }).catch(function(e){if(e===401){T=null;try{sessionStorage.removeItem('da_tok');}catch(x){}vista(false);msg('La sesión ha caducado. Entra de nuevo.','err');}else msg('No se han podido cargar los posts.','err');});
+  }
+  $('ul').addEventListener('click',function(e){var b=e.target.closest('[data-id]');if(!b)return;
+    fetch(API+'/rest/v1/posts?id=eq.'+b.dataset.id+'&select=*',{headers:cab()}).then(function(r){return r.json();}).then(function(l){abrir(l[0]);});});
+  $('nuevo').addEventListener('click',function(){abrir(null);});
+  $('cancelar').addEventListener('click',function(){$('editor').hidden=true;$('lista').hidden=false;cargar();});
+
+  function abrir(p){
+    editId=p?p.id:null;msg('');
+    $('tit-ed').textContent=p?'Editar post':'Nuevo post';
+    $('titulo').value=p?p.titulo:'';$('slug').value=p?p.slug:'';$('slug').dataset.manual=p?'1':'';
+    $('resumen').value=p?(p.resumen||''):'';$('tipo').value=p?p.tipo:'novedad';$('eje').value=p?(p.eje||''):'';
+    $('imagen').value=p?(p.imagen||''):'';$('cuerpo').value=p?(p.cuerpo||''):'';
+    $('fecha').value=aLocal(p?p.publicado_en:new Date());$('borrador').checked=p?p.borrador:true;
+    $('borrar').hidden=!p;$('lista').hidden=true;$('editor').hidden=false;window.scrollTo(0,0);
+  }
+  $('titulo').addEventListener('input',function(){if(!$('slug').dataset.manual)$('slug').value=slugDe($('titulo').value);});
+  $('slug').addEventListener('input',function(){$('slug').dataset.manual='1';});
+
+  /* Subida de imagen al bucket «imagenes» (solo con sesión iniciada) */
+  $('subir').addEventListener('change',function(){
+    var f=this.files[0];if(!f)return;var nombre=Date.now()+'-'+slugDe(f.name.replace(/\.[^.]+$/,''))+'.'+f.name.split('.').pop().toLowerCase();
+    fetch(API+'/storage/v1/object/imagenes/'+nombre,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+T,'Content-Type':f.type},body:f})
+    .then(function(r){if(!r.ok)throw 0;$('imagen').value=API+'/storage/v1/object/public/imagenes/'+nombre;msg('Imagen subida.');})
+    .catch(function(){msg('No se ha podido subir la imagen.','err');});
+  });
+
+  $('f-post').addEventListener('submit',function(e){
+    e.preventDefault();
+    var d={slug:$('slug').value.trim(),titulo:$('titulo').value.trim(),resumen:$('resumen').value.trim(),cuerpo:$('cuerpo').value,tipo:$('tipo').value,eje:$('eje').value.trim()||null,imagen:$('imagen').value.trim()||null,borrador:$('borrador').checked,publicado_en:new Date($('fecha').value).toISOString()};
+    var url=API+'/rest/v1/posts'+(editId?'?id=eq.'+editId:'');
+    fetch(url,{method:editId?'PATCH':'POST',headers:Object.assign(cab(),{Prefer:'return=representation'}),body:JSON.stringify(d)})
+    .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+    .then(function(x){
+      if(!x.ok){msg((x.j.message||'Error al guardar.')+(x.j.code==='23505'?' Ya existe un post con esa dirección.':''),'err');return;}
+      editId=x.j[0].id;$('borrar').hidden=false;
+      msg(d.borrador?'Guardado como borrador.':'Guardado. '+(new Date(d.publicado_en)>new Date()?'Saldrá en la fecha indicada.':'Ya está visible en la web.'));
+    }).catch(function(){msg('No se ha podido guardar.','err');});
+  });
+  $('borrar').addEventListener('click',function(){
+    if(!editId||!window.confirm('¿Borrar este post para siempre? No se puede deshacer.'))return;
+    fetch(API+'/rest/v1/posts?id=eq.'+editId,{method:'DELETE',headers:cab()}).then(function(r){if(!r.ok)throw 0;$('editor').hidden=true;$('lista').hidden=false;cargar();msg('Post borrado.');}).catch(function(){msg('No se ha podido borrar.','err');});
+  });
+
+  if(!API||!KEY){msg('Falta configurar Supabase en assets/js/config.js.','err');}
+  else if(T){vista(true);cargar();}else vista(false);
+})();
+</script>
+</body>
+</html>

@@ -104,7 +104,14 @@
       fr.innerHTML = '<div class="wrap"><span class="etq-fr">Última novedad</span><span class="fec-fr">' + fu.getDate() + ' ' + MESES[fu.getMonth()].toLowerCase() + ' ' + fu.getFullYear() + '</span><a href="articulo.html?slug=' + u.slug + (location.search.indexOf('preview') > -1 ? '&preview' : '') + '">' + (u.novedad || u.titulo) + '</a></div>'; fr.hidden = false; }
     if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="articulo.html?slug=' + p.slug + '" tabindex="-1" aria-hidden="true"><img src="' + p.imagen + '" alt="" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + p.titulo + '</h3><p>' + p.resumen + '</p><a class="btn" href="articulo.html?slug=' + p.slug + '">Leer</a>'; var c = $('#bloque-cuenta'); if (c) c.hidden = true; }
   }
-  fetch('contenido/posts.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) { posts = d; pintarPosts(); }).catch(pintarPosts);
+  Promise.all([
+    fetch('contenido/posts.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return []; }),
+    window.DA_leerPosts ? window.DA_leerPosts() : []
+  ]).then(function (r) {
+    var slugs = r[0].map(function (x) { return x.slug; });
+    posts = r[0].concat(r[1].filter(function (x) { return slugs.indexOf(x.slug) < 0; }));
+    pintarPosts();
+  });
   var ba = $('#buscar-archivo'); if (ba) ba.addEventListener('input', pintarPosts);
 
   /* ---------- 9. Publicaciones del autor: filtros, buscador y "cómo citar" ---------- */

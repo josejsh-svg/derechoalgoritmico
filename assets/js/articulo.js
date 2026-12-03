@@ -29,6 +29,10 @@
   if (!slug) return fallo('No se ha indicado qué post abrir.');
   fetch('contenido/posts.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     var p = d.filter(function (x) { return x.slug === slug; })[0];
+    if (p) return p;
+    /* No está en el archivo local: se busca en Supabase (posts creados desde admin.html) */
+    return window.DA_leerPosts(slug).then(function (l) { if (l[0]) l[0].desdeSupabase = true; return l[0]; });
+  }).then(function (p) {
     if (!p) return fallo('Este post no existe.');
     var visible = !p.borrador && new Date(p.visible_desde || p.publicado_en).getTime() <= Date.now();
     if (!visible && !previa) return fallo('Este post todavía no está publicado.');
@@ -37,10 +41,10 @@
     var md_ = document.querySelector('meta[name=description]'); if (md_) md_.content = p.resumen;
     cab.innerHTML = '<p class="fecha-art">' + f.getDate() + ' de ' + MESES[f.getMonth()] + ' de ' + f.getFullYear() + ' · unos 5 minutos de lectura' + (!visible ? ' · VISTA PREVIA' : '') + '</p><h1>' + esc(p.titulo) + '</h1><p class="resumen-art">' + esc(p.resumen) + '</p>' +
       '<img class="portada-art" src="' + p.imagen + '" alt="Ilustración de portada del post «' + esc(p.titulo) + '»: una red de nodos conectados en tonos grises y granate" width="1600" height="900">';
-    return fetch('contenido/posts/' + slug + '.md').then(function (r) { return r.text(); }).then(function (t) {
+    return (p.desdeSupabase ? Promise.resolve(p.cuerpo || '') : fetch('contenido/posts/' + slug + '.md').then(function (r) { return r.text(); })).then(function (t) {
       var r = md(t); cuerpo.innerHTML = r.html;
       /* Bloque para citar y compartir (sin cookies ni rastreo: son enlaces normales) */
-      var url = location.origin + location.pathname.replace(/articulo\.html$/, '') + 'p/' + slug + '.html';
+      var url = location.origin + location.pathname.replace(/articulo\.html$/, '') + (p.desdeSupabase ? 'articulo.html?slug=' + slug : 'p/' + slug + '.html');
       var fe = f.getDate() + ' de ' + MESES[f.getMonth()] + ' de ' + f.getFullYear();
       var citaFull = 'Sánchez Hernández, J. (' + fe + '). ' + p.titulo + '. Derecho Algorítmico. ' + url;
       var enc = encodeURIComponent, tx = enc(p.titulo + ' · Derecho Algorítmico');
