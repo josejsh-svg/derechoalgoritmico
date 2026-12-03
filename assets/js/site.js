@@ -81,12 +81,15 @@
 
   /* ---------- 8. Posts: se leen de contenido/posts.json (luego, de Supabase) ----------
      Solo se muestran los que no son borrador y cuya fecha ya ha llegado. */
+  /* Escapa texto antes de meterlo en el HTML (evita inyectar código desde los datos) */
+  function e(x) { return String(x == null ? '' : x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function s_(x) { return encodeURIComponent(String(x || '')); }
   var MESES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'];
   function tarjeta(p) {
     var f = new Date(p.publicado_en);
-    return '<article class="post rev visto"><a class="img" href="articulo.html?slug=' + p.slug + '" tabindex="-1" aria-hidden="true"><img src="' + p.imagen + '" alt="" loading="lazy" width="1600" height="900"></a>' +
+    return '<article class="post rev visto"><a class="img" href="articulo.html?slug=' + s_(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="" loading="lazy" width="1600" height="900"></a>' +
       '<div class="cuerpo"><div class="fecha"><b>' + f.getDate() + '</b><small>' + MESES[f.getMonth()] + '</small></div>' +
-      '<div><h3><a href="articulo.html?slug=' + p.slug + '">' + p.titulo + '</a></h3><p>' + p.resumen + '</p></div></div></article>';
+      '<div><h3><a href="articulo.html?slug=' + s_(p.slug) + '">' + e(p.titulo) + '</a></h3><p>' + e(p.resumen) + '</p></div></div></article>';
   }
   var posts = [];
   function pintarPosts() {
@@ -102,7 +105,7 @@
     var fr = $('#franja-novedad');
     if (fr && vis.length) { var u = vis[0], fu = new Date(u.publicado_en);
       fr.innerHTML = '<div class="wrap"><span class="etq-fr">Última novedad</span><span class="fec-fr">' + fu.getDate() + ' ' + MESES[fu.getMonth()].toLowerCase() + ' ' + fu.getFullYear() + '</span><a href="articulo.html?slug=' + u.slug + (location.search.indexOf('preview') > -1 ? '&preview' : '') + '">' + (u.novedad || u.titulo) + '</a></div>'; fr.hidden = false; }
-    if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="articulo.html?slug=' + p.slug + '" tabindex="-1" aria-hidden="true"><img src="' + p.imagen + '" alt="" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + p.titulo + '</h3><p>' + p.resumen + '</p><a class="btn" href="articulo.html?slug=' + p.slug + '">Leer</a>'; var c = $('#bloque-cuenta'); if (c) c.hidden = true; }
+    if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="articulo.html?slug=' + s_(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + e(p.titulo) + '</h3><p>' + e(p.resumen) + '</p><a class="btn" href="articulo.html?slug=' + s_(p.slug) + '">Leer</a>'; var c = $('#bloque-cuenta'); if (c) c.hidden = true; }
   }
   Promise.all([
     fetch('contenido/posts.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return []; }),

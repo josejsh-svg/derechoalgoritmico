@@ -33,6 +33,7 @@
   .ayuda{font-size:.88rem;color:#5b5e65;margin-top:6px}
   [hidden]{display:none!important}
 </style>
+<script>/* El panel no se puede mostrar dentro de otra web (evita engaños de clic) */ if (window.top !== window.self) { document.documentElement.style.display = 'none'; window.top.location = window.self.location; }</script>
 <script src="assets/js/config.js"></script>
 </head>
 <body>
@@ -87,6 +88,7 @@
 (function(){
   var C=window.DA_CONFIG||{}, API=C.SUPABASE_URL, KEY=C.SUPABASE_ANON_KEY, T=null, editId=null;
   var $=function(i){return document.getElementById(i)};
+  function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
   function msg(t,tipo){var m=$('msg');m.textContent=t;m.className=t?(tipo||'ok'):'';}
   function cab(){return {apikey:KEY,Authorization:'Bearer '+(T||KEY),'Content-Type':'application/json'};}
   /* La sesión dura mientras la pestaña esté abierta (sessionStorage; sin cookies) */
@@ -113,7 +115,7 @@
     .then(function(l){
       $('vacio').hidden=l.length>0;
       $('ul').innerHTML=l.map(function(p){var f=new Date(p.publicado_en).toLocaleString('es-ES',{dateStyle:'medium',timeStyle:'short'});
-        return '<li><div><strong>'+p.titulo.replace(/</g,'&lt;')+'</strong><small>'+f+' · '+p.slug+'</small></div><div style="display:flex;gap:8px;align-items:center"><span class="est '+(p.borrador?'bor':'pub')+'">'+(p.borrador?'Borrador':'Publicado')+'</span><button type="button" class="sec" data-id="'+p.id+'">Editar</button></div></li>';}).join('');
+        return '<li><div><strong>'+esc(p.titulo)+'</strong><small>'+f+' · '+esc(p.slug)+'</small></div><div style="display:flex;gap:8px;align-items:center"><span class="est '+(p.borrador?'bor':'pub')+'">'+(p.borrador?'Borrador':'Publicado')+'</span><button type="button" class="sec" data-id="'+esc(p.id)+'">Editar</button></div></li>';}).join('');
     }).catch(function(e){if(e===401){T=null;try{sessionStorage.removeItem('da_tok');}catch(x){}vista(false);msg('La sesión ha caducado. Entra de nuevo.','err');}else msg('No se han podido cargar los posts.','err');});
   }
   $('ul').addEventListener('click',function(e){var b=e.target.closest('[data-id]');if(!b)return;

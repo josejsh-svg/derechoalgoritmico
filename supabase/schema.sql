@@ -36,14 +36,20 @@ create policy "autor gestiona" on public.posts
   for all to authenticated
   using (true) with check (true);
 
+-- 2b) Permisos de tabla (sin ellos, RLS ni siquiera llega a evaluarse)
+grant usage on schema public to anon, authenticated;
+grant select on public.posts to anon;
+grant select, insert, update, delete on public.posts to authenticated;
+
 -- 3) Imágenes: bucket público de lectura, escritura solo con sesión
 insert into storage.buckets (id, name, public)
 values ('imagenes', 'imagenes', true)
 on conflict (id) do nothing;
 
 drop policy if exists "imagenes lectura" on storage.objects;
+-- Las imágenes se sirven por su URL pública; nadie anónimo puede listar el bucket
 create policy "imagenes lectura" on storage.objects
-  for select using (bucket_id = 'imagenes');
+  for select to authenticated using (bucket_id = 'imagenes');
 
 drop policy if exists "imagenes autor" on storage.objects;
 create policy "imagenes autor" on storage.objects

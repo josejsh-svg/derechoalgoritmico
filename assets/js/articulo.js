@@ -4,7 +4,7 @@
   var q = new URLSearchParams(location.search), slug = q.get('slug'), previa = q.has('preview');
   var cab = document.getElementById('art-cab'), cuerpo = document.getElementById('art-cuerpo'), toc = document.getElementById('art-toc');
   var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function inline(s) {
     s = esc(s);
     s = s.replace(/\[(\d+)\]/g, '<sup class="nota"><a href="#fuentes">[$1]</a></sup>');
@@ -40,7 +40,7 @@
     document.title = p.titulo + ': Derecho Algorítmico';
     var md_ = document.querySelector('meta[name=description]'); if (md_) md_.content = p.resumen;
     cab.innerHTML = '<p class="fecha-art">' + f.getDate() + ' de ' + MESES[f.getMonth()] + ' de ' + f.getFullYear() + ' · unos 5 minutos de lectura' + (!visible ? ' · VISTA PREVIA' : '') + '</p><h1>' + esc(p.titulo) + '</h1><p class="resumen-art">' + esc(p.resumen) + '</p>' +
-      '<img class="portada-art" src="' + p.imagen + '" alt="Ilustración de portada del post «' + esc(p.titulo) + '»: una red de nodos conectados en tonos grises y granate" width="1600" height="900">';
+      '<img class="portada-art" src="' + esc(p.imagen) + '" alt="Ilustración de portada del post «' + esc(p.titulo) + '»: una red de nodos conectados en tonos grises y granate" width="1600" height="900">';
     return (p.desdeSupabase ? Promise.resolve(p.cuerpo || '') : fetch('contenido/posts/' + slug + '.md').then(function (r) { return r.text(); })).then(function (t) {
       var r = md(t); cuerpo.innerHTML = r.html;
       /* Bloque para citar y compartir (sin cookies ni rastreo: son enlaces normales) */
