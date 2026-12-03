@@ -435,3 +435,6 @@ a,button,.btn,.mini{touch-action:manipulation}
 .destacadas .anio{font:500 1.5rem var(--serif);color:var(--accent-text);font-variant-numeric:tabular-nums}
 .destacadas a{font-weight:600}
 .destacadas small{display:block;color:var(--muted)}
+
+/* Texto justificado con guiones automáticos para evitar huecos grandes */
+.just{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
