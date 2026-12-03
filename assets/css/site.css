@@ -449,3 +449,5 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
 /* Excepciones: elementos de una sola línea o de interfaz, donde justificar no tiene sentido */
 .menu li,.lista-rec li,.linea-tiempo li,.trayectoria li,.cifras li,.chip,.btn,.mini,.tag,.etq,.novedad-franja p,.nota-estado,.vacio,.pie ul li,.enlaces li,.acc li,.toc li,.art-indice li{text-align:left}
 @media (max-width:620px){.art-texto p,.art-texto li,.just{text-align:justify;hyphens:auto}}
+.hecho{text-align:left}
+.hecho .rojo{color:var(--accent-text);font-weight:600}
