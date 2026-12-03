@@ -372,7 +372,7 @@ p{text-wrap:pretty}
 .novedad-franja a:hover{background-size:100% 1.5px}
 
 /* Subtítulo en forma de pregunta */
-.subtit{font:italic 400 clamp(1.25rem,2.4vw,1.6rem)/1.35 var(--serif);color:var(--accent-text);margin:0 0 1.4rem;max-width:34ch}
+.subtit{font:400 clamp(1.25rem,2.4vw,1.6rem)/1.35 var(--serif);color:var(--accent-text);margin:0 0 1.4rem;max-width:34ch}
 
 /* Ajustes tras revisión en navegador */
 .menu a{white-space:nowrap;padding-inline:.55rem}
