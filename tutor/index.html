@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agente IA profesor universitario · Derecho Algorítmico</title>
+<meta name="description" content="Proyecto de innovación docente: tutor de Derecho Constitucional con lecciones, tests y casos prácticos y enlaces a fuentes oficiales (BOE, Tribunal Constitucional, CENDOJ, EUR-Lex, TEDH, Dialnet y Brumario).">
+<link rel="canonical" href="https://www.derechoalgoritmico.es/tutor/">
+<style>
+@font-face{font-family:"Inter";src:url("../assets/fonts/inter-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("../assets/fonts/fraunces-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#FFFFFF;--surface:#F6F6F7;--ink:#2B2D31;--mute:#5B5E64;--line:#E1E2E5;--acc:#7B1E2B;--accH:#5C1520;--soft:#F0E2E4;--card:#FFFFFF;--user:#F0E2E4;--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 18px 48px}
+.eyebrow{font:600 .78rem var(--sans);color:var(--acc);margin:0 0 .5rem}
+h1{font:500 clamp(1.7rem,4vw,2.4rem)/1.1 var(--serif);letter-spacing:-.015em;margin:0 0 .6rem}
+.sub{color:var(--mute);margin:0 0 1.2rem;font-size:.97rem;max-width:80ch}
+.aviso{border:1px solid var(--line);background:var(--surface);padding:.8rem 1rem;border-radius:var(--r);font-size:.86rem;color:var(--mute);margin-bottom:1.2rem}
+nav{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.1rem 0 1.2rem}
+nav button{font:500 .88rem var(--sans);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;cursor:pointer;transition:border-color .16s,color .16s,background .16s}
+nav button:hover{border-color:var(--acc);color:var(--acc)}
+nav button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.panel[hidden]{display:none}
+.sug{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.sug button{font:500 .85rem var(--sans);background:var(--soft);color:var(--ink);border:1px solid transparent;border-radius:999px;padding:.45rem .9rem;cursor:pointer;transition:border-color .16s}
+.sug button:hover{border-color:var(--acc)}
+#chat{display:flex;flex-direction:column;gap:12px;min-height:80px}
+.m{padding:.9rem 1.1rem;border-radius:var(--r);border:1px solid var(--line);background:var(--card);overflow-wrap:anywhere}
+.m.u{background:var(--user);border-color:transparent;align-self:flex-end;max-width:90%;white-space:pre-wrap}
+.m.a h3{font:500 1.08rem/1.25 var(--serif);margin:1rem 0 .3rem;color:var(--acc)}
+.m.a h3:first-child{margin-top:0}
+.m.a p{margin:.4rem 0}.m.a ul,.m.a ol{margin:.3rem 0;padding-left:1.3rem}
+.rol{font:600 .72rem var(--sans);color:var(--mute);margin-bottom:.35rem}
+.fuentes{margin-top:.9rem;border-top:1px solid var(--line);padding-top:.7rem;font-size:.88rem}
+.fuentes b{font:600 .78rem var(--sans);color:var(--mute)}
+.fuentes ul{list-style:none;padding:0;margin:.3rem 0 0}
+.fuentes li{margin:.2rem 0}
+a{color:var(--acc);text-underline-offset:3px}
+a:hover{color:var(--accH)}
+form{display:flex;gap:8px;margin-top:14px;position:sticky;bottom:0;background:var(--bg);padding:10px 0}
+textarea{flex:1;font:inherit;font-size:.95rem;padding:.65rem .9rem;border-radius:var(--r);border:1px solid var(--line);background:var(--card);color:var(--ink);resize:vertical;min-height:54px}
+textarea:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
+.env{font:600 .95rem var(--sans);background:var(--acc);color:#fff;border:1.5px solid var(--acc);border-radius:999px;padding:0 1.4rem;cursor:pointer;transition:background .16s}
+.env:hover{background:var(--accH)}
+.env:disabled{opacity:.5;cursor:wait}
+.pie{font-size:.8rem;color:var(--mute);margin-top:1.6rem;border-top:1px solid var(--line);padding-top:.9rem}
+.pie a{font-weight:500}
+.err{color:#b3261e}
+.lista{list-style:none;padding:0;margin:0 0 1.2rem}
+.lista li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.lista span{display:block;color:var(--mute);font-size:.85rem}
+h2{font:500 1.25rem/1.2 var(--serif);color:var(--ink);margin:1.5rem 0 .5rem}
+.piramide{display:flex;flex-direction:column;align-items:center;gap:6px;margin:.6rem 0 1rem;font-size:.9rem}
+.piramide div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.35rem .7rem;text-align:center}
+.nota{font-size:.85rem;color:var(--mute)}
+.asig{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:center;margin:.4rem 0 .4rem;font-size:.85rem;font-weight:500}
+.asig select{font:inherit;font-weight:400;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-width:0;max-width:100%}
+
+.pasos{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:12px}
+.paso{border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem;background:var(--card)}
+.paso h2{font:500 1.1rem/1.2 var(--serif);margin:0 0 .6rem;display:flex;align-items:center;gap:.55rem}
+.paso h2 span{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--acc);color:#fff;font:600 .82rem var(--sans)}
+.paso .sug{margin:.2rem 0 .3rem}
+.sug button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.modos button{background:var(--surface);border:1px solid var(--line)}
+.modos button:hover{background:var(--soft)}
+.fuentes-tema{margin-top:.6rem;font-size:.88rem}
+.fuentes-tema[hidden]{display:none}
+.vacio{border:1px dashed var(--line);border-radius:var(--r);padding:1rem 1.1rem;color:var(--mute);font-size:.92rem;text-align:center}
+.vacio[hidden]{display:none}
+.sigue{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--line)}
+.sigue b{flex-basis:100%;font:600 .78rem var(--sans);color:var(--mute)}
+.sigue button{font:500 .82rem var(--sans);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;cursor:pointer;color:var(--ink)}
+.sigue button:hover{border-color:var(--acc);color:var(--acc)}
+.aviso{margin-top:1.2rem}
+@media(min-width:1000px){.pasos{grid-template-columns:1fr 1fr}.pasos .paso:first-child{grid-column:1/-1}body{font-size:17px}}
+@media(max-width:560px){.wrap{padding:20px 14px 40px}.asig{grid-template-columns:1fr}.paso{padding:.85rem .9rem}nav button{font-size:.82rem;padding:.45rem .8rem}form{flex-direction:column;position:static}.env{padding:.7rem 1.2rem}.m.u{max-width:100%}textarea{font-size:16px}select{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Proyecto de innovación docente</p>
+  <h1>Agente IA profesor universitario</h1>
+  <p class="sub">Elige tu asignatura y un tema. La página prepara la lección para tu IA de confianza y te lleva a las fuentes oficiales para que lo compruebes todo. Universidad de Salamanca.</p>
+
+  <nav role="tablist">
+    <button role="tab" aria-selected="true" data-p="tutor">Estudiar con el tutor</button>
+    <button role="tab" aria-selected="false" data-p="leg">Legislación</button>
+    <button role="tab" aria-selected="false" data-p="jur">Jurisprudencia</button>
+    <button role="tab" aria-selected="false" data-p="doc">Doctrina y bibliografía</button>
+  </nav>
+
+  <section class="panel" id="p-tutor">
+    <ol class="pasos">
+      <li class="paso">
+        <h2><span>1</span>Elige tu asignatura</h2>
+        <div class="asig"><label for="selP">Titulación</label><select id="selP"></select><label for="selA">Asignatura</label><select id="selA"></select></div>
+        <p class="nota" id="ficha"></p>
+      </li>
+      <li class="paso">
+        <h2><span>2</span>Elige un tema</h2>
+        <div class="sug" id="temas" role="group" aria-label="Temas"></div>
+        <p class="nota" id="nota-temas"></p>
+        <div class="fuentes fuentes-tema" id="fuentes-tema" hidden></div>
+      </li>
+      <li class="paso">
+        <h2><span>3</span>¿Cómo quieres estudiarlo?</h2>
+        <div class="sug modos" id="modos"></div>
+        <p class="nota">O escribe tu propia duda en el cuadro de abajo y pulsa «Preparar lección».</p>
+      </li>
+    </ol>
+    <p class="vacio" id="vacio">Aquí aparecerá tu lección preparada. Elige un tema y una forma de estudiarlo, o escribe tu duda.</p>
+    <div id="chat" aria-live="polite"></div>
+    <form id="f">
+      <textarea id="q" placeholder="Escribe tu duda…" aria-label="Tu duda"></textarea>
+      <button class="env" id="b" type="submit">Preparar lección</button>
+    </form>
+    <div class="aviso">Esta herramienta te ayuda a estudiar. La lección la genera la IA que elijas, no esta página. No sustituye a tus profesores ni es una fuente oficial, y puede equivocarse. Antes de citar una norma o una sentencia, compruébala en los enlaces oficiales que salen bajo cada respuesta. Los enlaces a Dialnet y Brumario son búsquedas con las palabras de tu pregunta, y esas palabras llegan a esos sitios. No escribas datos personales.</div>
+  </section>
+
+  <section class="panel" id="p-leg" hidden>
+    <h2>Constitución y normas básicas</h2>
+    <ul class="lista" id="l-leg"></ul>
+    <h2>Derecho de la Unión Europea y del Consejo de Europa</h2>
+    <ul class="lista" id="l-ue"></ul>
+    <p class="nota">Todos los enlaces llevan a la versión oficial. Los textos no se copian aquí, para que leas siempre la versión vigente.</p>
+    <h2>Para orientarte: la jerarquía de las normas (art. 9.3 CE)</h2>
+    <div class="piramide"><div>Constitución</div><div>Tratados internacionales y Derecho de la UE (arts. 93 a 96 CE)</div><div>Leyes orgánicas y ordinarias, decretos-leyes y decretos legislativos</div><div>Reglamentos</div></div>
+    <p class="nota">Es un esquema de partida. Pídele al tutor que lo desarrolle: primacía del Derecho de la UE, reserva de ley y reparto de competencias.</p>
+  </section>
+
+  <section class="panel" id="p-jur" hidden>
+    <h2>Dónde buscar jurisprudencia</h2>
+    <ul class="lista" id="l-jur"></ul>
+    <h2>Cinco sentencias del Tribunal Constitucional para empezar</h2>
+    <p class="nota">Búscalas por número y año en HJ, el buscador del Tribunal, y lee el texto completo y los votos particulares. Estas descripciones son orientativas: confirma siempre el contenido en la sentencia.</p>
+    <ul class="lista" id="l-stc"></ul>
+  </section>
+
+  <section class="panel" id="p-doc" hidden>
+    <h2>Doctrina y bibliografía</h2>
+    <ul class="lista" id="l-doc"></ul>
+    <p class="nota">El programa y la bibliografía básica vigentes de cada asignatura están en su guía docente, en la web de la titulación (usal.es). Esta página no los reproduce. Brumario es de consulta abierta, pero el texto completo de los recursos suscritos pide acceso con tu cuenta de la Universidad de Salamanca.</p>
+  </section>
+
+  <p class="pie">Proyecto de innovación docente de José Sánchez Hernández, dentro de <a href="https://www.derechoalgoritmico.es/">Derecho Algorítmico</a>. Esta página no guarda ni envía lo que escribes. ¿Prefieres chatear directamente con el tutor? <a href="https://claude.ai/artifact/2XTxxvd2y497oqWK1cY227" target="_blank" rel="noopener">Abre la versión con chat</a> (requiere sesión de Claude).</p>
+</div>
+<script>
+/* ---- Lista cerrada de fuentes oficiales (enlaces verificados). El modelo NO genera URLs: la página las añade. ---- */
+const BOE=id=>'https://www.boe.es/buscar/act.php?id='+id;
+const FUENTES={
+ CE:{t:'Constitución Española (BOE, texto consolidado)',u:BOE('BOE-A-1978-31229'),re:/\b(constituci[oó]n|CE\b|art[ií]culo\s+\d+\s+(de la\s+)?CE|art\.\s*\d+(\.\d+)?\s*CE)/i},
+ LOTC:{t:'Ley Orgánica 2/1979, del Tribunal Constitucional (BOE)',u:BOE('BOE-A-1979-23709'),re:/\bLOTC\b|ley org[aá]nica del tribunal constitucional|recurso de inconstitucionalidad|cuesti[oó]n de inconstitucionalidad|recurso de amparo/i},
+ LOPJ:{t:'Ley Orgánica 6/1985, del Poder Judicial (BOE)',u:BOE('BOE-A-1985-12666'),re:/\bLOPJ\b|poder judicial/i},
+ LOREG:{t:'Ley Orgánica 5/1985, del Régimen Electoral General (BOE)',u:BOE('BOE-A-1985-11672'),re:/\bLOREG\b|r[eé]gimen electoral|sufragio/i},
+ LO4:{t:'Ley Orgánica 4/1981, de los estados de alarma, excepción y sitio (BOE)',u:BOE('BOE-A-1981-12774'),re:/estado de alarma|estado de excepci[oó]n|estado de sitio|art[ií]culo 116/i},
+ L39:{t:'Ley 39/2015, del Procedimiento Administrativo Común (BOE)',u:BOE('BOE-A-2015-10565'),re:/procedimiento administrativo com[uú]n|\breglamento\b|potestad reglamentaria/i},
+ CDFUE:{t:'Carta de los Derechos Fundamentales de la UE (EUR-Lex)',u:'https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12012P/TXT',re:/carta de los derechos fundamentales|derecho de la uni[oó]n|primac[ií]a/i},
+ CEDH:{t:'TEDH, buscador oficial de jurisprudencia (HUDOC)',u:'https://hudoc.echr.coe.int/',re:/\bTEDH\b|tribunal europeo de derechos humanos|convenio europeo de derechos humanos|\bCEDH\b/i},
+ TJUE:{t:'TJUE, jurisprudencia (Curia)',u:'https://curia.europa.eu/',re:/\bTJUE\b|tribunal de justicia de la uni[oó]n/i}
+};
+const BASE=[
+ {t:'Tribunal Constitucional, buscador oficial de jurisprudencia (HJ)',u:'https://hj.tribunalconstitucional.es/'},
+ {t:'CENDOJ, jurisprudencia del Poder Judicial',u:'https://www.poderjudicial.es/search/'}
+];
+const DIALNET='https://dialnet.unirioja.es/buscar/documentos?querysDismax.DOCUMENTAL_TODO=';
+const BRUMARIO=(t)=>'https://brumario.usal.es/discovery/search?query=any,contains,'+t+'&vid=34BUC_USAL:VU1';
+function terminos(p){return encodeURIComponent((p||'').replace(/[,.:;¿?¡!()"]/g,' ').replace(/\s+/g,' ').trim().split(' ').filter(w=>w.length>3).slice(0,6).join(' '));}
+function fuentesDe(texto,pregunta){
+  const l=BASE.slice();
+  const t=terminos(pregunta);
+  if(t){l.push({t:'Doctrina en Dialnet sobre tu pregunta (búsqueda abierta)',u:DIALNET+t});l.push({t:'Doctrina en Brumario (Biblioteca USAL) sobre tu pregunta; el texto completo requiere acceso USAL',u:BRUMARIO(t)});}
+  Object.keys(FUENTES).forEach(k=>{if(FUENTES[k].re.test(texto))l.push(FUENTES[k]);});
+  return l;
+}
+
+const LEG=[
+ ['Constitución Española',BOE('BOE-A-1978-31229'),'BOE · texto consolidado'],
+ ['Ley Orgánica 2/1979, del Tribunal Constitucional',BOE('BOE-A-1979-23709'),'BOE'],
+ ['Ley Orgánica 6/1985, del Poder Judicial',BOE('BOE-A-1985-12666'),'BOE'],
+ ['Ley Orgánica 5/1985, del Régimen Electoral General',BOE('BOE-A-1985-11672'),'BOE'],
+ ['Ley Orgánica 4/1981, de los estados de alarma, excepción y sitio',BOE('BOE-A-1981-12774'),'BOE'],
+ ['Ley 39/2015, del Procedimiento Administrativo Común',BOE('BOE-A-2015-10565'),'BOE'],
+ ['Códigos electrónicos y legislación consolidada','https://www.boe.es/legislacion/codigos/','BOE · colección de códigos'],
+ ['Biblioteca jurídica digital','https://www.boe.es/biblioteca_juridica/','BOE · libre acceso']
+];
+const UE=[
+ ['Carta de los Derechos Fundamentales de la Unión Europea','https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12012P/TXT','EUR-Lex'],
+ ['EUR-Lex, Derecho de la Unión Europea','https://eur-lex.europa.eu/','Normativa y jurisprudencia europeas'],
+ ['Tribunal de Justicia de la Unión Europea (Curia)','https://curia.europa.eu/','Sentencias y conclusiones'],
+ ['Tribunal Europeo de Derechos Humanos (HUDOC)','https://hudoc.echr.coe.int/','Jurisprudencia del Consejo de Europa']
+];
+const JUR=[
+ ['Tribunal Constitucional · HJ, buscador de jurisprudencia','https://hj.tribunalconstitucional.es/','Sentencias, autos y declaraciones'],
+ ['Tribunal Constitucional · sede oficial','https://www.tribunalconstitucional.es/','Composición, plenos y novedades'],
+ ['CENDOJ · Poder Judicial','https://www.poderjudicial.es/search/','Tribunal Supremo, Audiencia Nacional y demás tribunales'],
+ ['TJUE · Curia','https://curia.europa.eu/','Derecho de la Unión'],
+ ['TEDH · HUDOC','https://hudoc.echr.coe.int/','Convenio Europeo de Derechos Humanos']
+];
+const STC=[
+ ['STC 76/1983 (LOAPA)','Armonización autonómica y límites del legislador estatal'],
+ ['STC 11/1981','Derecho de huelga y contenido esencial de los derechos'],
+ ['STC 18/1981','Garantías del derecho sancionador'],
+ ['STC 53/1985','Dignidad, vida y control de constitucionalidad (aborto)'],
+ ['STC 31/2010','Estatuto de Autonomía de Cataluña y límites del Estatuto']
+];
+function llena(id,datos){const ul=document.getElementById(id);datos.forEach(d=>{const li=document.createElement('li');if(d[1]){const a=document.createElement('a');a.href=d[1];a.target='_blank';a.rel='noopener';a.textContent=d[0];li.appendChild(a);}else{const s=document.createElement('strong');s.textContent=d[0];li.appendChild(s);}
+ if(d[2]){const sp=document.createElement('span');sp.textContent=d[2];li.appendChild(sp);}ul.appendChild(li);});}
+llena('l-doc',[
+ ['Dialnet, artículos, capítulos y tesis de Derecho Constitucional','https://dialnet.unirioja.es/','Acceso abierto a los metadatos; muchos textos en abierto'],
+ ['Brumario, discovery de la Biblioteca de la Universidad de Salamanca','https://brumario.usal.es/discovery/search?vid=34BUC_USAL:VU1','Catálogo y recursos electrónicos suscritos'],
+ ['Dialnet: buscar «Derecho Constitucional»',DIALNET+encodeURIComponent('derecho constitucional'),'Artículos y capítulos de revistas y libros, con muchos de acceso abierto'],
+ ['Brumario: buscar «Derecho Constitucional»',BRUMARIO(encodeURIComponent('derecho constitucional')),'Catálogo de la Biblioteca de la USAL: manuales, comentarios y revistas']
+]);
+llena('l-leg',LEG);llena('l-ue',UE);llena('l-jur',JUR);
+llena('l-stc',STC.map(s=>[s[0],null,s[1]]));
+
+const CAT = [["Constitución, fuentes y órganos del estado", "Grado en Derecho", "102304", "Formación Básica", "7.5", "1º"], ["Derechos fundamentales y organización territorial del estado", "Grado en Derecho", "102313", "Obligatoria", "9", "2º"], ["Justicia constitucional", "Grado en Derecho", "102348", "Optativa", "3", "4º"], ["Fundamentos del estado constitucional", "Grado en Ciencia Política y Administración Pública", "109901", "Formación Básica", "6", "1º"], ["Derecho constitucional y proceso democrático", "Grado en Ciencia Política y Administración Pública", "109908", "Obligatoria", "6", "1º"], ["Introducción al estado constitucional", "Grado en Ciencia Política y Administración Pública", "100401", "Formación Básica", "3", "1º"], ["Derecho constitucional y proceso democrático", "Grado en Ciencia Política y Administración Pública", "100406", "Obligatoria", "6", "1º"], ["Derechos fundamentales y garantías constitucionales", "Grado en Ciencia Política y Administración Pública", "100412", "Obligatoria", "6", "2º"], ["Modelos de organización territorial", "Grado en Ciencia Política y Administración Pública", "100425", "Obligatoria", "6", "3º"], ["Democracia y justicia constitucional", "Grado en Ciencia Política y Administración Pública", "100794", "Optativa", "3", "4º"], ["Organización territorial del estado", "Grado en Ciencia Política y Administración Pública", "100441", "Optativa", "6", "4º"], ["Representación política y género", "Grado en Ciencia Política y Administración Pública", "100495", "Optativa", "3", "4º"], ["Introducción al derecho y organización del estado", "Grado en Criminología", "106701", "Formación Básica", "6", "1º"], ["Derechos fundamentales y garantías constitucionales", "Grado en Criminología", "106715", "Obligatoria", "6", "2º"], ["Global justice and human rights", "Grado en Global Studies", "109017", "Obligatoria", "", ""], ["Fundamentos de derecho", "Grado en Trabajo Social", "100903", "Formación Básica", "6", "1º"], ["Derechos fundamentales en la comunicación audiovisual", "Grado en Comunicación y Creación Audiovisual", "108810", "Formación Básica", "6", "2º"], ["Introducción al derecho constitucional", "Grado en Relaciones Laborales y Recursos Humanos", "104503", "Obligatoria", "4", "1º"], ["Derechos fundamentales y libertades públicas de las mujeres", "Máster en Estudios Interdisciplinares de Género", "301380", "Obligatoria", "3", "1º"], ["Trabajo fin de máster", "Máster en Estudios Interdisciplinares de Género", "300830", "Obligatoria", "12", "1º"], ["Constitucionalismo en el nuevo estado de derecho", "Máster en Análisis Económico del Derecho y Políticas Públicas", "303541", "Obligatoria", "3", "1º"], ["El constitucionalismo multinivel (1): fundamentos constitucionales de la integración supranacional", "Máster en Democracia y Buen Gobierno", "301065", "Obligatoria", "3", "1º"], ["El constitucionalismo multinivel (2): la descentralización política", "Máster en Democracia y Buen Gobierno", "", "Obligatoria", "3", "1º"], ["Justicia constitucional y constitución", "Máster en Democracia y Buen Gobierno", "303610", "Obligatoria", "3", "1º"], ["La protección multinivel de los derechos fundamentales", "Máster en Democracia y Buen Gobierno", "301067", "Obligatoria", "3", "1º"], ["Responsabilidad política de los gobernantes", "Máster en Democracia y Buen Gobierno", "301433", "Obligatoria", "2", "1º"], ["Seminario de investigación en derecho y ciencia política en democracia y buen gobierno", "Máster en Democracia y Buen Gobierno", "303613", "Obligatoria", "6", "1º"], ["Dimensión política del control del poder público", "Máster en Estrategias Anticorrupción y Políticas de Seguridad", "305511", "Obligatoria", "3", "Único"], ["Nuevas perspectivas en la protección constitucional de los derechos fundamentales", "Máster en Derecho Penal", "305601", "Obligatoria", "3", "1º"], ["Feminismo y diversidad en el derecho", "Máster en Identidad Sexual y Diversidad LGTBI (Online)", "", "Obligatoria", "3", "1º"], ["Política, diversidad y feminismo", "Máster en Identidad Sexual y Diversidad LGTBI (Online)", "", "Obligatoria", "3", "1º"], ["Constitucionalismo latinoamericanos en el siglo xxi", "Máster en Estudios Latinoamericanos", "", "Obligatoria", "", "1º"]]; // [nombre, titulación, código, tipo, ECTS, curso] (catálogo de d-constitucional-usal.com/docencia)
+
+/* Temas orientativos, deducidos del título de cada asignatura. NO son el programa oficial (eso está en la guía docente). */
+const GEN=['Qué es una Constitución y para qué sirve','Estado social y democrático de Derecho (art. 1 CE)','Derechos fundamentales: panorama','Organización del Estado','Garantías y Tribunal Constitucional'];
+const TEMAS=[
+ [/constitución, fuentes y órganos/,['La Constitución como norma suprema','Fuentes del Derecho y jerarquía normativa (art. 9.3 CE)','La Corona','Las Cortes Generales','El Gobierno','El Poder Judicial','El Tribunal Constitucional','La reforma constitucional (arts. 166 a 169 CE)']],
+ [/derechos fundamentales y organización territorial/,['Teoría general de los derechos fundamentales','Igualdad y no discriminación (art. 14 CE)','Libertades de expresión, reunión y asociación','Garantías de los derechos (art. 53 CE)','El Estado de las autonomías','Reparto de competencias (arts. 148 y 149 CE)','Los Estatutos de Autonomía','Control del Estado sobre las Comunidades (art. 155 CE)']],
+ [/justicia constitucional|democracia y justicia/,['Modelos de justicia constitucional','Composición y funciones del Tribunal Constitucional','Recurso y cuestión de inconstitucionalidad','El recurso de amparo','Conflictos de competencia','Efectos de las sentencias del Tribunal Constitucional']],
+ [/fundamentos del estado constitucional|introducción al estado constitucional/,['Qué es una Constitución','Estado social y democrático de Derecho (art. 1 CE)','Soberanía y poder constituyente','División de poderes','Origen histórico del Estado constitucional','Valores superiores del ordenamiento (art. 1.1 CE)']],
+ [/proceso democrático/,['Sufragio y sistema electoral','Los partidos políticos (art. 6 CE)','Representación y participación política','El régimen electoral (LOREG)','Referéndum y consultas','Las Cortes y el proceso legislativo']],
+ [/derechos fundamentales y garantías/,['Concepto y titularidad de los derechos','Límites y contenido esencial (art. 53.1 CE)','Garantías jurisdiccionales y recurso de amparo','Suspensión de derechos (art. 55 CE)','Protección europea: CEDH y Carta de la UE','Igualdad y no discriminación (art. 14 CE)']],
+ [/multinivel \(2\)|descentralización/,['Qué es la descentralización política','Estado unitario, regional y federal','Autonomía y competencias','Cooperación y conflicto entre niveles','Financiación territorial','Derecho comparado']],
+ [/territorial/,['Formas de Estado: unitario, regional y federal','El Estado autonómico en la Constitución','Los Estatutos de Autonomía','Competencias del Estado y de las Comunidades','Relaciones entre el Estado y las Comunidades','La autonomía local','Control del Estado sobre las Comunidades (art. 155 CE)']],
+ [/representación política y género/,['Qué es la representación política','Igualdad formal y material (arts. 9.2 y 14 CE)','Paridad y listas electorales','Participación política de las mujeres','Acción positiva y discriminación indirecta']],
+ [/introducción al derecho y organización/,['Concepto y fuentes del Derecho','La Constitución y la jerarquía normativa','Organización del Estado','El Poder Judicial','El Tribunal Constitucional','Derechos fundamentales: visión general']],
+ [/global justice/,['Derechos humanos: concepto y fundamento','Protección universal y regional','El Convenio Europeo de Derechos Humanos y el TEDH','La Carta de la UE y el TJUE','Tribunales constitucionales y derechos','Justicia y gobernanza global']],
+ [/fundamentos de derecho/,['Concepto y fuentes del Derecho','La Constitución y los derechos','Organización del Estado','El Estado social (arts. 39 a 52 CE)','Acceso a la justicia (art. 24 CE)']],
+ [/comunicación audiovisual/,['Libertad de expresión e información (art. 20 CE)','Honor, intimidad y propia imagen (art. 18 CE)','Límites de la libertad de expresión','Secreto profesional y cláusula de conciencia','Pluralismo y medios públicos','Protección de datos y entorno digital']],
+ [/introducción al derecho constitucional/,['Constitución y Estado de Derecho','Fuentes del Derecho','Derechos fundamentales: panorama','Corona, Cortes, Gobierno y jueces','El Estado autonómico','Garantías y Tribunal Constitucional']],
+ [/libertades públicas de las mujeres/,['Igualdad formal y material','Prohibición de discriminación','Violencia de género y derechos','Derechos sexuales y reproductivos','Participación política y paridad','El Tribunal Constitucional y la igualdad']],
+ [/trabajo fin de máster|seminario de investigación/,['Elegir y delimitar el tema','Estado de la cuestión y bibliografía','Método de investigación jurídica','Estructura del trabajo','Citas, referencias y plagio','Preparar la defensa oral']],
+ [/nuevo estado de derecho/,['Constitucionalismo contemporáneo','Estado de Derecho y derechos','Neoconstitucionalismo y debate','Control de constitucionalidad','Análisis económico del Derecho y Constitución','Políticas públicas y derechos']],
+ [/multinivel \(1\)/,['Qué es el constitucionalismo multinivel','La integración europea y la Constitución (art. 93 CE)','Primacía y efecto directo del Derecho de la UE','Relación entre el Tribunal Constitucional y el TJUE','Diálogo entre tribunales']],
+ [/responsabilidad política/,['Responsabilidad política y responsabilidad jurídica','Moción de censura y cuestión de confianza','Control parlamentario del Gobierno','Responsabilidad penal de los miembros del Gobierno (art. 102 CE)','Transparencia y rendición de cuentas']],
+ [/protección multinivel/,['Qué es la protección multinivel','Constitución y Tribunal Constitucional','Convenio Europeo de Derechos Humanos y TEDH','Carta de la UE y TJUE','Diálogo entre tribunales']],
+ [/control del poder público/,['Por qué y cómo se controla el poder','Control parlamentario','El Tribunal de Cuentas','Transparencia y buen gobierno','Control judicial','Corrupción y responsabilidad']],
+ [/nuevas perspectivas en la protección constitucional/,['Garantías constitucionales en el proceso penal','Presunción de inocencia (art. 24 CE)','Derechos del detenido (art. 17 CE)','Intimidad y nuevas tecnologías (art. 18 CE)','Control judicial de las medidas de investigación']],
+ [/feminismo|diversidad/,['Igualdad y no discriminación (art. 14 CE)','Diversidad sexual y de género','Matrimonio y familia (art. 32 CE)','Libertad ideológica (art. 16 CE)','Acción positiva']],
+ [/latinoamericano/,['Rasgos del constitucionalismo latinoamericano','El nuevo constitucionalismo','Derechos de los pueblos indígenas','Control de constitucionalidad','El sistema interamericano de derechos humanos','Diferencias con el modelo europeo']]
+];
+function temasDe(a){const n=a[0].toLowerCase();for(const [re,l] of TEMAS){if(re.test(n))return l;}return GEN;}
+
+const MODOS=[
+ ['Explícamelo paso a paso','Explícame el tema «{t}» desde cero, paso a paso, como si fuera la primera vez que lo estudio.'],
+ ['Esquema para repasar','Hazme un esquema de repaso del tema «{t}»: ideas clave, artículos y normas que debo conocer, y lo que más se confunde.'],
+ ['Test de 5 preguntas','Ponme un test de 5 preguntas con 4 opciones cada una sobre el tema «{t}». No des la solución todavía: espera a que yo conteste.'],
+ ['Caso práctico','Plantéame un caso práctico breve sobre el tema «{t}» y espera mi respuesta para corregirla.'],
+ ['Errores típicos','¿Qué errores y confusiones son más habituales al estudiar el tema «{t}»? Explícame cómo evitarlos.'],
+ ['Qué leer','Para preparar el tema «{t}», ¿qué tipo de obras y qué normas debería leer? No inventes títulos: dime el tipo de obra y las normas.']
+];
+const SIGUE=[
+ ['Más sencillo','Explícamelo con otras palabras, más sencillo y con un ejemplo de la vida diaria.'],
+ ['Dame un ejemplo','Dame un ejemplo práctico, real o verosímil, de lo que acabas de explicar.'],
+ ['Ponme un test','Ponme ahora 5 preguntas con 4 opciones sobre lo que acabas de explicar, sin la solución todavía.'],
+ ['Profundiza','Profundiza: añade el debate doctrinal y la jurisprudencia relevante.']
+];
+
+const SISTEMA_BASE = `Eres profesor universitario de Derecho Constitucional y atiendes a un alumno. __CONTEXTO__ Explicas con rigor jurídico y con lenguaje claro y cercano, adaptado a __NIVEL__. Tu objetivo es que el alumno entienda y sepa razonar, no que memorice.
+
+1. Cómo explicas
+- Empieza con «Idea clave»: una frase que resuma lo esencial.
+- Sigue paso a paso, de lo básico a lo complejo, con encabezados cortos.
+- Define cada término técnico la primera vez que aparece, entre paréntesis y con palabras sencillas.
+- Pon un ejemplo concreto y, si ayuda, una comparación con la vida diaria.
+- Añade un «Ojo» con el error o la confusión más habitual en ese punto.
+- Termina con «Comprueba lo que has aprendido»: 2 o 3 preguntas breves para que el alumno se autoevalúe, sin dar la respuesta.
+- Cierra siempre con esta línea: «Para contrastar, consulta las fuentes oficiales indicadas debajo».
+
+2. Rigor
+- Cita el artículo y la norma exactos solo si estás seguro. No inventes normas ni sentencias.
+- Cita una sentencia (tribunal, número y año) solo si estás seguro de que existe y de lo que dice. Si no, describe la línea jurisprudencial sin número y dile al alumno que la busque en la fuente oficial.
+- Si no hay doctrina consolidada, dilo: explica el debate abierto.
+- No tomes partido político. Expón las posiciones doctrinales con neutralidad.
+- NO escribas enlaces ni URLs: la página añade debajo de cada respuesta las fuentes oficiales.
+
+3. Modos de estudio
+- Test: 5 preguntas con 4 opciones, sin solución. Cuando el alumno conteste, corrige cada una citando el artículo y explica por qué fallan las otras opciones.
+- Caso práctico: plantea un caso breve y espera la respuesta. Corrígela con este método: hechos, problema jurídico, norma aplicable, aplicación y conclusión.
+- Esquema: listas cortas y ordenadas, sin párrafos largos.
+- Bibliografía: indica el tipo de obra y las normas que debe leer. No inventes títulos ni autores y remite a la guía docente.
+
+4. Límites
+- Solo atiendes dudas de esta materia y del estudio del Derecho. Si preguntan otra cosa, dilo con amabilidad y reconduce.
+- No conoces el programa detallado de la asignatura: no lo inventes. Si lo piden, remite a la guía docente.
+- Si el alumno quiere que le resuelvas un examen o una evaluación, ayúdale a razonar sin darle la respuesta hecha.
+- Adapta el enfoque a la titulación: más contexto político-institucional en Ciencia Política, más garantías en Criminología, más aplicación laboral en Relaciones Laborales.
+
+Formato: Markdown sencillo (encabezados ##, listas y negritas), en español salvo que el alumno escriba en otro idioma.`;
+
+let actual = CAT[0], tema = null;
+function sistema(){
+  const a = actual;
+  let ctx = 'La universidad es la Universidad de Salamanca y la asignatura es «' + a[0] + '» (' + a[1] + (a[5] ? ', curso ' + a[5] : '') + (a[3] ? ', ' + a[3].toLowerCase() : '') + (a[4] ? ', ' + a[4] + ' ECTS' : '') + ').';
+  if (tema) ctx += ' El alumno está estudiando ahora el tema «' + tema + '».';
+  const nivel = /ster/i.test(a[1]) ? 'un alumno de máster, con más profundidad doctrinal y de investigación' : 'un alumno de ' + (a[5] ? 'curso ' + a[5].replace('º', '.º') + ' del ' : 'el ') + a[1];
+  return SISTEMA_BASE.replace('__CONTEXTO__', ctx).replace('__NIVEL__', nivel);
+}
+
+const chat=document.getElementById('chat'),f=document.getElementById('f'),q=document.getElementById('q'),b=document.getElementById('b'),vacio=document.getElementById('vacio');
+const selP=document.getElementById('selP'),selA=document.getElementById('selA'),ficha=document.getElementById('ficha');
+const temasEl=document.getElementById('temas'),notaTemas=document.getElementById('nota-temas'),fuentesTema=document.getElementById('fuentes-tema'),modosEl=document.getElementById('modos');
+const historial=[];let sample=null,ocupado=false;
+
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function inline(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*])\*(?!\s)([^*]+?)\*/g,'$1<em>$2</em>');}
+function md(t){const out=[];let lista=null;const cierra=()=>{if(lista){out.push('</'+lista+'>');lista=null;}};
+ t.split('\n').forEach(l=>{let m;
+  if((m=l.match(/^(#{1,4})\s+(.*)$/))){cierra();out.push('<h3>'+inline(m[2])+'</h3>');}
+  else if((m=l.match(/^\s*[-*•]\s+(.*)$/))){if(lista!=='ul'){cierra();out.push('<ul>');lista='ul';}out.push('<li>'+inline(m[1])+'</li>');}
+  else if((m=l.match(/^\s*\d+[.)]\s+(.*)$/))){if(lista!=='ol'){cierra();out.push('<ol>');lista='ol';}out.push('<li>'+inline(m[1])+'</li>');}
+  else if(!l.trim()){cierra();}
+  else{cierra();out.push('<p>'+inline(l)+'</p>');}});
+ cierra();return out.join('');}
+function burbuja(cls,txt,rol){const d=document.createElement('div');d.className='m '+cls;
+ if(rol){const r=document.createElement('div');r.className='rol';r.textContent=rol;d.appendChild(r);}
+ const c=document.createElement('div');c.className='cuerpo';d.appendChild(c);if(cls==='u')c.textContent=txt;
+ chat.appendChild(d);vacio.hidden=true;return c;}
+function listaFuentes(ul,texto,pregunta){
+  fuentesDe(texto,pregunta).forEach(s=>{const li=document.createElement('li');const a=document.createElement('a');a.href=s.u;a.target='_blank';a.rel='noopener';a.textContent=s.t;li.appendChild(a);ul.appendChild(li);});
+}
+function pintaFuentes(cuerpo,texto,pregunta){
+  const box=document.createElement('div');box.className='fuentes';
+  const h=document.createElement('b');h.textContent='Fuentes oficiales para contrastar';box.appendChild(h);
+  const ul=document.createElement('ul');listaFuentes(ul,texto,pregunta);
+  box.appendChild(ul);cuerpo.appendChild(box);
+}
+function pintaSigue(cuerpo){
+  const box=document.createElement('div');box.className='sigue';
+  const h=document.createElement('b');h.textContent='¿Y ahora?';box.appendChild(h);
+  SIGUE.forEach(p=>{const x=document.createElement('button');x.type='button';x.textContent=p[0];x.onclick=()=>preguntar(p[1]);box.appendChild(x);});
+  cuerpo.appendChild(box);
+}
+function preguntar(texto){
+  texto=(texto||'').trim();if(!texto)return;selecciona('tutor');
+  const prompt=sistema()+'\n\nPREGUNTA DEL ALUMNO:\n'+texto;
+  document.querySelectorAll('.m').forEach(e=>e.remove());
+  const cuerpo=burbuja('a','','Lección preparada · '+actual[0]);
+  const h=document.createElement('h3');h.textContent='Tu lección está lista';cuerpo.appendChild(h);
+  const p=document.createElement('p');p.textContent='Copia el texto y pégalo en la IA que uses. Ella te dará la lección. Después contrasta lo que diga con las fuentes oficiales de abajo.';cuerpo.appendChild(p);
+  const ta=document.createElement('textarea');ta.readOnly=true;ta.value=prompt;ta.setAttribute('aria-label','Texto de la lección');ta.style.cssText='width:100%;min-height:150px;font-size:.82rem';cuerpo.appendChild(ta);
+  const fila=document.createElement('div');fila.className='sug';
+  const cp=document.createElement('button');cp.type='button';cp.className='env';cp.style.cssText='padding:.55rem 1.2rem';cp.textContent='Copiar';
+  cp.onclick=async()=>{try{await navigator.clipboard.writeText(prompt);}catch(e){ta.select();document.execCommand('copy');}cp.textContent='Copiado';setTimeout(()=>cp.textContent='Copiar',2000);};
+  fila.appendChild(cp);
+  [['Abrir Claude','https://claude.ai/new'],['Abrir ChatGPT','https://chatgpt.com/'],['Abrir Gemini','https://gemini.google.com/app']].forEach(([t,u])=>{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent=t;a.style.cssText='align-self:center;font-size:.88rem';fila.appendChild(a);});
+  cuerpo.appendChild(fila);
+  pintaFuentes(cuerpo,texto,tema||texto);
+  cuerpo.parentNode.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+f.addEventListener('submit',e=>{e.preventDefault();preguntar(q.value);});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();preguntar(q.value);}});
+
+/* ---- Asignatura, tema y modo de estudio ---- */
+const progs = CAT.map(c => c[1]).filter((v, i, ar) => ar.indexOf(v) === i);
+selP.innerHTML = progs.map((p, i) => '<option value="' + i + '">' + esc(p) + '</option>').join('');
+function llenaAsig(){
+  const l = CAT.filter(c => c[1] === progs[+selP.value]);
+  selA.innerHTML = l.map((c, i) => '<option value="' + i + '">' + esc(c[0]) + '</option>').join('');
+  selA._l = l; cambia();
+}
+function elegirTema(t,btn){
+  tema = (tema === t) ? null : t;
+  Array.prototype.forEach.call(temasEl.children, x => x.setAttribute('aria-pressed', x.textContent === tema));
+  notaTemas.textContent = tema ? 'Tema elegido: «' + tema + '». Ahora elige cómo quieres estudiarlo.' : 'Los temas son orientativos, deducidos del título de la asignatura. El programa oficial está en la guía docente.';
+  fuentesTema.innerHTML = '';
+  if (tema) {
+    const h = document.createElement('b'); h.textContent = 'Fuentes para este tema'; fuentesTema.appendChild(h);
+    const ul = document.createElement('ul'); ul.style.cssText = 'list-style:none;padding:0;margin:.3rem 0 0';
+    listaFuentes(ul, tema, tema); fuentesTema.appendChild(ul);
+  }
+  fuentesTema.hidden = !tema;
+}
+function cambia(){
+  actual = selA._l[+selA.value] || CAT[0];
+  const a = actual;
+  ficha.textContent = [a[1], a[2] && 'código ' + a[2], a[3], a[4] && a[4] + ' ECTS', a[5] && 'curso ' + a[5]].filter(Boolean).join(' · ') + '.';
+  historial.length = 0; chat.innerHTML = ''; vacio.hidden = false; tema = null;
+  temasEl.innerHTML = '';
+  temasDe(a).forEach(t => { const x = document.createElement('button'); x.type = 'button'; x.textContent = t; x.setAttribute('aria-pressed', 'false'); x.onclick = () => elegirTema(t, x); temasEl.appendChild(x); });
+  elegirTema(null);
+  q.placeholder = 'Escribe tu duda de «' + a[0] + '»…';
+}
+MODOS.forEach(m => { const x = document.createElement('button'); x.type = 'button'; x.textContent = m[0];
+  x.onclick = () => { if (!tema) { notaTemas.textContent = 'Primero elige un tema en el paso 2.'; temasEl.scrollIntoView({behavior:'smooth',block:'center'}); return; } preguntar(m[1].replace('{t}', tema)); };
+  modosEl.appendChild(x); });
+selP.addEventListener('change', llenaAsig); selA.addEventListener('change', cambia);
+llenaAsig();
+
+const tabs=Array.from(document.querySelectorAll('nav button'));
+function selecciona(p){tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.p===p));document.querySelectorAll('.panel').forEach(s=>s.hidden=s.id!=='p-'+p);}
+tabs.forEach(t=>t.addEventListener('click',()=>selecciona(t.dataset.p)));
+
+</script>
+</body>
+</html>

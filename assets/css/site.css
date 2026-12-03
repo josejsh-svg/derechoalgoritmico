@@ -521,3 +521,10 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
 .docencia li{padding:0 .9rem}
 .docencia li a{display:inline-flex;align-items:center;min-height:44px}
 .mini,.menu a{min-height:44px}
+/* Proyecto de innovación docente (autor) */
+.proyecto-doc{display:flex;align-items:center;justify-content:space-between;gap:1rem;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:1rem 1.2rem;color:var(--ink);text-decoration:none;margin:0 0 1.4rem;transition:border-color .18s var(--ease),background .18s var(--ease)}
+.proyecto-doc:hover{border-color:var(--accent);background:var(--accent-soft)}
+.proyecto-doc strong{display:block;font:500 1.08rem/1.25 var(--serif);letter-spacing:-.01em}
+.proyecto-doc small{display:block;margin-top:.35rem;font:400 .88rem/1.5 var(--sans);color:var(--muted)}
+.pd-ir{flex:none;font:600 .85rem var(--sans);color:var(--accent-text);white-space:nowrap}
+@media(max-width:560px){.proyecto-doc{flex-direction:column;align-items:flex-start}}
