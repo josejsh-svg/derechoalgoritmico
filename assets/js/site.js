@@ -104,7 +104,7 @@
     if (arc) { var l = vis.filter(function (p) { return !t || (p.titulo + ' ' + p.resumen).toLowerCase().indexOf(t) > -1; }); arc.innerHTML = l.length ? l.map(tarjeta).join('') : vac; }
     var fr = $('#franja-novedad');
     if (fr && vis.length) { var u = vis[0], fu = new Date(u.publicado_en);
-      fr.innerHTML = '<div class="wrap"><span class="etq-fr">Última novedad</span><span class="fec-fr">' + fu.getDate() + ' ' + MESES[fu.getMonth()].toLowerCase() + ' ' + fu.getFullYear() + '</span><a href="articulo.html?slug=' + u.slug + (location.search.indexOf('preview') > -1 ? '&preview' : '') + '">' + (u.novedad || u.titulo) + '</a></div>'; fr.hidden = false; }
+      fr.innerHTML = '<div class="wrap"><span class="etq-fr">Última novedad</span><span class="fec-fr">' + fu.getDate() + ' ' + MESES[fu.getMonth()].toLowerCase() + ' ' + fu.getFullYear() + '</span><a href="articulo.html?slug=' + s_(u.slug) + (location.search.indexOf('preview') > -1 ? '&preview' : '') + '">' + e(u.novedad || u.titulo) + '</a></div>'; fr.hidden = false; }
     if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="articulo.html?slug=' + s_(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + e(p.titulo) + '</h3><p>' + e(p.resumen) + '</p><a class="btn" href="articulo.html?slug=' + s_(p.slug) + '">Leer</a>'; var c = $('#bloque-cuenta'); if (c) c.hidden = true; }
   }
   Promise.all([
