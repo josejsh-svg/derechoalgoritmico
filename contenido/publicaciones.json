@@ -1,294 +1,307 @@
 [
- {
-  "tipo": "articulo",
-  "anio": 2026,
-  "titulo": "Constitución y biointeligencia artificial: el NeoHuman-AI y la promesa (o el riesgo) de una Constitución posthumana",
-  "medio": "Estudios de Deusto, vol. 74, n.º 1, pp. 373-402",
-  "enlace": "doi:10.18543/ed.3584",
-  "nota": "Scopus, FECYT",
-  "estado": "publicado",
-  "destacada": true
- },
- {
-  "tipo": "articulo",
-  "anio": 2025,
-  "titulo": "Nueva genética y gen-IA, ¿el status processualis civis IA?",
-  "medio": "Ius et Scientia, vol. 11, n.º 1, pp. 250-277",
-  "enlace": "doi:10.12795/iestscientia.2025.i01.12",
-  "nota": "FECYT",
-  "estado": "publicado"
- },
- {
-  "tipo": "articulo",
-  "anio": 2024,
-  "titulo": "Posthumanismo, tecnología y evolución generacional de los derechos humanos: hacia la protección contra la discriminación algorítmica y el uso transparente y responsable de la IA",
-  "medio": "Revista General de Derecho Constitucional, n.º 40",
-  "enlace": "dialnet:9492470",
-  "nota": "Scopus, ESCI",
-  "estado": "publicado"
- },
- {
-  "tipo": "articulo",
-  "anio": 2025,
-  "titulo": "Preferencia por centro educativo aconfesional como cauce del interés superior del menor ante convicciones religiosas divergentes",
-  "medio": "Anuario de la Facultad de Derecho, Univ. de Extremadura, n.º 40, pp. 471-483",
-  "enlace": "doi:10.17398/2695-7728.40.471",
-  "nota": "Scopus",
-  "estado": "publicado"
- },
- {
-  "tipo": "articulo",
-  "anio": 2025,
-  "titulo": "Igualdad de trato en el entorno laboral y neutralidad del servicio público: ¿laicidad positiva como garantía institucional?",
-  "medio": "Anuario da Facultade de Dereito da Univ. da Coruña, n.º 29, pp. 1-21",
-  "enlace": "doi:10.17979/afdudc.2025.29.11502",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "articulo",
-  "anio": 2025,
-  "titulo": "Aspectos constitucionales de la protección del genoma humano ante la Inteligencia Artificial",
-  "medio": "RDUNED, n.º 36, pp. 403-440",
-  "enlace": "doi:10.5944/rduned.36.2025.47732",
-  "nota": "",
-  "estado": "publicado",
-  "destacada": true
- },
- {
-  "tipo": "articulo",
-  "anio": 2024,
-  "titulo": "La necesaria evolución de los derechos humanos: de su metamorfosis clásica hacia la presente encrucijada digital",
-  "medio": "RDUNED, n.º 33, pp. 617-637",
-  "enlace": "doi:10.5944/rduned.33.2024.41940",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "articulo",
-  "anio": 2026,
-  "titulo": "El acceso a la información pública: el reconocimiento de la transparencia algorítmica administrativa en la STS 1119/2025",
-  "medio": "Actualidad Administrativa, n.º 3",
-  "enlace": "dialnet:10648070",
-  "nota": "",
-  "estado": "publicado",
-  "destacada": true
- },
- {
-  "tipo": "obra_coordinada",
-  "anio": 2025,
-  "titulo": "Cuestiones constitucionales de una década (2014-2024) (coord. con E. Ferrero García)",
-  "medio": "Dykinson",
-  "enlace": "doi:10.14679/3942",
-  "nota": "Acceso abierto",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2026,
-  "titulo": "¿Algocracia o democracia? La IA frente al desafío de la transparencia y la integridad electoral",
-  "medio": "FODERTICS 14.0, Comares, pp. 3-15",
-  "enlace": "dialnet:10932383",
-  "nota": "",
-  "estado": "publicado",
-  "destacada": true
- },
- {
-  "tipo": "capitulo",
-  "anio": 2025,
-  "titulo": "E-salud e IA generativa: la inexcusable protección de la genómica humana",
-  "medio": "FODERTICS 13.0, Comares, pp. 77-90",
-  "enlace": "dialnet:10396870",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2025,
-  "titulo": "Cuatro argumentos a favor de la constitucionalización del algoritmo (y un ajado contraargumento sobre el papel de la IA en la deshumanización del Derecho)",
-  "medio": "Cuestiones constitucionales de una década, Dykinson, pp. 189-212",
-  "enlace": "dialnet:10067290",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2024,
-  "titulo": "Algoritmización, eficiencia y transparencia administrativas: la (in)suficiencia de garantías en la implementación de la IA generativa en el sector público español (con H. Sánchez García)",
-  "medio": "FODERTICS 12.0, Comares, pp. 75-87",
-  "enlace": "dialnet:9518797",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2023,
-  "titulo": "Aplicación de la IA en la gestión y optimización de los recursos del medio rural: el caso de GPT-3 y ChatGPT (con J. F. Martín Martín)",
-  "medio": "Rural Renaissance, Aranzadi, pp. 431-444",
-  "enlace": "dialnet:9181086",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2023,
-  "titulo": "¿Un metaverso público?",
-  "medio": "FODERTICS 11.0, Comares, pp. 317-331",
-  "enlace": "dialnet:8902757",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2022,
-  "titulo": "Análisis del nuevo marco regulatorio europeo de criptoactivos",
-  "medio": "FODERTICS 10.0, Comares, pp. 751-764",
-  "enlace": "dialnet:8675790",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2019,
-  "titulo": "Blockchain y Hashgraph: nuevos horizontes en el sistema probatorio español",
-  "medio": "FODERTICS 7.0, Comares, pp. 279-287",
-  "enlace": "dialnet:6814631",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2016,
-  "titulo": "Propuesta de reforma constitucional: en busca de la igualdad en el orden sucesorio a la Corona",
-  "medio": "Comares, pp. 251-256",
-  "enlace": "dialnet:5744248",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2026,
-  "titulo": "Tutoría inteligente en la educación universitaria: agente IA profesor universitario como caso práctico",
-  "medio": "Colex, pp. 205-214",
-  "enlace": "doi:10.69592/979-13-7011-937-9-cap-22",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2025,
-  "titulo": "El anteproyecto de ley del estatuto marco del personal estatutario de los servicios de salud, paracetamol y mucha agua",
-  "medio": "Rural Renaissance, Colex, pp. 261-278",
-  "enlace": "doi:10.69592/979-13-7011-464-0-cap-10",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2024,
-  "titulo": "Atención médica rural inteligente, ¿una solución a la precariedad de las batas blancas?",
-  "medio": "Rural Renaissance, Colex, pp. 269-287",
-  "enlace": "doi:10.69592/978-84-1194-740-4-cap12",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2023,
-  "titulo": "Una respuesta necesaria en materia de gestión de ciberseguridad en el sector público en el caso de España",
-  "medio": "La Ley Uruguay, pp. 315-336",
-  "enlace": "",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "capitulo",
-  "anio": 2019,
-  "titulo": "¿Qué pruebas se pueden obtener sin autorización judicial en España?",
-  "medio": "El Dial.com, pp. 475-510",
-  "enlace": "",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "comentario",
-  "anio": 2025,
-  "titulo": "Decreto 10/2024 (canal interno de comunicaciones, Decreto-Ley 3/2023)",
-  "medio": "Ars Iuris Salmanticensis, vol. 13, n.º 1, pp. 250-252",
-  "enlace": "dialnet:10407840",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "comentario",
-  "anio": 2025,
-  "titulo": "Dictamen 543/2024 del Consejo Consultivo de CyL: Anteproyecto de ley de atención integral a víctimas de violencia de género",
-  "medio": "Ars Iuris Salmanticensis, vol. 13, n.º 1, pp. 283-285",
-  "enlace": "dialnet:10407854",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "comentario",
-  "anio": 2025,
-  "titulo": "STC 92/2024 (recurso 3630/2023 contra la LO 1/2023)",
-  "medio": "Ars Iuris Salmanticensis, vol. 13, n.º 1, pp. 373-380",
-  "enlace": "dialnet:10407839",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "comentario",
-  "anio": 2024,
-  "titulo": "STC 94/2023 (bioética y objeción de conciencia del personal sanitario) (con C. N. Almeida Ayerve)",
-  "medio": "Ars Iuris Salmanticensis, vol. 12, n.º 1, pp. 336-343",
-  "enlace": "dialnet:9622972",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "comentario",
-  "anio": 2024,
-  "titulo": "Decreto 7/2024: la segunda opinión médica, un derecho apenas conocido",
-  "medio": "Ars Iuris Salmanticensis, vol. 12, n.º 2, pp. 115-118",
-  "enlace": "dialnet:9974229",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "comentario",
-  "anio": 2023,
-  "titulo": "STC 19/2023 (eutanasia y acto médico) (con C. N. Almeida Ayerve)",
-  "medio": "Ars Iuris Salmanticensis, vol. 11, n.º 2, pp. 243-252",
-  "enlace": "dialnet:9253556",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "otro",
-  "anio": 2017,
-  "titulo": "La inviolabilidad domiciliaria como límite constitucional a la actuación de las Fuerzas y Cuerpos de Seguridad del Estado (STS 329/2016)",
-  "medio": "Iudicium, n.º 2, pp. 181-186",
-  "enlace": "dialnet:6893736",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "otro",
-  "anio": 2016,
-  "titulo": "¿WhatsApp, prueba válida en juicio?",
-  "medio": "PorDerecho.com, ICA Salamanca, n.º 12, pp. 42-47",
-  "enlace": "",
-  "nota": "",
-  "estado": "publicado"
- },
- {
-  "tipo": "otro",
-  "anio": 2013,
-  "titulo": "Eutanasia: ¿opción individual o problema social?",
-  "medio": "Cuadernos de I.N.I.C.E., pp. 101-106",
-  "enlace": "",
-  "nota": "",
-  "estado": "publicado"
- }
+  {
+    "tipo": "articulo",
+    "anio": 2026,
+    "titulo": "Constitución y biointeligencia artificial: el NeoHuman-AI y la promesa (o el riesgo) de una Constitución posthumana",
+    "medio": "Estudios de Deusto, vol. 74, n.º 1, pp. 373-402",
+    "enlace": "doi:10.18543/ed.3584",
+    "nota": "Scopus, FECYT",
+    "estado": "publicado",
+    "destacada": true,
+    "pdf": "contenido/pdf/estudios-deusto-74-1-2026-constitucion-biointeligencia-artificial.pdf"
+  },
+  {
+    "tipo": "articulo",
+    "anio": 2025,
+    "titulo": "Nueva genética y gen-IA, ¿el status processualis civis IA?",
+    "medio": "Ius et Scientia, vol. 11, n.º 1, pp. 250-277",
+    "enlace": "doi:10.12795/iestscientia.2025.i01.12",
+    "nota": "FECYT",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/ius-et-scientia-11-1-2025-nueva-genetica-gen-ia.pdf"
+  },
+  {
+    "tipo": "articulo",
+    "anio": 2024,
+    "titulo": "Posthumanismo, tecnología y evolución generacional de los derechos humanos: hacia la protección contra la discriminación algorítmica y el uso transparente y responsable de la IA",
+    "medio": "Revista General de Derecho Constitucional, n.º 40",
+    "enlace": "dialnet:9492470",
+    "nota": "Scopus, ESCI",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "articulo",
+    "anio": 2025,
+    "titulo": "Preferencia por centro educativo aconfesional como cauce del interés superior del menor ante convicciones religiosas divergentes",
+    "medio": "Anuario de la Facultad de Derecho, Univ. de Extremadura, n.º 40, pp. 471-483",
+    "enlace": "doi:10.17398/2695-7728.40.471",
+    "nota": "Scopus",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "articulo",
+    "anio": 2025,
+    "titulo": "Igualdad de trato en el entorno laboral y neutralidad del servicio público: ¿laicidad positiva como garantía institucional?",
+    "medio": "Anuario da Facultade de Dereito da Univ. da Coruña, n.º 29, pp. 1-21",
+    "enlace": "doi:10.17979/afdudc.2025.29.11502",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/anuario-coruna-29-2025-igualdad-trato-laicidad-positiva.pdf"
+  },
+  {
+    "tipo": "articulo",
+    "anio": 2025,
+    "titulo": "Aspectos constitucionales de la protección del genoma humano ante la Inteligencia Artificial",
+    "medio": "RDUNED, n.º 36, pp. 403-440",
+    "enlace": "doi:10.5944/rduned.36.2025.47732",
+    "nota": "",
+    "estado": "publicado",
+    "destacada": true,
+    "pdf": "contenido/pdf/rduned-36-2025-proteccion-genoma-humano-ia.pdf"
+  },
+  {
+    "tipo": "articulo",
+    "anio": 2024,
+    "titulo": "La necesaria evolución de los derechos humanos: de su metamorfosis clásica hacia la presente encrucijada digital",
+    "medio": "RDUNED, n.º 33, pp. 617-637",
+    "enlace": "doi:10.5944/rduned.33.2024.41940",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/rduned-33-2024-derechos-humanos-discriminacion-algoritmica.pdf"
+  },
+  {
+    "tipo": "articulo",
+    "anio": 2026,
+    "titulo": "El acceso a la información pública: el reconocimiento de la transparencia algorítmica administrativa en la STS 1119/2025",
+    "medio": "Actualidad Administrativa, n.º 3",
+    "enlace": "dialnet:10648070",
+    "nota": "",
+    "estado": "publicado",
+    "destacada": true
+  },
+  {
+    "tipo": "obra_coordinada",
+    "anio": 2025,
+    "titulo": "Cuestiones constitucionales de una década (2014-2024) (coord. con E. Ferrero García)",
+    "medio": "Dykinson",
+    "enlace": "doi:10.14679/3942",
+    "nota": "Acceso abierto",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2026,
+    "titulo": "¿Algocracia o democracia? La IA frente al desafío de la transparencia y la integridad electoral",
+    "medio": "FODERTICS 14.0, Comares, pp. 3-15",
+    "enlace": "dialnet:10932383",
+    "nota": "",
+    "estado": "publicado",
+    "destacada": true
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2025,
+    "titulo": "E-salud e IA generativa: la inexcusable protección de la genómica humana",
+    "medio": "FODERTICS 13.0, Comares, pp. 77-90",
+    "enlace": "dialnet:10396870",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2025,
+    "titulo": "Cuatro argumentos a favor de la constitucionalización del algoritmo (y un ajado contraargumento sobre el papel de la IA en la deshumanización del Derecho)",
+    "medio": "Cuestiones constitucionales de una década, Dykinson, pp. 189-212",
+    "enlace": "dialnet:10067290",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2024,
+    "titulo": "Algoritmización, eficiencia y transparencia administrativas: la (in)suficiencia de garantías en la implementación de la IA generativa en el sector público español (con H. Sánchez García)",
+    "medio": "FODERTICS 12.0, Comares, pp. 75-87",
+    "enlace": "dialnet:9518797",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2023,
+    "titulo": "Aplicación de la IA en la gestión y optimización de los recursos del medio rural: el caso de GPT-3 y ChatGPT (con J. F. Martín Martín)",
+    "medio": "Rural Renaissance, Aranzadi, pp. 431-444",
+    "enlace": "dialnet:9181086",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2023,
+    "titulo": "¿Un metaverso público?",
+    "medio": "FODERTICS 11.0, Comares, pp. 317-331",
+    "enlace": "dialnet:8902757",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2022,
+    "titulo": "Análisis del nuevo marco regulatorio europeo de criptoactivos",
+    "medio": "FODERTICS 10.0, Comares, pp. 751-764",
+    "enlace": "dialnet:8675790",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2019,
+    "titulo": "Blockchain y Hashgraph: nuevos horizontes en el sistema probatorio español",
+    "medio": "FODERTICS 7.0, Comares, pp. 279-287",
+    "enlace": "dialnet:6814631",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2016,
+    "titulo": "Propuesta de reforma constitucional: en busca de la igualdad en el orden sucesorio a la Corona",
+    "medio": "Comares, pp. 251-256",
+    "enlace": "dialnet:5744248",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2026,
+    "titulo": "Tutoría inteligente en la educación universitaria: agente IA profesor universitario como caso práctico",
+    "medio": "Colex, pp. 205-214",
+    "enlace": "doi:10.69592/979-13-7011-937-9-cap-22",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2025,
+    "titulo": "El anteproyecto de ley del estatuto marco del personal estatutario de los servicios de salud, paracetamol y mucha agua",
+    "medio": "Rural Renaissance, Colex, pp. 261-278",
+    "enlace": "doi:10.69592/979-13-7011-464-0-cap-10",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/colex-rural-renaissance-2025-cap-10-estatuto-marco.pdf"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2024,
+    "titulo": "Atención médica rural inteligente, ¿una solución a la precariedad de las batas blancas?",
+    "medio": "Rural Renaissance, Colex, pp. 269-287",
+    "enlace": "doi:10.69592/978-84-1194-740-4-cap12",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/colex-rural-renaissance-2025-cap-12-atencion-medica-rural.pdf"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2023,
+    "titulo": "Una respuesta necesaria en materia de gestión de ciberseguridad en el sector público en el caso de España",
+    "medio": "La Ley Uruguay, pp. 315-336",
+    "enlace": "",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "capitulo",
+    "anio": 2019,
+    "titulo": "¿Qué pruebas se pueden obtener sin autorización judicial en España?",
+    "medio": "El Dial.com, pp. 475-510",
+    "enlace": "",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "comentario",
+    "anio": 2025,
+    "titulo": "Decreto 10/2024 (canal interno de comunicaciones, Decreto-Ley 3/2023)",
+    "medio": "Ars Iuris Salmanticensis, vol. 13, n.º 1, pp. 250-252",
+    "enlace": "dialnet:10407840",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/ars-iuris-13-2025-cronica-decreto-10-2024.pdf"
+  },
+  {
+    "tipo": "comentario",
+    "anio": 2025,
+    "titulo": "Dictamen 543/2024 del Consejo Consultivo de CyL: Anteproyecto de ley de atención integral a víctimas de violencia de género",
+    "medio": "Ars Iuris Salmanticensis, vol. 13, n.º 1, pp. 283-285",
+    "enlace": "dialnet:10407854",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/ars-iuris-13-2025-cronica-dictamen-cccyl-543-2024.pdf"
+  },
+  {
+    "tipo": "comentario",
+    "anio": 2025,
+    "titulo": "STC 92/2024 (recurso 3630/2023 contra la LO 1/2023)",
+    "medio": "Ars Iuris Salmanticensis, vol. 13, n.º 1, pp. 373-380",
+    "enlace": "dialnet:10407839",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/ars-iuris-13-2025-resena-stc-92-2024.pdf"
+  },
+  {
+    "tipo": "comentario",
+    "anio": 2024,
+    "titulo": "STC 94/2023 (bioética y objeción de conciencia del personal sanitario) (con C. N. Almeida Ayerve)",
+    "medio": "Ars Iuris Salmanticensis, vol. 12, n.º 1, pp. 336-343",
+    "enlace": "dialnet:9622972",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/ars-iuris-12-2024-resena-stc-94-2023.pdf"
+  },
+  {
+    "tipo": "comentario",
+    "anio": 2024,
+    "titulo": "Decreto 7/2024: la segunda opinión médica, un derecho apenas conocido",
+    "medio": "Ars Iuris Salmanticensis, vol. 12, n.º 2, pp. 115-118",
+    "enlace": "dialnet:9974229",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/ars-iuris-12-2024-cronica-decreto-7-2024.pdf"
+  },
+  {
+    "tipo": "comentario",
+    "anio": 2023,
+    "titulo": "STC 19/2023 (eutanasia y acto médico) (con C. N. Almeida Ayerve)",
+    "medio": "Ars Iuris Salmanticensis, vol. 11, n.º 2, pp. 243-252",
+    "enlace": "dialnet:9253556",
+    "nota": "",
+    "estado": "publicado",
+    "pdf": "contenido/pdf/ars-iuris-11-2023-resena-stc-19-2023.pdf"
+  },
+  {
+    "tipo": "otro",
+    "anio": 2017,
+    "titulo": "La inviolabilidad domiciliaria como límite constitucional a la actuación de las Fuerzas y Cuerpos de Seguridad del Estado (STS 329/2016)",
+    "medio": "Iudicium, n.º 2, pp. 181-186",
+    "enlace": "dialnet:6893736",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "otro",
+    "anio": 2016,
+    "titulo": "¿WhatsApp, prueba válida en juicio?",
+    "medio": "PorDerecho.com, ICA Salamanca, n.º 12, pp. 42-47",
+    "enlace": "",
+    "nota": "",
+    "estado": "publicado"
+  },
+  {
+    "tipo": "otro",
+    "anio": 2013,
+    "titulo": "Eutanasia: ¿opción individual o problema social?",
+    "medio": "Cuadernos de I.N.I.C.E., pp. 101-106",
+    "enlace": "",
+    "nota": "",
+    "estado": "publicado"
+  }
 ]

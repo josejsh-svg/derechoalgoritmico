@@ -123,7 +123,7 @@
       var url = enlaceDe(p.enlace);
       return '<li class="pub"><div class="anio">' + p.anio + '</div><div><h3>' + esc(p.titulo) + '</h3><p class="medio">' + esc(p.medio) + '</p>' +
         '<span class="tag">' + NOMBRES[p.tipo] + '</span>' + (p.estado && p.estado !== 'publicado' ? '<span class="tag">' + esc(p.estado) + '</span>' : '') + (p.nota ? '<span class="tag">' + esc(p.nota) + '</span>' : '') + '</div>' +
-        '<div class="acc">' + (url ? '<a class="mini" href="' + url + '" target="_blank" rel="noopener">Ver fuente</a>' : '') + '<button class="mini" data-cita="' + i + '" type="button">Cómo citar</button></div></li>';
+        '<div class="acc">' + (url ? '<a class="mini" href="' + url + '" target="_blank" rel="noopener">Ver fuente</a>' : '') + (p.pdf ? '<a class="mini" href="' + p.pdf + '" target="_blank" rel="noopener" aria-label="Abrir el PDF de ' + esc(p.titulo) + '">PDF</a>' : '') + '<button class="mini" data-cita="' + i + '" type="button">Cómo citar</button></div></li>';
     }).join('') || '<li class="vacio">No hay resultados.</li>';
     $$('[data-cita]', cont).forEach(function (b) { b.addEventListener('click', function () {
       var p = l[+b.dataset.cita], txt = cita(p);
