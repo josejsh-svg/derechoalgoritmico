@@ -2,7 +2,7 @@
   {
     "id": "agente-ia-profesor-universitario",
     "tipo": "docencia",
-    "subtipo": "innovacion",
+    "subtipo": "material",
     "titulo": "Agente IA profesor universitario: tutoría inteligente para Derecho Constitucional",
     "resumen": "Tutor de IA para las asignaturas de Derecho Constitucional de la Universidad de Salamanca (grados y másteres). El alumno elige asignatura y tema, y estudia con explicaciones paso a paso, tests, casos prácticos y enlaces a fuentes oficiales (BOE, Tribunal Constitucional, CENDOJ, EUR-Lex, TEDH, Dialnet y Brumario). El agente tiene prohibido inventar normas o jurisprudencia. Piloto original con Manus (más de 40 consultas).",
     "fecha": "2025-10-02",
