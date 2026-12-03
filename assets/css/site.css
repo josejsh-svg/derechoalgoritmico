@@ -451,3 +451,8 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
 @media (max-width:620px){.art-texto p,.art-texto li,.just{text-align:justify;hyphens:auto}}
 .hecho{text-align:left}
 .hecho .rojo{color:var(--accent-text);font-weight:600}
+
+/* Líneas de investigación: palabra clave en granate y acento superior recto */
+.linea h3 .clave{color:var(--accent-text);font-weight:inherit}
+.linea{overflow:hidden;border-top:1px solid var(--line)}
+.linea::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--accent)}
