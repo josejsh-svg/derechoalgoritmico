@@ -486,3 +486,17 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
   .presenta,.autor,.recursos,.contacto{grid-template-columns:minmax(0,1fr)}
   .presenta>*,.destacado{min-width:0;max-width:100%}
 }
+
+/* ---------- Portada: peso variable + texto dividido (título) e inclinación 3D (red) ---------- */
+.hero h1.dividido .sp{display:inline-block;white-space:nowrap}
+.hero h1.dividido .sc{display:inline-block;font-variation-settings:"wght" var(--w,500);animation:sc-onda .9s cubic-bezier(.3,.7,.2,1) calc(var(--i,0) * 34ms + 120ms) backwards}
+.hero h1.dividido.medida .sc{animation:none!important;font-variation-settings:"wght" 720!important}
+.hero h1.dividido.fijo{white-space:nowrap;max-width:none}
+@keyframes sc-onda{0%{font-variation-settings:"wght" 160;transform:translateY(.12em)}60%{font-variation-settings:"wght" 900}100%{font-variation-settings:"wght" 500;transform:none}}
+.hero-red{perspective:1100px;perspective-origin:50% 50%}
+.hero-red svg{transform-style:preserve-3d;will-change:transform;transform-origin:50% 55%}
+@media (hover:none),(max-width:620px){.hero-red{perspective:none}}
+@media (prefers-reduced-motion:reduce){
+  .hero h1.dividido .sc{animation:none!important;font-variation-settings:"wght" 500}
+  .hero-red svg{transform:none!important}
+}
