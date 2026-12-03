@@ -6,7 +6,8 @@
   "medio": "Estudios de Deusto, vol. 74, n.º 1, pp. 373-402",
   "enlace": "doi:10.18543/ed.3584",
   "nota": "Scopus, FECYT",
-  "estado": "publicado"
+  "estado": "publicado",
+  "destacada": true
  },
  {
   "tipo": "articulo",
@@ -51,7 +52,8 @@
   "medio": "RDUNED, n.º 36, pp. 403-440",
   "enlace": "doi:10.5944/rduned.36.2025.47732",
   "nota": "",
-  "estado": "publicado"
+  "estado": "publicado",
+  "destacada": true
  },
  {
   "tipo": "articulo",
@@ -69,7 +71,8 @@
   "medio": "Actualidad Administrativa, n.º 3",
   "enlace": "dialnet:10648070",
   "nota": "",
-  "estado": "publicado"
+  "estado": "publicado",
+  "destacada": true
  },
  {
   "tipo": "obra_coordinada",
@@ -87,7 +90,8 @@
   "medio": "FODERTICS 14.0, Comares, pp. 3-15",
   "enlace": "dialnet:10932383",
   "nota": "",
-  "estado": "publicado"
+  "estado": "publicado",
+  "destacada": true
  },
  {
   "tipo": "capitulo",

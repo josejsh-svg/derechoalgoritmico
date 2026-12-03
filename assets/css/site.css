@@ -421,3 +421,17 @@ a,button,.btn,.mini{touch-action:manipulation}
 /* Párrafos largos con renglones equilibrados */
 .presenta p,.art-texto p,.resumen-art{text-wrap:pretty}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Autor: identificadores, trayectoria y publicaciones destacadas */
+.ident{font-size:.9rem;color:var(--muted);margin:.9rem 0 0}
+.trayectoria{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin:1.6rem 0 0;padding:1.1rem 0 0;border-top:1px solid var(--line)}
+.trayectoria li{display:flex;flex-direction:column;min-width:9rem}
+.trayectoria b{font:500 1.35rem var(--serif);color:var(--accent-text);font-variant-numeric:tabular-nums}
+.trayectoria span{font-size:.92rem;color:var(--muted)}
+.destacadas{margin:0 0 2rem;padding:1.4rem 1.6rem;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.destacadas h3{font-size:1.25rem;margin:0 0 .8rem}
+.destacadas ul{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.destacadas li{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:1rem;align-items:baseline}
+.destacadas .anio{font:500 1.5rem var(--serif);color:var(--accent-text);font-variant-numeric:tabular-nums}
+.destacadas a{font-weight:600}
+.destacadas small{display:block;color:var(--muted)}

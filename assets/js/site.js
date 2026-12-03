@@ -133,6 +133,7 @@
   }
   fetch('contenido/publicaciones.json').then(function (r) { return r.json(); }).then(function (d) {
     pubs = d;
+    var dc = $('#destacadas'); if (dc) { var ds = d.filter(function (x) { return x.destacada; }); if (ds.length) { dc.hidden = false; dc.innerHTML = '<h3>Destacadas</h3><ul>' + ds.map(function (x) { var u = enlaceDe(x.enlace); return '<li><span class="anio">' + x.anio + '</span><div>' + (u ? '<a href="' + u + '" target="_blank" rel="noopener">' + esc(x.titulo) + '</a>' : esc(x.titulo)) + '<small>' + esc(x.medio) + '</small></div></li>'; }).join('') + '</ul>'; } }
     var sel = $('#anio-pubs'); if (sel) { var ys = []; d.forEach(function (p) { if (ys.indexOf(p.anio) < 0) ys.push(p.anio); }); ys.sort(function (a, b) { return b - a; }).forEach(function (y) { sel.innerHTML += '<option>' + y + '</option>'; }); }
     pintarPubs();
   }).catch(function () { var c = $('#lista-pubs'); if (c) c.innerHTML = '<li class="vacio">No se han podido cargar las publicaciones.</li>'; });
