@@ -37,5 +37,5 @@ for p in posts:
 hoy = datetime.date.today().isoformat()
 open("sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>\n" % (u, hoy, c, pr) for u, c, pr in urls) + "</urlset>\n")
-open("robots.txt", "w", encoding="utf-8").write("User-agent: *\nAllow: /\nDisallow: /diseno/\nDisallow: /borradores/\nSitemap: %s/sitemap.xml\n" % BASE)
+open("robots.txt", "w", encoding="utf-8").write("User-agent: *\nAllow: /\nDisallow: /admin.html\nSitemap: %s/sitemap.xml\n" % BASE)
 print("Generadas %d páginas de posts, sitemap.xml y robots.txt" % (len(urls) - 2))

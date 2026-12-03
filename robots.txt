@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /diseno/
-Disallow: /borradores/
+Disallow: /admin.html
 Sitemap: https://www.derechoalgoritmico.es/sitemap.xml
