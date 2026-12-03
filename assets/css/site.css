@@ -500,3 +500,13 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
   .hero h1.dividido .sc{animation:none!important;font-variation-settings:"wght" 500}
   .hero-red svg{transform:none!important}
 }
+
+/* Docencia, transferencia y eventos */
+#actividad[hidden],#menu-actividad[hidden]{display:none}
+.chip .n{opacity:.7;font-weight:600;margin-left:.2rem}
+.pub.act .resumen-act{margin:.4rem 0 0;font-size:.95rem;color:var(--ink)}
+.fecha-ev{font-family:var(--serif);line-height:1;text-align:left}
+.fecha-ev b{display:block;font-size:2.6rem;font-weight:500;color:var(--accent-text)}
+.fecha-ev small{font:600 .72rem var(--sans);color:var(--muted)}
+.pub .tag.tag-prox{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+@media (max-width:700px){.fecha-ev b{font-size:1.9rem}}
