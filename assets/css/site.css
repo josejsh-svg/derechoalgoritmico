@@ -31,7 +31,7 @@ a{color:var(--accent-text);text-underline-offset:3px}
 a:hover{color:var(--accent-hover)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-.015em;margin:0}
-h1 em,h2 em{font-style:italic;color:var(--accent-text);font-weight:400}
+h1 em,h2 em{font-style:normal;color:var(--accent-text);font-weight:inherit}
 p{margin:0 0 1em}
 .wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
