@@ -69,15 +69,6 @@
   }
 
   /* ---------- 7. Cuenta atrás hasta el lanzamiento ---------- */
-  var LANZ = new Date('2026-12-09T09:00:00+01:00').getTime(), cu = $('#cuenta');
-  function pad(n) { return String(n).padStart(2, '0'); }
-  function cuenta() {
-    var d = LANZ - Date.now();
-    if (d <= 0) { var c = $('#bloque-cuenta'); if (c) c.hidden = true; return; }
-    var v = [Math.floor(d / 864e5), Math.floor(d % 864e5 / 36e5), Math.floor(d % 36e5 / 6e4), Math.floor(d % 6e4 / 1e3)];
-    $$('b', cu).forEach(function (b, i) { b.textContent = pad(v[i]); });
-  }
-  if (cu) { cuenta(); setInterval(cuenta, 1000); }
 
   /* ---------- 8. Posts: se leen de contenido/posts.json (luego, de Supabase) ----------
      Solo se muestran los que no son borrador y cuya fecha ya ha llegado. */
@@ -97,7 +88,7 @@
     var prev = location.search.indexOf('preview') > -1;
     var vis = posts.filter(function (p) { return prev || (!p.borrador && new Date(p.visible_desde || p.publicado_en).getTime() <= ahora); })
                    .sort(function (a, b) { return new Date(b.publicado_en) - new Date(a.publicado_en); });
-    var vac = '<div class="vacio">Los primeros cuatro posts se publican el <strong>miércoles 9 de diciembre de 2026</strong>.</div>';
+    var vac = '<div class="vacio">Todavía no hay posts publicados.</div>';
     var nov = $('#lista-novedades'), arc = $('#lista-archivo'), dest = $('#ultimo-post');
     var q = ($('#buscar-archivo') || {}).value || '', t = q.toLowerCase();
     if (nov) nov.innerHTML = vis.length ? vis.filter(function (p) { return p.tipo === 'novedad'; }).slice(0, 6).map(tarjeta).join('') || vac : vac;
@@ -105,7 +96,7 @@
     var fr = $('#franja-novedad');
     if (fr && vis.length) { var u = vis[0], fu = new Date(u.publicado_en);
       fr.innerHTML = '<div class="wrap"><span class="etq-fr">Última novedad</span><span class="fec-fr">' + fu.getDate() + ' ' + MESES[fu.getMonth()].toLowerCase() + ' ' + fu.getFullYear() + '</span><a href="articulo.html?slug=' + s_(u.slug) + (location.search.indexOf('preview') > -1 ? '&preview' : '') + '">' + e(u.novedad || u.titulo) + '</a></div>'; fr.hidden = false; }
-    if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="articulo.html?slug=' + s_(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + e(p.titulo) + '</h3><p>' + e(p.resumen) + '</p><a class="btn" href="articulo.html?slug=' + s_(p.slug) + '">Leer</a>'; var c = $('#bloque-cuenta'); if (c) c.hidden = true; }
+    if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="articulo.html?slug=' + s_(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + e(p.titulo) + '</h3><p>' + e(p.resumen) + '</p><a class="btn" href="articulo.html?slug=' + s_(p.slug) + '">Leer</a>'; }
   }
   Promise.all([
     fetch('contenido/posts.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return []; }),
