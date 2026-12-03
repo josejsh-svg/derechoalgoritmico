@@ -30,7 +30,7 @@
   fetch('contenido/posts.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     var p = d.filter(function (x) { return x.slug === slug; })[0];
     if (!p) return fallo('Este post no existe.');
-    var visible = !p.borrador && new Date(p.publicado_en).getTime() <= Date.now();
+    var visible = !p.borrador && new Date(p.visible_desde || p.publicado_en).getTime() <= Date.now();
     if (!visible && !previa) return fallo('Este post todavía no está publicado.');
     var f = new Date(p.publicado_en);
     document.title = p.titulo + ': Derecho Algorítmico';
