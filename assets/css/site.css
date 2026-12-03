@@ -456,3 +456,8 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
 .linea h3 .clave{color:var(--accent-text);font-weight:inherit}
 .linea{overflow:hidden;border-top:1px solid var(--line)}
 .linea::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--accent)}
+
+/* Docencia: enlaces dentro de las etiquetas */
+.docencia li a{color:inherit;text-decoration:none}
+.docencia li:hover{background:var(--accent);color:var(--on-accent)}
+.docencia li a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:999px}
