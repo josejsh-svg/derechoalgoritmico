@@ -510,3 +510,14 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
 .fecha-ev small{font:600 .72rem var(--sans);color:var(--muted)}
 .pub .tag.tag-prox{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 @media (max-width:700px){.fecha-ev b{font-size:1.9rem}}
+
+/* ---------- Áreas de pulsación de al menos 44 × 44 px (WCAG 2.5.8 / Apple HIG) ---------- */
+.btn-tema,.btn-menu{width:44px;height:44px}
+.avatar-cab{width:44px;height:44px}
+.marca{min-height:44px}
+.chip{min-height:44px;display:inline-flex;align-items:center}
+.filtros input,.filtros select{min-height:44px}
+.enlaces a{min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center}
+.docencia li{padding:0 .9rem}
+.docencia li a{display:inline-flex;align-items:center;min-height:44px}
+.mini,.menu a{min-height:44px}

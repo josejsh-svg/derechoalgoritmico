@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Derecho Algorítmico</title>
+  <link>https://www.derechoalgoritmico.es/</link>
+  <atom:link href="https://www.derechoalgoritmico.es/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Derecho, algoritmos e inteligencia artificial. Un post semanal de unos cinco minutos.</description>
+  <language>es-ES</language>
+  <managingEditor>jose_jsh@usal.es (José Sánchez Hernández)</managingEditor>
+  <copyright>CC BY-NC-ND 4.0</copyright>
+  <lastBuildDate>Thu, 03 Dec 2026 13:08:46 +0000</lastBuildDate>
+  <item>
+   <title>2 de diciembre de 2026: qué se aplica ya del Reglamento de IA</title>
+   <link>https://www.derechoalgoritmico.es/p/dos-de-diciembre-reglamento-ia.html</link>
+   <guid isPermaLink="true">https://www.derechoalgoritmico.es/p/dos-de-diciembre-reglamento-ia.html</guid>
+   <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
+   <description>El 2 de diciembre empiezan a aplicarse dos nuevas prohibiciones del Reglamento de IA y vence el plazo del marcado del contenido sintético; el alto riesgo se aplaza.</description>
+  </item>
+  <item>
+   <title>¿Quién ha mirado mi historia clínica?</title>
+   <link>https://www.derechoalgoritmico.es/p/quien-ha-mirado-mi-historia-clinica.html</link>
+   <guid isPermaLink="true">https://www.derechoalgoritmico.es/p/quien-ha-mirado-mi-historia-clinica.html</guid>
+   <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+   <description>Una resolución de la AEPD de 2026 propone que el paciente pueda saber, como regla general, quién ha accedido a su historia clínica. El TJUE y el Tribunal Supremo mantenían una posición más restrictiva, y el Espacio Europeo de Datos de Salud marca el rumbo.</description>
+  </item>
+  <item>
+   <title>Datos de salud para detectar sesgos: el Ómnibus de IA frente al CEPD</title>
+   <link>https://www.derechoalgoritmico.es/p/datos-de-salud-para-detectar-sesgos.html</link>
+   <guid isPermaLink="true">https://www.derechoalgoritmico.es/p/datos-de-salud-para-detectar-sesgos.html</guid>
+   <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+   <description>El Ómnibus digital de IA permite tratar datos sensibles, como los de salud, para detectar y corregir sesgos. Qué condiciones fija y qué advirtieron el CEPD y el SEPD.</description>
+  </item>
+  <item>
+   <title>EHDS y entrenamiento de algoritmos: qué permite el uso secundario de datos de salud</title>
+   <link>https://www.derechoalgoritmico.es/p/ehds-uso-secundario-entrenar-algoritmos.html</link>
+   <guid isPermaLink="true">https://www.derechoalgoritmico.es/p/ehds-uso-secundario-entrenar-algoritmos.html</guid>
+   <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+   <description>El Reglamento del Espacio Europeo de Datos de Salud permite entrenar y evaluar sistemas de IA con datos de salud, pero con permiso, entorno seguro y derecho de exclusión de cada persona.</description>
+  </item>
+ </channel>
+</rss>
