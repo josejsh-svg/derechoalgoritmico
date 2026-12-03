@@ -7,6 +7,6 @@ window.DA_leerPosts = function (slug) {
   var url = c.SUPABASE_URL + '/rest/v1/posts?select=*&order=publicado_en.desc' + (slug ? '&slug=eq.' + encodeURIComponent(slug) : '');
   return fetch(url, { headers: { apikey: c.SUPABASE_ANON_KEY } })
     .then(function (r) { return r.ok ? r.json() : []; })
-    .then(function (l) { return l.map(function (p) { p.imagen = p.imagen || 'assets/img/og-default.png'; p.resumen = p.resumen || ''; return p; }); })
+    .then(function (l) { return l.map(function (p) { p.imagen = p.imagen || 'assets/img/tarjeta-derecho-algoritmico.png'; p.resumen = p.resumen || ''; return p; }); })
     .catch(function () { return []; });
 };
