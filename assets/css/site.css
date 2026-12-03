@@ -461,3 +461,22 @@ p,li,dd{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:
 .docencia li a{color:inherit;text-decoration:none}
 .docencia li:hover{background:var(--accent);color:var(--on-accent)}
 .docencia li a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:999px}
+
+/* ---------- Móvil (≤ 620 px): cabecera, hero y texto ---------- */
+@media (max-width:620px){
+  /* Cabecera: el logo se encoge y el avatar cabe sin salirse */
+  .cab .wrap{gap:.6rem;min-height:68px}
+  .marca{gap:.5rem;min-width:0;flex-shrink:1}
+  .marca img{height:38px}
+  .marca .nombre{font-size:1.1rem}
+  .btn-menu{margin-left:auto}
+  .avatar-cab{margin-left:0;width:34px;height:34px}
+  /* Hero: la red pasa a ser un fondo suave arriba a la derecha, sin tapar el texto */
+  .hero-red{right:-18%;top:12%;width:70vw;transform:none;opacity:.22}
+  .hero h1{font-size:clamp(2.2rem,11vw,3rem);line-height:1.08}
+  /* Texto: alineado a la izquierda; justificar en ~340 px deja huecos enormes */
+  p,li,dd,.just,.art-texto p,.art-texto li,.autor .bio p,.autor>div>p,.spin p,.legal p,.legal li{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+  /* Nada se sale del ancho de pantalla */
+  .destacado{padding:1.2rem}
+  img,svg,video{max-width:100%}
+}
