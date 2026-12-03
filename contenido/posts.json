@@ -5,11 +5,10 @@
     "resumen": "El Reglamento del Espacio Europeo de Datos de Salud permite entrenar y evaluar sistemas de IA con datos de salud, pero con permiso, entorno seguro y derecho de exclusión de cada persona.",
     "tipo": "novedad",
     "eje": 3,
-    "publicado_en": "2026-12-09T09:00:00+01:00",
+    "publicado_en": "2026-12-02T09:00:00+01:00",
     "borrador": false,
     "imagen": "assets/img/posts/post-02-portada.webp",
-    "novedad": "El EHDS permite entrenar algoritmos de IA con datos de salud, con permiso y entorno seguro",
-    "visible_desde": "2026-12-03T10:00:00+01:00"
+    "novedad": "El EHDS permite entrenar algoritmos de IA con datos de salud, con permiso y entorno seguro"
   },
   {
     "slug": "datos-de-salud-para-detectar-sesgos",
@@ -17,11 +16,10 @@
     "resumen": "El Ómnibus digital de IA permite tratar datos sensibles, como los de salud, para detectar y corregir sesgos. Qué condiciones fija y qué advirtieron el CEPD y el SEPD.",
     "tipo": "novedad",
     "eje": 4,
-    "publicado_en": "2026-12-09T09:05:00+01:00",
+    "publicado_en": "2026-12-05T09:00:00+01:00",
     "borrador": false,
     "imagen": "assets/img/posts/post-03-portada.webp",
-    "novedad": "El Ómnibus de IA permite tratar datos de salud para detectar sesgos (nuevo art. 4a)",
-    "visible_desde": "2026-12-03T10:00:00+01:00"
+    "novedad": "El Ómnibus de IA permite tratar datos de salud para detectar sesgos (nuevo art. 4a)"
   },
   {
     "slug": "quien-ha-mirado-mi-historia-clinica",
@@ -29,11 +27,10 @@
     "resumen": "Una resolución de la AEPD de 2026 propone que el paciente pueda saber, como regla general, quién ha accedido a su historia clínica. El TJUE y el Tribunal Supremo mantenían una posición más restrictiva, y el Espacio Europeo de Datos de Salud marca el rumbo.",
     "tipo": "novedad",
     "eje": 3,
-    "publicado_en": "2026-12-09T09:10:00+01:00",
+    "publicado_en": "2026-12-07T09:00:00+01:00",
     "borrador": false,
     "imagen": "assets/img/posts/post-01-portada.webp",
-    "novedad": "La AEPD propone que el paciente pueda saber quién ha accedido a su historia clínica",
-    "visible_desde": "2026-12-03T10:00:00+01:00"
+    "novedad": "La AEPD propone que el paciente pueda saber quién ha accedido a su historia clínica"
   },
   {
     "slug": "dos-de-diciembre-reglamento-ia",
@@ -41,9 +38,8 @@
     "resumen": "El 2 de diciembre empiezan a aplicarse dos nuevas prohibiciones del Reglamento de IA y vence el plazo del marcado del contenido sintético; el alto riesgo se aplaza.",
     "tipo": "novedad",
     "eje": 1,
-    "publicado_en": "2026-12-09T09:15:00+01:00",
+    "publicado_en": "2026-12-09T09:00:00+01:00",
     "borrador": false,
-    "imagen": "assets/img/posts/post-04-portada.webp",
-    "visible_desde": "2026-12-03T10:00:00+01:00"
+    "imagen": "assets/img/posts/post-04-portada.webp"
   }
 ]
