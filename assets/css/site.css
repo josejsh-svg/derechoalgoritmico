@@ -273,6 +273,10 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:2.6rem 0 0}
 .art h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:22ch;margin:.4rem 0 1rem}
 .fecha-art{color:var(--muted);font-size:.95rem;margin:0}
 .resumen-art{font-size:1.2rem;color:var(--muted);max-width:60ch;line-height:1.55}
+/* Firma del autor en cada post */
+.firma-art{font-size:1rem;margin:0 0 1rem;color:var(--ink,inherit)}
+.firma-art a{font-weight:600;text-decoration:none}
+.firma-art a:hover{text-decoration:underline}
 .portada-art{display:block;width:100%;height:auto;border-radius:6px;margin:1.8rem 0 2.2rem}
 .art-grid{display:grid;grid-template-columns:14rem minmax(0,40rem);gap:3rem;align-items:start}
 .art-indice{position:sticky;top:6rem;font-size:.9rem}

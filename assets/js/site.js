@@ -76,37 +76,51 @@
   function e(x) { return String(x == null ? '' : x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function s_(x) { return encodeURIComponent(String(x || '')); }
   var MESES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'];
+  var PREVIA = location.search.indexOf('preview') > -1;
+  /* Dirección de cada post: la página fija p/<slug>.html (la que lee Google y la que se comparte).
+     Los posts creados desde admin.html (Supabase) no tienen página fija y usan articulo.html?slug=... */
+  function urlPost(p) {
+    if (p.desdeSupabase || PREVIA) return 'articulo.html?slug=' + s_(p.slug) + (PREVIA ? '&preview' : '');
+    return 'p/' + s_(p.slug) + '.html';
+  }
+  /* Texto alternativo de la portada de un post */
+  function altPortada(p) { return 'Ilustración de portada del post «' + p.titulo + '»'; }
   function tarjeta(p) {
-    var f = new Date(p.publicado_en);
-    return '<article class="post rev visto"><a class="img" href="articulo.html?slug=' + s_(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="" loading="lazy" width="1600" height="900"></a>' +
+    var f = new Date(p.publicado_en), u = urlPost(p);
+    return '<article class="post rev visto"><a class="img" href="' + u + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="' + e(altPortada(p)) + '" loading="lazy" width="1600" height="900"></a>' +
       '<div class="cuerpo"><div class="fecha"><b>' + f.getDate() + '</b><small>' + MESES[f.getMonth()] + '</small></div>' +
-      '<div><h3><a href="articulo.html?slug=' + s_(p.slug) + '">' + e(p.titulo) + '</a></h3><p>' + e(p.resumen) + '</p></div></div></article>';
+      '<div><h3><a href="' + u + '">' + e(p.titulo) + '</a></h3><p>' + e(p.resumen) + '</p></div></div></article>';
   }
   var posts = [];
   function pintarPosts() {
     var ahora = Date.now();
-    var prev = location.search.indexOf('preview') > -1;
-    var vis = posts.filter(function (p) { return prev || (!p.borrador && new Date(p.visible_desde || p.publicado_en).getTime() <= ahora); })
+    var vis = posts.filter(function (p) { return PREVIA || (!p.borrador && new Date(p.visible_desde || p.publicado_en).getTime() <= ahora); })
                    .sort(function (a, b) { return new Date(b.publicado_en) - new Date(a.publicado_en); });
     var vac = '<div class="vacio">Todavía no hay posts publicados.</div>';
-    var nov = $('#lista-novedades'), arc = $('#lista-archivo'), dest = $('#ultimo-post');
-    var q = ($('#buscar-archivo') || {}).value || '', t = q.toLowerCase();
+    var nov = $('#lista-novedades'), dest = $('#ultimo-post');
     if (nov) nov.innerHTML = vis.length ? vis.filter(function (p) { return p.tipo === 'novedad'; }).slice(0, 6).map(tarjeta).join('') || vac : vac;
-    if (arc) { var l = vis.filter(function (p) { return !t || (p.titulo + ' ' + p.resumen).toLowerCase().indexOf(t) > -1; }); arc.innerHTML = l.length ? l.map(tarjeta).join('') : vac; }
     var fr = $('#franja-novedad');
     if (fr && vis.length) { var u = vis[0], fu = new Date(u.publicado_en);
-      fr.innerHTML = '<div class="wrap"><span class="etq-fr">Última novedad</span><span class="fec-fr">' + fu.getDate() + ' ' + MESES[fu.getMonth()].toLowerCase() + ' ' + fu.getFullYear() + '</span><a href="articulo.html?slug=' + s_(u.slug) + (location.search.indexOf('preview') > -1 ? '&preview' : '') + '">' + e(u.novedad || u.titulo) + '</a></div>'; fr.hidden = false; }
-    if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="articulo.html?slug=' + s_(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + e(p.titulo) + '</h3><p>' + e(p.resumen) + '</p><a class="btn" href="articulo.html?slug=' + s_(p.slug) + '">Leer</a>'; }
+      fr.innerHTML = '<div class="wrap"><span class="etq-fr">Última novedad</span><span class="fec-fr">' + fu.getDate() + ' ' + MESES[fu.getMonth()].toLowerCase() + ' ' + fu.getFullYear() + '</span><a href="' + urlPost(u) + '">' + e(u.novedad || u.titulo) + '</a></div>'; fr.hidden = false; }
+    if (dest && vis.length) { var p = vis[0]; dest.innerHTML = '<a class="img-dest" href="' + urlPost(p) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.imagen) + '" alt="' + e(altPortada(p)) + '" width="1600" height="900"></a><span class="etq">Último post</span><h3>' + e(p.titulo) + '</h3><p>' + e(p.resumen) + '</p><a class="btn" href="' + urlPost(p) + '">Leer</a>'; }
   }
-  Promise.all([
+  /* Los posts solo se pintan en la portada (en las páginas de post no hace falta cargarlos) */
+  if ($('#lista-novedades') || $('#ultimo-post')) Promise.all([
     fetch('contenido/posts.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return []; }),
     window.DA_leerPosts ? window.DA_leerPosts() : []
   ]).then(function (r) {
     var slugs = r[0].map(function (x) { return x.slug; });
-    posts = r[0].concat(r[1].filter(function (x) { return slugs.indexOf(x.slug) < 0; }));
+    posts = r[0].concat(r[1].filter(function (x) { return slugs.indexOf(x.slug) < 0; }).map(function (x) { x.desdeSupabase = true; return x; }));
     pintarPosts();
   });
-  var ba = $('#buscar-archivo'); if (ba) ba.addEventListener('input', pintarPosts);
+
+  /* Botones «Copiar» de las páginas fijas de post: copian el texto de su atributo data-copiar */
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest && ev.target.closest('[data-copiar]'); if (!b) return;
+    var txt = b.getAttribute('data-copiar'), ant = b.textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () { b.textContent = 'Copiado'; }).catch(function () { window.prompt('Copia el texto:', txt); });
+    setTimeout(function () { b.textContent = ant; }, 2000);
+  });
 
   /* ---------- 9. Publicaciones del autor: filtros, buscador y "cómo citar" ---------- */
   var NOMBRES = { articulo: 'Artículo', capitulo: 'Capítulo', obra_coordinada: 'Obra coordinada', comentario: 'Comentario', otro: 'Otro', en_prensa: 'En prensa o evaluación' };

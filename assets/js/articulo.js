@@ -39,7 +39,7 @@
     var f = new Date(p.publicado_en);
     document.title = p.titulo + ': Derecho Algorítmico';
     var md_ = document.querySelector('meta[name=description]'); if (md_) md_.content = p.resumen;
-    cab.innerHTML = '<p class="fecha-art">' + f.getDate() + ' de ' + MESES[f.getMonth()] + ' de ' + f.getFullYear() + ' · unos 5 minutos de lectura' + (!visible ? ' · VISTA PREVIA' : '') + '</p><h1>' + esc(p.titulo) + '</h1><p class="resumen-art">' + esc(p.resumen) + '</p>' +
+    cab.innerHTML = '<p class="fecha-art">' + f.getDate() + ' de ' + MESES[f.getMonth()] + ' de ' + f.getFullYear() + ' · unos 5 minutos de lectura' + (!visible ? ' · VISTA PREVIA' : '') + '</p><h1>' + esc(p.titulo) + '</h1><p class="firma-art">Por <a href="index.html#autor" rel="author">José Sánchez Hernández</a></p><p class="resumen-art">' + esc(p.resumen) + '</p>' +
       '<img class="portada-art" src="' + esc(p.imagen) + '" alt="Ilustración de portada del post «' + esc(p.titulo) + '»: una red de nodos conectados en tonos grises y granate" width="1600" height="900">';
     return (p.desdeSupabase ? Promise.resolve(p.cuerpo || '') : fetch('contenido/posts/' + slug + '.md').then(function (r) { return r.text(); })).then(function (t) {
       var r = md(t); cuerpo.innerHTML = r.html;
