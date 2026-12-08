@@ -81,6 +81,10 @@ LIGERA = """<!doctype html>
 """
 
 
+CUADERNO_1 = {"ehds-uso-secundario-entrenar-algoritmos", "datos-de-salud-para-detectar-sesgos",
+              "quien-ha-mirado-mi-historia-clinica", "dos-de-diciembre-reglamento-ia"}
+
+
 def pagina_completa(p):
     s, url = p["slug"], "%s/p/%s.html" % (BASE, p["slug"])
     img_png = BASE + "/" + p["imagen"].replace(".webp", ".png")
@@ -121,11 +125,18 @@ def pagina_completa(p):
     toc = '<ol id="art-toc">%s</ol>' % "".join(
         '<li><a href="p/%s.html#%s">%s</a></li>' % (s, i, esc(x)) for i, x in tit)
     cita = "Sánchez Hernández, J. (%s). %s. Derecho Algorítmico. %s" % (fecha, p["titulo"], url)
+    # Posts recogidos en un cuaderno depositado en Zenodo: se añade su cita con DOI
+    cuaderno = ""
+    if s in CUADERNO_1:
+        doi = "https://doi.org/10.5281/zenodo.24969693"
+        cuaderno = ('<p class="cita-txt">Versión con DOI: Sánchez Hernández, J. (2026). <em>Derecho Algorítmico. Cuaderno n.º 1 '
+                    '(diciembre de 2026): datos de salud, Espacio Europeo de Datos de Salud y Reglamento de inteligencia artificial</em>. '
+                    'Zenodo. <a href="%s" target="_blank" rel="noopener">%s</a></p>' % (doi, doi))
     from urllib.parse import quote
     tx = quote(p["titulo"] + " · Derecho Algorítmico")
     compartir = (
         '<section class="compartir" aria-label="Citar y compartir"><h2>Cita y comparte este post</h2>'
-        '<p class="cita-txt">%s</p><div class="acc-comp">'
+        '<p class="cita-txt">%s</p>' + cuaderno + '<div class="acc-comp">'
         '<button type="button" class="mini" data-copiar="%s">Copiar cita</button>'
         '<button type="button" class="mini" data-copiar="%s">Copiar enlace</button>'
         '<a class="mini" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=%s">LinkedIn</a>'
