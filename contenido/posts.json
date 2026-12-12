@@ -45,5 +45,17 @@
     "borrador": false,
     "imagen": "assets/img/posts/post-04-portada.webp",
     "visible_desde": "2026-12-03T10:00:00+01:00"
+  },
+  {
+    "slug": "entrenar-ia-con-lo-que-publicas",
+    "titulo": "¿Pueden entrenar una IA con lo que publicas en internet?",
+    "resumen": "El Comité Europeo de Protección de Datos ha sometido a consulta unas directrices sobre la recogida automática de datos de internet para entrenar IA generativa. Que algo esté publicado no permite usarlo para cualquier fin: hace falta una base jurídica, filtros para los datos sensibles y una forma real de oponerse.",
+    "tipo": "novedad",
+    "eje": 1,
+    "publicado_en": "2026-12-15T09:00:00+01:00",
+    "borrador": false,
+    "imagen": "assets/img/posts/post-05-portada.webp",
+    "novedad": "El CEPD fija condiciones para entrenar IA con datos de internet",
+    "visible_desde": "2026-12-15T09:00:00+01:00"
   }
 ]
